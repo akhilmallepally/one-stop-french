@@ -7,10 +7,12 @@ website_line: "Go deeper at French Properly dot com."              # spoken at t
 
 # ---- Posting times ----
 timezone: Asia/Kolkata
-post_times: ["08:30", "13:00", "19:30"]   # one lesson per time: 3 times = 3 posts a day, delete one for 2
+post_times:                  # one lesson for each time. Each platform follows the series in its own order
+  instagram: ["08:30", "13:00", "19:30"]
+  youtube: ["19:30"]         # Buffer's free plan publishes only 1 Short a day (Dec 2026). Extra ones fail
 
 # ---- Where to post ----  (Buffer's free plan allows 3 channels)
-platforms: [youtube, instagram]
+platforms: [instagram, youtube]
 label_as_ai: true            # tells the platforms that the voice is computer-made
 
 # ---- Voice ----

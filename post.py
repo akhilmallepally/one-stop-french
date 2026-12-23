@@ -52,6 +52,10 @@ def title(l):
     if len(h) + len(tail) > 95: h = plain(l["title"])
     return h + tail
 
+def existing(path):
+    url = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/releases/download/videos/{os.path.basename(path)}"
+    return url if os.environ.get("BUFFER_API_URL") or requests.head(url, allow_redirects=True, timeout=60).status_code == 200 else None
+
 def upload(path):
     """Puts the video in the repository's Releases, which gives it the public link Buffer needs."""
     repo, name = os.environ["GITHUB_REPOSITORY"], os.path.basename(path)

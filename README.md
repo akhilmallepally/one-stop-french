@@ -1,6 +1,6 @@
 # One Stop French: videos on autopilot
 
-100 lessons from A0 to B2. Every night it makes the next 3 videos and schedules them on YouTube Shorts and Instagram Reels.
+100 lessons from A0 to B2. Every night it makes the next videos and schedules 3 a day on Instagram Reels and 1 a day on YouTube Shorts (the most Buffer's free plan publishes there).
 
 ## Set up once (about 30 minutes)
 
@@ -20,7 +20,7 @@
 | Lessons, and adding new ones | `lessons.txt` (the format is explained at the top) |
 | Look of the videos | `stage.html` |
 
-At 3 a day the 100 lessons last 33 days; at 2 a day, 50 days. You get a GitHub issue when they run low.
+The 100 lessons last 33 days on Instagram and 100 days on YouTube. You get a GitHub issue when they run low.
 
 ## If something goes wrong
 
