@@ -6,9 +6,9 @@ follow_line: "Like, follow, and subscribe to One Stop French."     # spoken at t
 website_line: "Go deeper at French Properly dot com."              # spoken at the very end
 
 # ---- Posting times ----
-timezone: America/New_York   # times below are New York time, chosen for a worldwide audience
+timezone: America/New_York   # times below are New York and Toronto time. Audience: Canada, US, France, Western Europe
 post_times:                  # one lesson for each time. Each platform follows the series in its own order
-  instagram: ["08:00", "13:00", "19:30"]   # Asia evening, Europe evening, Americas evening
+  instagram: ["07:30", "13:00", "20:00"]   # Europe lunch and America morning, Europe evening, America evening
   youtube: ["13:00"]         # Buffer's free plan publishes only 1 Short a day (Dec 2026). Extra ones fail
 
 # ---- Where to post ----  (Buffer's free plan allows 3 channels)
