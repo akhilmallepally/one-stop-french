@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><style>
+@font-face{font-family:F;src:url(fonts/FiraSans-Regular.ttf);font-weight:400}
+@font-face{font-family:F;src:url(fonts/FiraSans-Medium.ttf);font-weight:500}
+@font-face{font-family:F;src:url(fonts/FiraSans-Bold.ttf);font-weight:700}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--c);font-family:F,sans-serif;color:#fff;--ink:#11151A;--hi:#FFD84D}
+.abs{position:absolute}
+#net{left:0;top:0;width:1080px;height:1920px}
+#big{right:-30px;bottom:-150px;font-size:760px;font-weight:700;letter-spacing:-.05em;line-height:1;color:#000;opacity:.13}
+#track,#fill{left:107px;width:26px}
+#track{top:0;height:1920px;background:#fff;opacity:.32}
+#fill{top:0;background:#fff}
+#train{left:91px;width:58px;height:112px;border-radius:24px;background:var(--ink);border:6px solid #fff}
+#train i{position:absolute;left:9px;right:9px;height:22px;border-radius:6px;background:var(--hi)}
+.ring{left:70px;width:100px;height:100px}
+#head{left:200px;top:192px;width:760px;display:flex;align-items:center;gap:26px}
+#chan{right:120px;top:122px;font-size:38px;font-weight:700;letter-spacing:-.01em}
+#bul{flex:none;width:104px;height:104px;border-radius:50%;background:#fff;color:var(--c);font-weight:700;font-size:52px;display:grid;place-items:center;letter-spacing:-.02em}
+#ttl{font-size:46px;font-weight:700;line-height:1.1}
+#brand{font-size:32px;font-weight:500;margin-top:4px;opacity:.85}
+.stop{left:200px;width:760px}
+.plate{background:#fff;color:var(--ink);border-radius:18px;padding:34px 40px 40px;font-weight:700;line-height:1.12;letter-spacing:-.015em}
+.plate b{color:var(--c)}
+.w.on{color:var(--c)} .w{white-space:nowrap}
+.en{font-size:62px;font-weight:500;line-height:1.18;margin-top:38px}
+.hint{font-size:44px;font-weight:500;margin-top:30px;opacity:.9}
+.lab{font-size:38px;font-weight:700;margin-bottom:22px}
+.hook{font-size:116px;font-weight:700;line-height:1.04;letter-spacing:-.025em}
+em{font-style:normal;color:var(--hi)}
+.rule{font-size:56px;font-weight:500;line-height:1.24;margin-top:52px}
+.bad{background:rgba(0,0,0,.34);color:#fff;position:relative}
+.bad s{text-decoration:none;background:linear-gradient(#FF8A7A,#FF8A7A) no-repeat 0 58%;background-size:var(--k,0%) 9px;-webkit-box-decoration-break:clone}
+.opt{display:block;width:480px;margin-top:24px;padding:24px 40px;border-radius:18px;font-size:68px;font-weight:700;background:rgba(0,0,0,.28)}
+.opt.ok{background:#fff;color:var(--c)}
+.asks{display:flex;gap:18px;margin-top:44px}
+.ask{flex:1 1 auto;display:flex;flex-direction:column;align-items:center;gap:8px;padding:22px 14px 20px;border-radius:18px;background:rgba(0,0,0,.28);font-size:40px;font-weight:700}
+.ask.on{background:#D6234A}
+.handle{font-size:74px;font-weight:700;letter-spacing:-.02em;margin-top:36px}
+.site{font-size:46px;font-weight:500;margin-top:14px}
+.site b{color:var(--hi)}
+.bars{display:flex;gap:16px;align-items:center;height:190px}
+.bars i{width:26px;border-radius:13px;background:var(--c)}
+#mo{left:0;top:0;width:100px;height:100px;transform-origin:0 0}
+</style><body>
+<svg id="net" class="abs" viewBox="0 0 1080 1920"></svg><div id="big" class="abs"></div>
+<div id="track" class="abs"></div><div id="fill" class="abs"></div><div id="world"></div><div id="train" class="abs"><i style="top:12px"></i><i style="bottom:12px"></i></div>
+<div id="chan" class="abs"></div><div id="head" class="abs"><div id="bul"></div><div><div id="ttl"></div><div id="brand"></div></div></div>
+<svg id="mo" class="abs" viewBox="0 -40 600 620" style="overflow:visible">
+ <g id="moin">
+  <g fill="#fff" stroke="#fff" stroke-width="52" stroke-linejoin="round" stroke-linecap="round"><circle cx="300" cy="340" r="205"/><g class="hat"><path d="M88 236C60 120 190 44 330 48c150 4 262 70 236 158-14 46-90 40-140 34-110-14-210-20-338-4z"/><path d="M300 52l14-44"/></g></g>
+  <circle cx="300" cy="340" r="205" fill="#fff" stroke="#1B1530" stroke-width="16"/>
+  <g class="hat"><path d="M300 52l14-44" stroke="#1B1530" stroke-width="20" stroke-linecap="round"/><path d="M112 262c110-30 250-26 366 2" fill="none" stroke="#1B1530" stroke-width="34" stroke-linecap="round"/><path d="M88 236C60 120 190 44 330 48c150 4 262 70 236 158-14 46-90 40-140 34-110-14-210-20-338-4z" fill="#D6234A" stroke="#1B1530" stroke-width="16" stroke-linejoin="round"/></g>
+  <g id="eyL"></g><g id="eyR"></g><g id="mus"><path d="M300 420c-34-30-78-22-104 14 40 16 78 12 104-14zM300 420c34-30 78-22 104 14-40 16-78 12-104-14z" fill="#1B1530"/></g><g id="mou"></g>
+ </g></svg>
+<script>
+const $=s=>document.querySelector(s), GAP=1240, Y=700; let D;
+const esc=s=>s.replace(/'/g,'’').replace(/&/g,'&amp;').replace(/</g,'&lt;'), clamp=x=>Math.max(0,Math.min(1,x));
+const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, out=x=>1-Math.pow(1-clamp(x),4);
+const mix=s=>esc(s).replace(/\{(.*?)\}/g,'<em>$1</em>');
+// French punctuation stays glued to its word
+function words(s){let star=false;return esc(s).replace(/ ([?!:;»])/g,'\u00a0$1').split(' ').map(w=>{
+  let h='';for(const ch of w){if(ch==='*'){star=!star;h+=star?'<b>':'</b>'}else h+=ch}
+  if(star)h+='</b>'; const r=`<span class="w">${h}</span>`; return r}).join(' ')}
+function fixStars(s){return s.replace(/\*([^*]+)\*/g,(m,x)=>x.split(' ').map(y=>`*${y}*`).join(' '))}
+const plate=(s,c='')=>`<div class="plate ${c}" data-fit="120">${words(fixStars(s))}</div>`;
+function html(s,i,n){
+  const lab=t=>`<div class="lab">${t}</div>`;
+  if(s.kind==='hook')return `<div class="hook">${mix(s.text)}</div>`+(s.rule?`<div class="rule" data-c="rule">${mix(s.rule)}</div>`:'');
+  if(s.kind==='end'){const ic={Like:'M20 52V26h9l9-20c6 0 9 4 8 9l-2 9h13c4 0 6 4 5 7l-5 17c-1 3-3 4-6 4zM6 26h9v26H6z',Follow:'M32 54C10 40 6 28 8 19c3-11 17-13 24-3 7-10 21-8 24 3 2 9-2 21-24 35z',Subscribe:'M32 6c3 0 5 2 5 5 9 2 14 9 14 19v10l5 7H8l5-7V30c0-10 5-17 14-19 0-3 2-5 5-5zM25 51h14c0 4-3 7-7 7s-7-3-7-7z'};
+    return (s.next?lab('Next stop')+`<div class="plate" data-fit="84" style="color:${D.nextColour}">${mix(s.next).replace(/<\/?em>/g,'')}</div>`:`<div class="hook">End of the line. Bravo !</div>`)
+     +`<div class="asks">${Object.entries(ic).map(([k,p])=>`<span class="ask"><svg viewBox="0 0 64 64" width="62" height="62"><path d="${p}" fill="currentColor"/></svg>${k}</span>`).join('')}</div>`
+     +`<div class="handle" data-c="follow">${esc(s.handle)}</div>`+(s.site?`<div class="site" data-c="site">Go deeper: <b>${esc(s.site)}</b></div>`:'')}
+  const L=lab(`${i} of ${n}`);
+  if(s.kind==='words')return L+plate(s.fr)+(s.hint?`<div class="hint">Say: ${esc(s.hint)}</div>`:'')+`<div class="en" data-c="en">${mix(s.en)}</div>`;
+  if(s.kind==='listen')return L+`<div style="position:relative"><div class="plate abs" id="b${i}" style="left:0;right:0"><div class="bars">${'<i></i>'.repeat(15)}</div></div><div data-c="show">${plate(s.fr)}</div></div><div class="en" data-c="en">${mix(s.en)}</div>`;
+  if(s.kind==='mistake')return lab('Not this')+`<div class="plate bad" data-fit="84"><s>${esc(s.wrong)}</s></div><div data-c="again" style="margin-top:44px">${lab('Say this')}${plate(s.fr)}</div><div class="en" data-c="why" style="font-size:52px">${mix(s.why)}</div>`;
+  return L+`<div class="plate" data-fit="92" id="q${i}"></div><div class="en" style="margin:30px 0 40px;font-size:54px">${mix(s.en)}</div>`+s.opts.map(o=>`<span class="opt">${esc(o)}</span>`).join('');
+}
+window.build=async d=>{D=d;document.body.style.setProperty('--c',d.colour);
+  $('#bul').textContent=d.level;$('#ttl').textContent=d.title.replace(/[{}]/g,'');$('#brand').textContent=d.brand;$('#chan').textContent=d.channel;$('#big').textContent=d.level;
+  await Promise.all([400,500,700].map(w=>document.fonts.load(w+' 40px F','éà')));
+  const n=d.stops.length-2;
+  d.stops.forEach((s,i)=>{const r=document.createElement('div');r.className='abs ring';
+    r.innerHTML='<svg width="100" height="100" viewBox="-50 -50 100 100"><circle r="46" fill="#11151A"/><circle r="36" fill="#fff"/><circle class="core" r="20" fill="var(--c)"/><circle class="tm" r="41" fill="none" stroke="#FFD84D" stroke-width="10" pathLength="1" stroke-dasharray="0 1" transform="rotate(-90)"/></svg>';
+    const e=document.createElement('div');e.className='abs stop';e.innerHTML=html(s,i,n);$('#world').append(r,e);s.r=r;s.e=e;
+    if(s.kind==='quiz'){const q=e.querySelector('#q'+i);s.q0=words(s.q.replace('___','_____'));s.q1=words(s.fr);q.innerHTML=s.q0}
+    fit(e); s.h=e.offsetHeight; s.karaoke=()=>[...e.querySelectorAll('.plate:not(.bad) .w')]});
+  // where Monsieur Oui stands: bottom right when there is room, otherwise small beside the title
+  const low=d.stops.map(s=>{const c=s.e.querySelector('.bars')?s.e:s.e;return Y-lift(s)+s.h}), spot=b=>{const z=Math.min(400,1560-b-36);return z>=210?{z,x:955-z,y:1560-z}:{z:164,x:803,y:186}};
+  const mid=spot(Math.max(...low.slice(1,-1)));d.stops.forEach((s,i)=>s.mo=i===0?spot(low[0]):i===d.stops.length-1?spot(low[i]):mid);
+  // quizzes: beside the answers. Mistakes: big for the shock, then out of the way
+  d.stops.forEach(s=>{if(s.kind==='quiz'){const o=s.e.querySelector('.opt');s.mo={z:262,x:700,y:Y-lift(s)+o.offsetTop+48}}
+    if(s.kind==='mistake'&&s.mo.z===164)s.big={z:400,x:555,y:Y-lift(s)+s.e.querySelector('.bad').offsetTop+s.e.querySelector('.bad').offsetHeight+70}});
+  if(d.stops.some(s=>s.mo.z===164))$('#head').style.width='585px';
+  // side lines of the network map
+  let g='';for(const [x,y,k] of [[1180,-200,1],[1180,620,-1],[1180,1500,1]])g+=`<path d="M${x} ${y} L760 ${y+420*1} L760 ${y+760} L-100 ${y+1620}" fill="none" stroke="#000" stroke-opacity=".10" stroke-width="22" stroke-linejoin="round"/>`;
+  $('#net').innerHTML='<g id="ng">'+g+'</g>'};
+const wide=p=>{const R=p.getBoundingClientRect(),g=document.createRange();g.selectNodeContents(p);return [...g.getClientRects()].some(q=>q.right>R.right-38)};
+function fit(e){e.querySelectorAll('.en[data-c=en]').forEach(x=>{if(x.textContent.length<16)x.style.fontSize='84px'});
+  e.querySelectorAll('[data-fit]').forEach(p=>{let f=+p.dataset.fit;p.style.fontSize=f+'px';const lim=p.classList.contains('bad')?250:400;
+    while(f>46&&(wide(p)||p.offsetHeight>lim))p.style.fontSize=(f-=3)+'px'});
+  const h=e.querySelector('.hook');if(h){let f=116;while(f>64&&(h.offsetHeight>(e.querySelector('.rule')?470:640)||h.scrollWidth>h.clientWidth))h.style.fontSize=(f-=3)+'px'}}
+const lift=s=>s.kind==='hook'?Math.min(330,s.h/2):Math.max(150,Math.min(360,s.h-760+30));
+const vis=(el,k)=>{el.style.opacity=k;el.style.transform=`translateY(${(1-k)*36}px)`};
+function lit(s,cue,t){const w=s.karaoke();const on=cue&&t>=cue[0]&&t<cue[1];
+  const len=w.map(x=>x.textContent.length+1.5),tot=len.reduce((a,b)=>a+b,0);let a=0,p=on?(t-cue[0])/(cue[1]-cue[0]):-1;
+  w.forEach((x,i)=>{const b=a+len[i]/tot;x.classList.toggle('on',on&&p>=a&&p<b);a=b})}
+window.seek=t=>{let i=D.stops.findIndex(s=>t<s.end);if(i<0)i=D.stops.length-1;const S=D.stops[i];
+  const u=i?io(clamp((t-S.start)/D.travel)):1, cam=(i-1+u)*GAP;
+  D.stops.forEach((s,j)=>{const y=Y+j*GAP-cam,c=s.cue;s.r.style.top=(y-50)+'px';const near=clamp(1-(Math.abs(y-Y)-60)/520);
+    // block sits so that long content stays between header and app buttons
+    s.e.style.top=(y-lift(s))+'px';s.e.style.opacity=near;s.e.style.visibility=near?'visible':'hidden';if(!near)return;
+    s.e.querySelectorAll('[data-c]').forEach(el=>vis(el,out((t-c[el.dataset.c][0]+.12)/.45)));
+    if(s.kind==='end')s.e.querySelectorAll('.ask').forEach((a,k)=>{const at=c.follow[0]+[.0,.17,.42][k]*(c.follow[1]-c.follow[0]),q=t-at;
+      a.classList.toggle('on',q>=0);a.style.transform=`scale(${q>=0?1+.16*Math.exp(-6*q)*Math.cos(q*12):1})`});
+    const pulse=j===i?1+.18*Math.exp(-5*Math.max(0,t-s.start-D.travel*.8))*(t>s.start+D.travel*.8?1:0):1;
+    s.r.querySelector('.core').setAttribute('r',20*pulse+(j<i?6:0));
+    const tm=s.r.querySelector('.tm'),th=c.think;tm.setAttribute('stroke-dasharray',th&&t>=th[0]&&t<th[1]?`${1-(t-th[0])/3} 1`:'0 1');
+    let cue=null;for(const k of ['fr','slow','again','last'])if(c[k]&&t>=c[k][0]&&t<c[k][1])cue=c[k];
+    if(s.kind!=='listen'||t>=c.show[0])lit(s,cue,t);
+    if(s.kind==='listen'){const b=s.e.querySelector('.bars').parentNode;b.style.opacity=1-out((t-c.show[0]+.12)/.3);
+      b.querySelectorAll('i').forEach((x,k)=>x.style.height=(cue&&t<c.show[0]?40+130*Math.abs(Math.sin(k*1.7+t*9)*Math.sin(k*.6+t*4.3)):26)+'px')}
+    if(s.kind==='mistake')s.e.querySelector('.bad s').style.setProperty('--k',100*out((t-c.cross[0])/.4)+'%');
+    if(s.kind==='quiz'){const done=t>=c.think[1],q=s.e.querySelector('.plate');if(s.done!==done){s.done=done;q.innerHTML=done?s.q1:s.q0;lit(s,cue,t)}
+      s.e.querySelectorAll('.opt').forEach((o,k)=>{o.classList.toggle('ok',done&&k===s.right);o.style.opacity=done&&k!==s.right?.4:1})}
+  });
+  mascot(t,i,u);
+  // the train leaves this stop and reaches the next one exactly when the lesson moves on
+  const p=clamp((t-S.start-D.travel)/(S.end-S.start-D.travel)), last=i===D.stops.length-1;
+  const prev=i?Y+i*GAP-cam:Y, ty=t<S.start+D.travel&&i?prev:prev+p*GAP*(last?.7:1);
+  $('#train').style.top=(ty-56)+'px';$('#fill').style.height=Math.max(0,ty)+'px';
+  $('#ng').setAttribute('transform',`translate(0 ${-cam*.12-t*5})`);
+};
+
+const K='#1B1530',dot=(x,y,r=19)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${K}"/>`,arc=(d,w=16)=>`<path d="${d}" fill="none" stroke="${K}" stroke-width="${w}" stroke-linecap="round"/>`;
+function mascot(t,i,u){const S=D.stops[i],c=S.cue,P=i?D.stops[i-1].mo:S.mo,v=S.big?io(clamp((t-c.again[0]+.42)/.42)):1,w=(k)=>S.big?S.big[k]+(S.mo[k]-S.big[k])*v:S.mo[k],Q={x:w('x'),y:w('y'),z:w('z')},l=(a,b)=>a+(b-a)*u;
+  const at=(q,d)=>q&&t>=q[0]&&t<q[0]+d, on=q=>q&&t>=q[0]&&t<q[1], since=q=>t-q[0];
+  // one: he says everything himself. Otherwise the French is a second speaker, so he listens
+  const F=['fr','slow','again','last'].some(k=>on(c[k])),talk=['hook','rule','en','why','next','follow','site'].some(k=>on(c[k]))||(D.one&&F), hear=F&&!D.one;
+  let mood='calm',hop=0,hat=0,tilt=0;
+  if(at(c.cross,.95)){mood='shock';const q=since(c.cross);hat=-62*Math.sin(Math.PI*Math.min(1,q/.9));hop=-26*Math.exp(-4*q)*Math.abs(Math.sin(q*9))}
+  else if(on(c.think)){mood='think';tilt=-7*out(since(c.think)/.4)}
+  else if(c.think&&t>=c.think[1]&&t<c.think[1]+1.3){mood='wink';const q=t-c.think[1];hop=-60*Math.abs(Math.sin(q*7))*Math.exp(-2.6*q);tilt=6*Math.exp(-q)}
+  else if(at(c.show,1.1)){mood='wink';const q=since(c.show);hop=-50*Math.abs(Math.sin(q*7))*Math.exp(-2.8*q)}
+  else if(S.kind==='end'&&t>=(c.site||c.follow)[1]-.1)mood='wink';
+  else if(S.kind==='listen'&&t<c.show[0]&&!talk){mood=D.one&&t>S.start+D.travel?'think':'listen';tilt=D.one?-6:9}
+  else if(talk)mood='talk'; else if(hear){mood='hear';tilt=3*Math.sin((t-S.start)*3.2)}
+  if(i&&u<1)hop-=70*Math.sin(Math.PI*u);
+  const blink=(t%3.3)>3.16&&!['wink','shock','listen'].includes(mood), shut=x=>arc(`M${x-24} 340h48`);
+  const look=mood==='think'?[12,-17]:mood==='hear'?[-13,-9]:[0,0];
+  let L=dot(232+look[0],338+look[1]),R=dot(368+look[0],338+look[1]);
+  if(blink)L=shut(232),R=shut(368);
+  if(mood==='wink')R=arc('M344 344q24-28 48 0');
+  if(mood==='listen')L=arc('M208 334q24 22 48 0'),R=arc('M344 334q24 22 48 0');
+  if(mood==='shock')L=`<circle cx="232" cy="336" r="40" fill="#fff" stroke="${K}" stroke-width="13"/>`+dot(232,336,13),R=`<circle cx="368" cy="336" r="40" fill="#fff" stroke="${K}" stroke-width="13"/>`+dot(368,336,13);
+  const o=talk&&mood==='talk'?6+17*Math.abs(Math.sin(t*10.5)*Math.cos(t*4.1)):0;
+  const M=mood==='shock'?`<ellipse cx="300" cy="482" rx="25" ry="31" fill="${K}"/>`:mood==='think'?arc('M278 474h42',14):mood==='wink'?`<path d="M256 456q44 62 88 0z" fill="#D6234A" stroke="${K}" stroke-width="13" stroke-linejoin="round"/>`
+    :mood==='talk'?`<ellipse cx="300" cy="472" rx="27" ry="${o.toFixed(1)}" fill="${K}"/>`:arc('M272 462q28 26 56 0',14);
+  $('#eyL').innerHTML=L;$('#eyR').innerHTML=R;$('#mou').innerHTML=M;
+  $('#mus').setAttribute('transform',`translate(0 ${mood==='shock'?-6:mood==='talk'?-o*.25:0})`);
+  document.querySelectorAll('.hat').forEach(h=>h.setAttribute('transform',`translate(0 ${hat.toFixed(1)})`));
+  const z=l(P.z,Q.z),m=$('#mo').style;m.width=m.height=z+'px';m.transform=`translate(${l(P.x,Q.x)}px,${l(P.y,Q.y)+hop*z/400+4*Math.sin(t*2.1)}px)`;
+  $('#moin').setAttribute('transform',`rotate(${tilt.toFixed(2)} 300 500)`)}
+</script></body></html>

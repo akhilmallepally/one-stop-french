@@ -1,0 +1,668 @@
+# FORMAT
+# @ id | type | title (plain English, spoken at the end of the previous video)
+# > hook: the first line people see and hear. Put French words inside {braces}.
+# = rule (optional): one extra spoken line after the hook
+# - item
+#     words / grammar : French | English | say-it-like hint (optional)   *stars* = coloured part
+#     listen          : French | English
+#     mistake         : wrong French | right French | reason
+#     quiz            : sentence with ___ | option / option / option | right option | English
+
+@ A0-01 | words | Saying hello
+> Learn 4 French greetings in 30 seconds.
+- Bonjour | Hello | bohn-zhoor
+- Salut | Hi, to a friend | sah-lew
+- Bonsoir | Good evening | bohn-swahr
+- Au revoir | Goodbye | oh ruh-vwahr
+
+@ A0-02 | words | Polite words
+> These 4 polite words open every door in France.
+- Merci | Thank you | mehr-see
+- S'il vous plaît | Please | seel voo pleh
+- Pardon | Sorry, or excuse me | pahr-dohn
+- De rien | You're welcome | duh ryehn
+
+@ A0-03 | words | Numbers one to five
+> Count to five in French before this video ends.
+- Un | One | uhn
+- Deux | Two | duh
+- Trois | Three | trwah
+- Quatre | Four | kahtr
+- Cinq | Five | sank
+
+@ A0-04 | listen | Did you hear that greeting
+> Can you understand these 3 French greetings by ear?
+- Bonsoir, madame. | Good evening, madam.
+- Merci, au revoir ! | Thank you, goodbye!
+- Salut, ça va ? | Hi, how's it going?
+
+@ A0-05 | words | How are you
+> How to ask how are you in French, and answer.
+- Ça va ? | How's it going? | sah vah
+- Oui, ça va. | Yes, I'm fine. | wee, sah vah
+- Très bien, merci. | Very well, thanks. | treh byehn
+- Et toi ? | And you? | ay twah
+
+@ A0-06 | quiz | Greetings quiz
+> Quiz: can you greet people in French?
+- ___, madame ! | Bonjour / Merci / Pardon | Bonjour | Hello, madam!
+- Merci ! — De ___. | rien / bien / deux | rien | Thank you! You're welcome.
+- Au ___ ! | revoir / soir / salut | revoir | Goodbye!
+
+@ A0-07 | words | Numbers six to ten
+> From six to ten: finish counting in French.
+- Six | Six | sees
+- Sept | Seven | set
+- Huit | Eight | weet
+- Neuf | Nine | nuhf
+- Dix | Ten | dees
+
+@ A0-08 | words | Introducing yourself
+> Introduce yourself in French with just 3 sentences.
+- Je m'appelle Maya. | My name is Maya. | zhuh mah-pell
+- J'ai vingt ans. | I'm twenty years old. | zhay vahn tahn
+- Enchanté ! | Nice to meet you! | ahn-shahn-tay
+
+@ A0-09 | mistake | Your first big mistake
+> Stop saying {je suis vingt ans}.
+- Je suis vingt ans | J'ai vingt ans | In French, you have your age. You are not your age.
+- Je suis faim | J'ai faim | You also have hunger. {J'ai faim} means I'm hungry.
+
+@ A0-10 | words | Colours
+> 5 French colours you will see everywhere.
+- Rouge | Red | roozh
+- Bleu | Blue | bluh
+- Vert | Green | vehr
+- Jaune | Yellow | zhohn
+- Noir | Black | nwahr
+
+@ A0-11 | words | Days of the week
+> All 7 days in French. Say them out loud with me.
+- lundi, mardi | Monday, Tuesday | luhn-dee, mahr-dee
+- mercredi, jeudi | Wednesday, Thursday | mehr-kruh-dee, zhuh-dee
+- vendredi | Friday | vahn-druh-dee
+- samedi, dimanche | Saturday, Sunday | sahm-dee, dee-mahnsh
+
+@ A0-12 | grammar | {Le} or {la}
+> Why does French have two words for “the”?
+= Every French noun is masculine or feminine. Learn the little word together with the noun.
+- *le* livre | the book, masculine
+- *la* table | the table, feminine
+- *l'*école | the school, before a vowel
+- *les* livres | the books, plural
+
+@ A0-13 | words | Family
+> Talk about your family in French.
+- ma mère | my mother | mah mehr
+- mon père | my father | mohn pehr
+- ma sœur | my sister | mah suhr
+- mon frère | my brother | mohn frehr
+
+@ A0-14 | quiz | {Le} or {la} quiz
+> {Le}, {la} or {les}? Watch out for number 3.
+- ___ table | la / le / les | la | the table
+- ___ livre | le / la / les | le | the book
+- ___ école | l' / la / le | l' | the school
+
+@ A0-15 | words | Yes, no, maybe
+> Tiny French words you'll use every single day.
+- Oui | Yes | wee
+- Non | No | nohn
+- Peut-être | Maybe | puh-tetr
+- D'accord | Okay | dah-kor
+
+@ A0-16 | listen | Numbers by ear
+> Can you catch these French numbers?
+- J'ai deux sœurs. | I have two sisters.
+- Il est dix heures. | It's ten o'clock.
+- Trois cafés, s'il vous plaît. | Three coffees, please.
+
+@ A0-17 | words | Food basics
+> 5 food words to know before your first bakery visit.
+- le pain | the bread | luh pan
+- l'eau | the water | loh
+- le café | the coffee | luh kah-fay
+- le fromage | the cheese | luh froh-mahzh
+- la pomme | the apple | lah pohm
+
+@ A0-18 | words | When you're lost
+> Lost in a French conversation? Say one of these.
+- Je ne comprends pas. | I don't understand. | zhuh nuh kohm-prahn pah
+- Lentement, s'il vous plaît. | Slowly, please. | lahnt-mahn
+- Vous parlez anglais ? | Do you speak English? | voo par-lay ahn-gleh
+
+@ A0-19 | mistake | Tu or vous
+> Never say {tu} to your French boss. Here's why.
+- Comment tu t'appelles, monsieur ? | Comment vous appelez-vous, monsieur ? | {Vous} is for strangers and older people. {Tu} is for friends and family.
+- Salut, monsieur | Bonjour, monsieur | {Salut} is only for people you know well.
+
+@ A0-20 | quiz | Level A0 final test
+> Final test: did you finish level A0?
+- J'___ vingt ans. | ai / suis / est | ai | I'm twenty years old.
+- Je ne comprends ___. | pas / non / ne | pas | I don't understand.
+- Un café, s'il vous ___. | plaît / bien / merci | plaît | A coffee, please.
+
+@ A1-01 | grammar | The verb to be
+> Learn the most important French verb: {être}.
+= {Être} means to be. It changes with every person.
+- je *suis* | I am
+- tu *es* | you are
+- il *est*, elle *est* | he is, she is
+- nous *sommes* | we are
+- vous *êtes* | you are, formal or plural
+- ils *sont* | they are
+
+@ A1-02 | words | Ordering in a café
+> Order in a French café like a regular.
+- Je voudrais un café. | I would like a coffee.
+- Avec du lait, s'il vous plaît. | With milk, please.
+- L'addition, s'il vous plaît. | The bill, please.
+
+@ A1-03 | grammar | The verb to have
+> {Avoir}: the verb behind age, hunger and thirst.
+= {Avoir} means to have. French uses it in places where English uses to be.
+- j'*ai* faim | I'm hungry
+- tu *as* soif | you're thirsty
+- elle *a* trente ans | she is thirty
+- nous *avons* froid | we're cold
+
+@ A1-04 | quiz | To be or to have
+> {Être} or {avoir}? Pick fast.
+- Nous ___ en France. | sommes / avons / êtes | sommes | We are in France.
+- Tu ___ froid ? | as / es / ai | as | Are you cold?
+- Elles ___ fatiguées. | sont / ont / êtes | sont | They are tired.
+
+@ A1-05 | words | Asking for directions
+> Never get lost in Paris again.
+- Où est le métro ? | Where is the metro?
+- à droite | on the right
+- à gauche | on the left
+- tout droit | straight ahead
+
+@ A1-06 | mistake | Very good or very well
+> {Je suis bon} does not mean I'm fine.
+- Je suis bon | Je vais bien | To say you're doing fine, use {je vais bien}.
+- Je parle français bon | Je parle bien français | Use {bien} with verbs. {Bon} goes with nouns.
+
+@ A1-07 | words | Telling the time
+> Tell the time in French in 30 seconds.
+- Quelle heure est-il ? | What time is it?
+- Il est trois heures. | It's three o'clock.
+- Il est midi et demi. | It's half past twelve.
+- Il est cinq heures moins le quart. | It's a quarter to five.
+
+@ A1-08 | listen | In the café
+> You're in a French café. What did the waiter say?
+- Vous désirez ? | What would you like?
+- Sur place ou à emporter ? | For here or to go?
+- Ça fait quatre euros. | That's four euros.
+
+@ A1-09 | grammar | Verbs ending in ER
+> One pattern unlocks thousands of French verbs.
+= Take off the E R and add these endings.
+- je parl*e* | I speak
+- tu parl*es* | you speak
+- nous parl*ons* | we speak
+- vous parl*ez* | you speak, formal or plural
+- ils parl*ent* | they speak, with a silent ending
+
+@ A1-10 | words | Daily routine
+> Describe your morning in French.
+- Je me lève à sept heures. | I get up at seven.
+- Je prends une douche. | I take a shower.
+- Je prends le petit déjeuner. | I have breakfast.
+- Je pars au travail. | I leave for work.
+
+@ A1-11 | grammar | Saying no
+> Make any French sentence negative.
+= Put {ne} before the verb and {pas} after it.
+- Je *ne* sais *pas*. | I don't know.
+- Il *ne* mange *pas*. | He isn't eating.
+- Je *n'*aime *pas* le thé. | I don't like tea.
+
+@ A1-12 | mistake | A negative trap
+> This tiny word is wrong after {pas}.
+- Je n'ai pas un chat | Je n'ai pas de chat | After {pas}, words like {un} and {une} become {de}.
+- Je n'ai pas des amis | Je n'ai pas d'amis | Before a vowel, {de} becomes {d'}.
+
+@ A1-13 | words | The weather
+> Small talk in France starts with the weather.
+- Il fait beau. | The weather is nice.
+- Il fait froid. | It's cold.
+- Il pleut. | It's raining.
+- Il fait chaud. | It's hot.
+
+@ A1-14 | quiz | ER verbs quiz
+> Can you finish these 3 French verbs?
+- Nous ___ français. | parlons / parlez / parlent | parlons | We speak French.
+- Tu ___ la musique ? | aimes / aime / aimez | aimes | Do you like music?
+- Vous ___ où ? | habitez / habites / habitons | habitez | Where do you live?
+
+@ A1-15 | words | Shopping
+> 4 sentences for shopping in France.
+- C'est combien ? | How much is it?
+- C'est trop cher. | It's too expensive.
+- Je regarde, merci. | I'm just looking, thanks.
+- Vous acceptez la carte ? | Do you take cards?
+
+@ A1-16 | grammar | Going to do it
+> The easiest future tense in the world.
+= Use the verb {aller}, then a normal verb. It works just like going to in English.
+- Je *vais* manger. | I'm going to eat.
+- Tu *vas* adorer. | You're going to love it.
+- On *va* partir. | We're going to leave.
+
+@ A1-17 | mistake | False friends, part one
+> These French words are lying to you.
+- Je suis plein | Je n'ai plus faim | To say you're full, say that you're no longer hungry.
+- à la librairie, pour emprunter un livre | à la bibliothèque, pour emprunter un livre | {Une librairie} is a bookshop. You borrow books at {la bibliothèque}.
+
+@ A1-18 | listen | At the station
+> Would you catch your train?
+- Le train part à neuf heures. | The train leaves at nine.
+- Le train a dix minutes de retard. | The train is ten minutes late.
+- Votre billet, s'il vous plaît. | Your ticket, please.
+
+@ A1-19 | words | Talking about likes
+> Say what you love, like and hate in French.
+- J'adore voyager. | I love travelling.
+- J'aime bien ce film. | I like this film.
+- Je préfère le thé. | I prefer tea.
+- Je déteste attendre. | I hate waiting.
+
+@ A1-20 | quiz | Level A1 final test
+> Final test: are you ready to leave level A1?
+- Je n'ai pas ___ voiture. | de / une / la | de | I don't have a car.
+- Demain, on ___ partir. | va / est / a | va | Tomorrow we're going to leave.
+- Il ___ froid aujourd'hui. | fait / est / a | fait | It's cold today.
+
+@ A2-01 | grammar | The past tense with {avoir}
+> Talk about yesterday in French.
+= Use {avoir}, then the past participle. Verbs in E R end with {é}.
+- J'*ai mangé*. | I ate.
+- Tu *as fini* ? | Have you finished?
+- Nous *avons vu* un film. | We watched a film.
+- Elle *a pris* le bus. | She took the bus.
+
+@ A2-02 | grammar | The past tense with {être}
+> Some French verbs refuse to use {avoir} in the past.
+= Verbs of coming and going use {être}, and the ending agrees with the person.
+- Je *suis allé* au marché. | I went to the market.
+- Elle *est partie*. | She left.
+- Ils *sont arrivés*. | They arrived.
+
+@ A2-03 | quiz | Past tense quiz
+> {J'ai} or {je suis}? Try these 3.
+- Hier, j'___ mangé une pizza. | ai / suis / es | ai | Yesterday I ate a pizza.
+- Elle ___ née à Lyon. | est / a / ont | est | She was born in Lyon.
+- Nous ___ allés au cinéma. | sommes / avons / êtes | sommes | We went to the cinema.
+
+@ A2-04 | words | Making plans
+> Invite someone out in French.
+- Tu es libre ce soir ? | Are you free tonight?
+- Ça te dit d'aller au cinéma ? | Do you feel like going to the cinema?
+- On se retrouve où ? | Where shall we meet?
+- Désolé, je ne peux pas. | Sorry, I can't.
+
+@ A2-05 | mistake | I miss you
+> {Je te manque} does not mean I miss you.
+- Je te manque | Tu me manques | French says it backwards. You are missing to me.
+- Je manque Paris | Paris me manque | The person or place you miss comes first.
+
+@ A2-06 | words | At the doctor
+> Feeling sick in France? Save this.
+- J'ai mal à la tête. | I have a headache.
+- J'ai de la fièvre. | I have a fever.
+- Je suis allergique aux noix. | I'm allergic to nuts.
+- C'est grave ? | Is it serious?
+
+@ A2-07 | grammar | The imperfect tense
+> How French people talk about their childhood.
+= Use this tense for habits and descriptions in the past.
+- J'*étais* timide. | I was shy.
+- On *habitait* à la campagne. | We used to live in the countryside.
+- Il *faisait* toujours beau. | The weather was always nice.
+
+@ A2-08 | listen | A phone message
+> Your French friend left a voice message. Understand it?
+- Je suis en retard, désolé ! | I'm late, sorry!
+- J'arrive dans cinq minutes. | I'll be there in five minutes.
+- Commande-moi un café. | Order me a coffee.
+
+@ A2-09 | words | Comparing things
+> Compare anything in French with 4 patterns.
+- plus grand que | taller than
+- moins cher que | cheaper than
+- aussi rapide que | as fast as
+- C'est le meilleur ! | It's the best!
+
+@ A2-10 | mistake | Better or better
+> {Meilleur} or {mieux}? Both mean better.
+- Elle chante meilleur | Elle chante mieux | Use {mieux} with a verb.
+- Ce café est mieux que l'autre | Ce café est meilleur que l'autre | For taste and quality, describe a noun with {meilleur}.
+
+@ A2-11 | grammar | The word {y}
+> One letter, huge power: the French word {y}.
+= {Y} replaces a place, so you don't have to repeat it.
+- J'*y* vais. | I'm going there.
+- On *y* va ! | Let's go!
+- Tu *y* habites encore ? | Do you still live there?
+
+@ A2-12 | grammar | The word {en}
+> The French word {en} makes you sound natural fast.
+= {En} replaces a quantity, or a phrase that starts with {de}.
+- J'*en* veux deux. | I want two of them.
+- Il n'y *en* a plus. | There's none left.
+- Tu *en* es sûr ? | Are you sure about it?
+
+@ A2-13 | quiz | {Y} or {en}
+> {Y} or {en}? This one separates A1 from A2.
+- Tu vas à Paris ? Oui, j'___ vais. | y / en / le | y | Are you going to Paris? Yes, I'm going there.
+- Des pommes ? J'___ ai trois. | en / y / les | en | Apples? I have three of them.
+- On ___ va ? | y / en / la | y | Shall we go?
+
+@ A2-14 | words | Booking a hotel
+> Check in to a French hotel with confidence.
+- J'ai une réservation. | I have a booking.
+- Une chambre pour deux nuits. | A room for two nights.
+- Le petit déjeuner est inclus ? | Is breakfast included?
+- Il y a un problème avec la douche. | There's a problem with the shower.
+
+@ A2-15 | words | How the French really talk
+> Your textbook won't teach you these.
+- Chais pas. | I don't know, from {je ne sais pas}
+- T'inquiète. | Don't worry
+- Ça marche. | That works for me
+- C'est pas grave. | It's no big deal
+
+@ A2-16 | listen | Fast everyday French
+> Real French is fast. Can you keep up?
+- T'as pas vu mes clés ? | Have you seen my keys?
+- J'ai pas le temps, là. | I don't have time right now.
+- Tu fais quoi ce week-end ? | What are you doing this weekend?
+
+@ A2-17 | mistake | Visiting people
+> You can't {visiter} your grandmother.
+- Je visite ma grand-mère | Je rends visite à ma grand-mère | {Visiter} is for places. For people, use {rendre visite à}.
+- Je cherche pour mes clés | Je cherche mes clés | {Chercher} already means to look for.
+
+@ A2-18 | grammar | The future tense
+> Make promises in French with the future tense.
+= Take the full verb and add the ending. A few common verbs change their stem.
+- Je t'appeller*ai* demain. | I'll call you tomorrow.
+- Tu ser*as* là ? | Will you be there?
+- Ça ir*a* mieux. | It'll get better.
+
+@ A2-19 | words | Linking your ideas
+> Stop speaking in tiny sentences. Use these.
+- d'abord | first
+- ensuite | then
+- parce que | because
+- pourtant | and yet
+- enfin | finally
+
+@ A2-20 | quiz | Level A2 final test
+> Final test: can you pass level A2?
+- Quand j'___ petit, je jouais au foot. | étais / ai été / suis | étais | When I was little, I played football.
+- Elle parle ___ que moi. | mieux / meilleure / bien | mieux | She speaks better than me.
+- Tu me ___. | manques / manque / manquer | manques | I miss you.
+
+@ B1-01 | grammar | Meet the subjunctive
+> The French subjunctive isn't scary. Start here.
+= After {il faut que}, the verb changes its form.
+- Il faut que je *parte*. | I have to leave.
+- Il faut que tu *viennes*. | You have to come.
+- Il faut qu'on *fasse* attention. | We have to be careful.
+
+@ B1-02 | words | Giving your opinion
+> 4 better ways to say {je pense}.
+- À mon avis, c'est une erreur. | In my opinion, it's a mistake.
+- Je trouve que c'est exagéré. | I find it exaggerated.
+- J'ai l'impression qu'il ment. | I get the feeling he's lying.
+- D'après moi, ça vaut le coup. | If you ask me, it's worth it.
+
+@ B1-03 | grammar | Would, could, should
+> Sound polite in French with one tense.
+= The conditional turns a demand into a request.
+- Je *voudrais* réserver une table. | I'd like to book a table.
+- Tu *pourrais* m'aider ? | Could you help me?
+- Vous *devriez* essayer. | You should try it.
+
+@ B1-04 | mistake | Sneaky false friends
+> False friends that confuse even good students.
+- J'attends le cours tous les jours | J'assiste au cours tous les jours | {Attendre} means to wait. {Assister à} means to attend.
+- Actuellement, je ne suis pas d'accord | En fait, je ne suis pas d'accord | {Actuellement} means currently. For actually, say {en fait}.
+
+@ B1-05 | words | Agreeing and disagreeing
+> Argue in French without sounding rude.
+- Je suis tout à fait d'accord. | I completely agree.
+- Je ne suis pas de cet avis. | I don't share that opinion.
+- Tu as raison, mais… | You're right, but…
+- Ça dépend. | It depends.
+
+@ B1-06 | quiz | Subjunctive quiz
+> Subjunctive or not? Choose carefully.
+- Il faut que tu ___ patient. | sois / es / seras | sois | You have to be patient.
+- Je veux que tu ___. | viennes / viens / viendras | viennes | I want you to come.
+- Je pense qu'il ___ malade. | est / soit / être | est | I think he is ill.
+
+@ B1-07 | grammar | If sentences
+> What would you do? Say it in French.
+= After {si}, use the imperfect. In the other half, use the conditional.
+- Si j'*avais* le temps, je *viendrais*. | If I had time, I would come.
+- Si j'*étais* riche, je *voyagerais*. | If I were rich, I would travel.
+- Si tu *pouvais*, tu *partirais* ? | If you could, would you leave?
+
+@ B1-08 | mistake | The if trap
+> French children get corrected on this one too.
+- Si j'aurais su | Si j'avais su | Never put the conditional right after {si}. This means, if I had known.
+- Si je serais toi | Si j'étais toi | It means, if I were you.
+
+@ B1-09 | words | Job interview French
+> 4 sentences that work in a French job interview.
+- J'ai trois ans d'expérience. | I have three years of experience.
+- Je suis à l'aise en équipe. | I'm comfortable working in a team.
+- Je m'adapte facilement. | I adapt easily.
+- Quand puis-je commencer ? | When can I start?
+
+@ B1-10 | listen | At the office
+> Monday morning at a French office. Follow along?
+- La réunion est reportée à demain. | The meeting is postponed until tomorrow.
+- Tu peux me renvoyer le dossier ? | Can you send me the file again?
+- Je te tiens au courant. | I'll keep you posted.
+
+@ B1-11 | words | Idioms with food
+> French people can't stop talking about food.
+- C'est pas mes oignons. | It's none of my business.
+- raconter des salades | to tell lies
+- tomber dans les pommes | to faint
+- avoir la pêche | to feel full of energy
+
+@ B1-12 | grammar | Joining sentences
+> Join two French sentences like a pro.
+= These little words connect a noun to more information about it.
+- l'ami *qui* m'aide | the friend who helps me
+- le film *que* j'ai vu | the film that I saw
+- la ville *où* je suis né | the city where I was born
+- le livre *dont* je parle | the book I'm talking about
+
+@ B1-13 | quiz | {Qui}, {que} or {dont}
+> {Qui}, {que} or {dont}? Number 3 is hard.
+- C'est la femme ___ travaille ici. | qui / que / dont | qui | That's the woman who works here.
+- Voilà le livre ___ j'ai acheté. | que / qui / dont | que | Here's the book that I bought.
+- C'est l'outil ___ j'ai besoin. | dont / que / qui | dont | That's the tool that I need.
+
+@ B1-14 | words | Expressing feelings
+> Go beyond {je suis content}.
+- Je suis soulagé. | I'm relieved.
+- Ça m'énerve. | It annoys me.
+- J'en ai marre. | I'm fed up.
+- Je suis fier de toi. | I'm proud of you.
+
+@ B1-15 | mistake | Since and for
+> Why {pour deux ans} is probably wrong.
+- J'habite ici pour deux ans | J'habite ici depuis deux ans | If it's still true now, use {depuis} and the present tense.
+- J'ai étudié depuis trois heures, hier | J'ai étudié pendant trois heures, hier | For a finished period, use {pendant}.
+
+@ B1-16 | listen | On the phone
+> French phone calls are hard. Practise with 3.
+- Ne quittez pas, je vous le passe. | Hold on, I'll put you through to him.
+- Il est absent pour le moment. | He's away at the moment.
+- Vous voulez laisser un message ? | Would you like to leave a message?
+
+@ B1-17 | grammar | Having just done it
+> Say I just arrived, the French way.
+= Use {venir de}, then a normal verb.
+- Je *viens d'*arriver. | I've just arrived.
+- Elle *vient de* partir. | She's just left.
+- On *venait de* manger. | We had just eaten.
+
+@ B1-18 | words | Slang you'll actually hear
+> Everyday French slang, explained.
+- un truc | a thing
+- le boulot | work, or a job
+- bouquin | book
+- Ça craint. | That sucks
+- être crevé | to be exhausted
+
+@ B1-19 | words | Telling a story
+> Tell a story in French that people will follow.
+- Figure-toi que… | You won't believe it, but…
+- tout à coup | suddenly
+- au bout d'une heure | after an hour
+- Finalement, tout s'est bien passé. | In the end, everything went well.
+
+@ B1-20 | quiz | Level B1 final test
+> Final test: do you deserve level B1?
+- Si j'___ su, je serais venu. | avais / aurais / ai | avais | If I had known, I would have come.
+- J'apprends le français ___ un an. | depuis / pendant / pour | depuis | I've been learning French for a year.
+- Il faut que je ___ mes devoirs. | fasse / fais / ferai | fasse | I have to do my homework.
+
+@ B2-01 | words | Structuring an argument
+> Structure your ideas like a French essay.
+- Tout d'abord, il convient de noter que… | First of all, it should be noted that…
+- En outre | Furthermore
+- En revanche | On the other hand
+- En somme | All in all
+
+@ B2-02 | grammar | Although and unless
+> These two expressions force the subjunctive.
+= {Bien que} means although. {À moins que} means unless.
+- Bien qu'il *soit* tard, je reste. | Although it's late, I'm staying.
+- à moins qu'il ne *pleuve* | unless it rains
+- Bien que ce *soit* cher, ça se vend. | Although it's expensive, it sells.
+
+@ B2-03 | words | Nuance your opinion
+> Stop saying {très}. Add nuance instead.
+- C'est plutôt convaincant. | It's rather convincing.
+- C'est loin d'être évident. | It's far from obvious.
+- Cela reste à prouver. | That remains to be proven.
+- dans une certaine mesure | to a certain extent
+
+@ B2-04 | mistake | Two classic slips
+> Even French people argue about these two.
+- Je me rappelle de lui | Je me souviens de lui | In careful French, only {se souvenir} takes {de}.
+- Malgré qu'il pleuve | Bien qu'il pleuve | {Malgré} goes before a noun. Before a full sentence, prefer {bien que}.
+
+@ B2-05 | grammar | The past conditional
+> Express regret in French with one structure.
+= Use the conditional of {avoir} or {être}, then the past participle.
+- J'*aurais dû* t'écouter. | I should have listened to you.
+- Tu *aurais pu* me le dire ! | You could have told me!
+- On *serait partis* plus tôt. | We would have left earlier.
+
+@ B2-06 | quiz | Regrets quiz
+> Could have, should have. Can you say it?
+- J'aurais ___ te prévenir. | dû / du / devoir | dû | I should have warned you.
+- Si tu m'avais appelé, je ___ venu. | serais / aurais / suis | serais | If you had called me, I would have come.
+- On aurait ___ gagner. | pu / peut / pouvoir | pu | We could have won.
+
+@ B2-07 | words | Idioms with body parts
+> French idioms that make no sense in English.
+- coûter les yeux de la tête | to cost a fortune
+- avoir un poil dans la main | to be very lazy
+- mettre les pieds dans le plat | to put your foot in it
+- casser les pieds à quelqu'un | to get on someone's nerves
+
+@ B2-08 | listen | On the news
+> Can you follow the French evening news?
+- Le gouvernement a annoncé une réforme. | The government has announced a reform.
+- Les prix ont augmenté de trois pour cent. | Prices have risen by three percent.
+- La grève devrait se poursuivre demain. | The strike is expected to continue tomorrow.
+
+@ B2-09 | grammar | Doing two things at once
+> One small word lets you do two things at once.
+= {En}, then a verb ending in A N T, means while doing or by doing.
+- Il cuisine *en chantant*. | He cooks while singing.
+- On apprend *en faisant* des erreurs. | We learn by making mistakes.
+- *En partant* tôt, tu éviteras les bouchons. | By leaving early, you'll avoid the traffic.
+
+@ B2-10 | mistake | After {que}
+> Even French journalists get this wrong.
+- après qu'il soit parti | après qu'il est parti | The event already happened, so {après que} takes a normal tense.
+- avant qu'il part | avant qu'il parte | But {avant que} does take the subjunctive.
+
+@ B2-11 | words | Formal emails
+> Write a French email that sounds professional.
+- Je me permets de vous contacter. | I am taking the liberty of contacting you.
+- Veuillez trouver ci-joint mon CV. | Please find my CV attached.
+- Dans l'attente de votre réponse | Looking forward to your reply
+- Cordialement | Kind regards
+
+@ B2-12 | grammar | Reporting what people said
+> He said that… how French shifts the tense.
+= When the main verb is in the past, the present becomes imperfect, and the future becomes conditional.
+- Il a dit qu'il *était* malade. | He said he was ill.
+- Elle a promis qu'elle *viendrait*. | She promised she would come.
+- Ils ont dit qu'ils *avaient fini*. | They said they had finished.
+
+@ B2-13 | quiz | Connectors quiz
+> Pick the right connector. This is exam level.
+- Il est venu ___ la pluie. | malgré / bien que / pourtant | malgré | He came despite the rain.
+- ___ il soit jeune, il est sage. | Bien qu' / Parce qu' / Puisqu' | Bien qu' | Although he's young, he is wise.
+- Le vol est annulé ___ la tempête. | à cause de / grâce à / afin de | à cause de | The flight is cancelled because of the storm.
+
+@ B2-14 | mistake | Thanks to, or because of
+> Never say {grâce à} about a problem.
+- Grâce à la grève, je suis en retard | À cause de la grève, je suis en retard | {Grâce à} is for good results. {À cause de} is for bad ones.
+- J'ai réussi à cause de toi | J'ai réussi grâce à toi | Thank people with {grâce à}.
+
+@ B2-15 | words | Backwards slang
+> French people flip words around. It's called {verlan}.
+- meuf | woman, from {femme}
+- ouf | crazy, from {fou}
+- relou | annoying, from {lourd}
+- chelou | weird, from {louche}
+
+@ B2-16 | listen | A debate
+> Three lines from a French debate. Do you follow?
+- Vous déformez mes propos. | You're twisting my words.
+- Laissez-moi terminer. | Let me finish.
+- Là n'est pas la question. | That's not the point.
+
+@ B2-17 | grammar | The passive voice
+> French avoids the passive. Do this instead.
+= Use {on} or a reflexive verb to sound more natural.
+- *On* m'a volé mon vélo. | My bike was stolen.
+- Ça *se mange* froid. | It's eaten cold.
+- *On* parle français ici. | French is spoken here.
+
+@ B2-18 | words | Talking about society
+> Discuss serious topics in French.
+- le pouvoir d'achat | purchasing power
+- le réchauffement climatique | global warming
+- le télétravail | working from home
+- lutter contre les inégalités | to fight against inequality
+
+@ B2-19 | words | Sounding like a local
+> Little expressions that make you sound local.
+- du coup | so, as a result
+- en fait | actually
+- quand même | still, or all the same
+- bref | anyway, long story short
+
+@ B2-20 | quiz | Level B2 final test
+> The last stop. Are you really B2?
+- Bien que ce ___ difficile, j'y arrive. | soit / est / sera | soit | Although it's difficult, I manage.
+- J'aurais ___ te le dire plus tôt. | dû / devais / dois | dû | I should have told you sooner.
+- Il a dit qu'il ___ demain. | viendrait / viendra / vienne | viendrait | He said he would come tomorrow.

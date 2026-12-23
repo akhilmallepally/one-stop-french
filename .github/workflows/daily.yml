@@ -1,0 +1,64 @@
+name: French videos
+on:
+  schedule:
+    - cron: "17 19 * * *"      # 00:47 in India. Makes the coming day's videos and schedules them
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "preview = make videos only. voices = hear the five men. check = test Buffer. post = make and schedule"
+        type: choice
+        options: [preview, voices, check, post]
+        default: preview
+      lessons:
+        description: "Optional lesson ids, e.g. A0-01 A1-04"
+        default: ""
+permissions:
+  contents: write
+  issues: write
+concurrency: french-videos
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      MODE: ${{ inputs.mode || 'post' }}
+      PICK: ${{ inputs.lessons }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Is posting switched on?
+        id: on
+        run: |
+          if [ -z "$BUFFER_API_KEY" ] && [ "$MODE" != "preview" ] && [ "$MODE" != "voices" ]; then
+            echo "::warning::No BUFFER_API_KEY secret yet, so nothing was made or posted."; echo "go=no" >> "$GITHUB_OUTPUT"
+          else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-python@v5
+        if: steps.on.outputs.go == 'yes'
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/cache@v4
+        if: steps.on.outputs.go == 'yes'
+        with:
+          path: |
+            models
+            ~/.cache/supertonic3
+          key: voices-supertonic3-1
+      - name: Install
+        if: steps.on.outputs.go == 'yes'
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+          which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Make the videos
+        if: steps.on.outputs.go == 'yes'
+        run: python run.py "$MODE" $PICK
+      - name: Remember what was posted
+        if: always() && steps.on.outputs.go == 'yes'
+        run: |
+          [ -f state.json ] || exit 0
+          git config user.name "french-videos"; git config user.email "actions@users.noreply.github.com"
+          git add state.json; git diff --cached --quiet && exit 0
+          git commit -m "Update posting record"; git pull --rebase; git push
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.on.outputs.go == 'yes'
+        with: { name: videos, path: out/, retention-days: 7, if-no-files-found: ignore }

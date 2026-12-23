@@ -1,0 +1,27 @@
+# ---- Your channel ----
+brand: "One Stop French"
+handle: "@onestopfrench"           # shown on the last screen
+website: "frenchproperly.com"       # shown small at the top, on the last screen and in captions. "" hides it
+follow_line: "Like, follow, and subscribe to One Stop French."     # spoken at the end
+website_line: "Go deeper at French Properly dot com."              # spoken at the very end
+
+# ---- Posting times ----
+timezone: Asia/Kolkata
+post_times: ["08:30", "13:00", "19:30"]   # one lesson per time: 3 times = 3 posts a day, delete one for 2
+
+# ---- Where to post ----  (Buffer's free plan allows 3 channels)
+platforms: [youtube, instagram, tiktok]
+label_as_ai: true            # tells the platforms that the voice is computer-made
+
+# ---- Voice ----
+voice:
+  engine: supertonic         # one man for French and English. Free, runs on GitHub's machine
+  person: M1                 # M1, M2, M3, M4 or M5 are men, F1 to F5 women. Run "voices" to hear them
+  french_speed: 0.95
+  slow_speed: 0.75           # the "repeat after me" pass
+  english_speed: 1.05
+  # second choice, engine: kokoro. It has only a woman for French, so two people speak
+  kokoro_french: ff_siwis
+  kokoro_english: am_michael
+music_volume: 0              # voice only. Use 0.05 to 0.10 if you ever want soft music behind it
+hashtags: "#learnfrench #french #frenchlesson #languagelearning"
