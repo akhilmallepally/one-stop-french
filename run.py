@@ -35,7 +35,7 @@ def next_times(cfg, p, used, n, now=None):
 
 def main():
     mode, picked = (sys.argv[1:2] or ["preview"])[0], sys.argv[2:]
-    cfg = yaml.safe_load(open("config.yml", encoding="utf8")); all_ = lessons.load(); state = load_state()
+    cfg = yaml.safe_load(open("config.yml", encoding="utf8")); all_ = lessons.posting_order(lessons.load()); state = load_state()
     if mode == "check":
         for s, c in post.channels().items(): print(f"connected: {s:10} {c['name']}")
         return 0
@@ -70,7 +70,7 @@ def main():
     voice, failed = None, 0
     for i, l in enumerate(all_):
         if l["id"] not in plan: continue
-        nxt = all_[i + 1] if i + 1 < len(all_) else None; out = f"out/{l['id']}.mp4"; mark = fingerprint(l, nxt, cfg)
+        nxt = lessons.following(all_, l); out = f"out/{l['id']}.mp4"; mark = fingerprint(l, nxt, cfg)
         try:
             url = post.existing(out) if mode == "post" and state["made"].get(l["id"]) == mark else None
             if url: print(f"using the finished video of {l['id']}")

@@ -1,7 +1,9 @@
 """Hands finished videos to Buffer, which publishes them to YouTube, Instagram and TikTok."""
 import os, subprocess, requests
-from lessons import plain, fill
+from lessons import plain, fill, GOALS
 API = os.environ.get("BUFFER_API_URL", "https://api.buffer.com")
+
+TAGS = {"CA": "#tcfcanada #tefcanada #expressentry #canadapr", "FR": "#livinginfrance #movingtofrance #titredesejour", "EX": "#tcf #tef #delfb2"}
 
 class Unsure(Exception):
     """The connection broke after sending, so the post may or may not exist."""
@@ -32,6 +34,7 @@ def channels():
 def words_list(l):
     k = l["type"]
     ex = l["examples"]
+    if k == "facts": return [f"• {plain(i[0])}: {plain(i[1])}" for i in l["items"]]
     return [f"• {plain(i[0])} = {plain(i[1])}" + (f"\n   {ex[n][0]}" if n in ex else "") if k in ("words", "grammar", "listen") else
             f"✗ {plain(i[0])}\n✓ {plain(i[1])}" if k == "mistake" else
             f"• {fill(i[0], i[2])} = {i[3]}" for n, i in enumerate(l["items"])]
@@ -40,14 +43,15 @@ def text(l, cfg, platform):
     hook, lv = plain(l["hook"]), l["level"]
     spoil = l["type"] in ("quiz", "listen")
     body = ("Tell me your score in the comments!" if l["type"] == "quiz" else "How many did you catch? Tell me in the comments!") if spoil else "\n".join(words_list(l))
-    end = f"Level {lv}, lesson {int(l['id'].split('-')[1])}. Follow {cfg['handle']} for the whole series, from A0 to B2."
+    end = (GOALS[lv] if lv in GOALS else f"Level {lv}, lesson {int(l['id'].split('-')[1])}") + f". Follow {cfg['handle']} for the whole series, from A0 to B2."
+    if l["type"] == "facts": end += "\nGeneral information, not legal advice. Check the official website for today's rules."
     if cfg["website"]: end += f"\nGo deeper: {cfg['website']}" + ("" if platform == "youtube" else " (link in bio)")
     if cfg["voice"]["engine"] == "supertonic": end += "\nVoice: computer-made with Supertonic." if platform == "youtube" else ""
     if cfg["voice"]["engine"] == "kokoro": end += "\nVoice: Kokoro TTS (French voice trained on the SIWIS dataset, CC BY)." if platform == "youtube" else ""
-    return f"{hook}\n\n{body}\n\n{end}\n\n{cfg['hashtags']} #{lv.lower()}french" + (" #shorts" if platform == "youtube" else "")
+    return f"{hook}\n\n{body}\n\n{end}\n\n{cfg['hashtags']} {TAGS.get(lv, '#' + lv.lower() + 'french')}" + (" #shorts" if platform == "youtube" else "")
 
 def title(l):
-    tail = f" | French {l['level']}"
+    tail = " | " + GOALS.get(l["level"], "French " + l["level"])
     h = plain(l["hook"])
     if len(h) + len(tail) > 95: h = plain(l["title"])
     return h + tail

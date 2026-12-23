@@ -1,0 +1,101 @@
+# Lessons for people with a goal: CA = moving to Canada, FR = living in France, EX = French exams.
+# Same format as lessons.txt, plus one more type:
+#     facts : short label | plain English explanation
+# One of these goes out after every two lessons of the main series.
+# Facts checked on 23 December 2026: canada.ca, lefrancaisdesaffaires.fr, service-public.gouv.fr.
+
+@ CA-01 | facts | French levels for Canada
+> Moving to Canada with French? Remember this number.
+- NCLC 7 | You need it in reading, writing, listening and speaking, for Canada's French language draws.
+- About B2 | That is roughly what it means on the European scale.
+- 2 tests | For Express Entry, Canada accepts TEF Canada and TCF Canada.
+- Check first | Rules change, so read the official Canada website before you book.
+
+@ FR-01 | facts | French levels for France
+> Living in France? This is the French level you need.
+- A2 | For a first multi-year residence card.
+- B1 | For a first ten-year resident card.
+- B2 | For French citizenship.
+- Civic exam | Since January 2026, many people need to pass this too.
+- Check first | Some people are exempt. Read the official Service Public website.
+
+@ EX-01 | words | Buying time in the speaking test
+> Mind goes blank in the exam? Say one of these.
+- Laissez-moi réfléchir un instant. | Let me think for a moment.
+- C'est une bonne question. | That's a good question.
+- Pouvez-vous répéter, s'il vous plaît ? | Could you repeat that, please?
+- Ce que je veux dire, c'est que… | What I mean is that…
++ Ce que je veux dire, c'est que c'est trop cher. | What I mean is that it's too expensive.
+
+@ CA-02 | facts | TCF or TEF Canada
+> TCF Canada or TEF Canada? Here's the difference.
+- Same value | Canada accepts both for Express Entry.
+- TCF speaking | Three tasks, in about twelve minutes.
+- TEF speaking | Two role plays, in fifteen minutes. You ask for information, then you convince a friend.
+- Listening | Thirty-nine questions on the TCF. Forty on the TEF.
+- Our tip | Try a sample of each, then choose the one that feels easier.
+
+@ FR-02 | words | At the {préfecture}
+> Appointment at the {préfecture}? Learn these first.
+- J'ai rendez-vous à dix heures. | I have an appointment at ten.
+- Je viens renouveler mon titre de séjour. | I'm here to renew my residence permit.
+- Quels documents faut-il fournir ? | Which documents do I need to provide?
+- Voici mon justificatif de domicile. | Here is my proof of address.
+
+@ CA-03 | words | Introducing yourself in the test
+> In the TCF speaking test, you talk about yourself first.
+- Je m'appelle Maya et j'ai trente ans. | My name is Maya and I'm thirty.
+- Je travaille dans l'informatique. | I work in IT.
+- J'habite à Toronto depuis deux ans. | I've lived in Toronto for two years.
+- J'apprends le français pour rester au Canada. | I'm learning French to stay in Canada.
+
+@ EX-02 | words | Opinions at level B2
+> Give your opinion like a B2 speaker.
+- Je suis convaincu que c'est possible. | I'm convinced that it's possible.
+- D'un côté, c'est pratique. De l'autre, c'est cher. | On one hand, it's practical. On the other, it's expensive.
+- Il ne faut pas oublier le prix. | We mustn't forget the price.
+- C'est pour cette raison que j'ai changé d'avis. | That's why I changed my mind.
+
+@ FR-03 | words | Opening a bank account
+> Open a French bank account without panicking.
+- Je voudrais ouvrir un compte. | I'd like to open an account.
+- Quels sont les frais ? | What are the fees?
+- un RIB | your bank details, for salary and bills
++ Il me faut un RIB. | I need my bank details.
+- Ma carte ne marche pas. | My card isn't working.
+
+@ CA-04 | words | Québec French
+> Your textbook never taught you this Québec French.
+- un char | a car
++ Mon char est en panne. | My car has broken down.
+- magasiner | to go shopping
++ On va magasiner samedi. | We're going shopping on Saturday.
+- la fin de semaine | the weekend
++ Bonne fin de semaine ! | Have a good weekend!
+- Bienvenue ! | You're welcome, in Québec
++ Merci beaucoup ! Bienvenue ! | Thank you very much! You're welcome!
+
+@ EX-03 | facts | Easy points you lose
+> These exam mistakes cost you easy points.
+- One-line answers | Explain why, then add an example.
+- Always saying {tu} | In a formal role play, use {vous}.
+- One weak skill | Canada looks at each skill on its own, so practise your worst one.
+- No clock | Practise with a timer. The TCF speaking test lasts only about twelve minutes.
+
+@ CA-05 | words | Renting in Montréal
+> Renting in Montréal? You'll need these words.
+- le loyer | the rent
++ Le loyer est de mille dollars. | The rent is a thousand dollars.
+- le bail | the lease
++ Je dois signer le bail. | I have to sign the lease.
+- un quatre et demie | usually a two-bedroom flat
++ Je cherche un quatre et demie. | I'm looking for a two-bedroom flat.
+- le chauffage | the heating
++ Est-ce que le chauffage est inclus ? | Is the heating included?
+
+@ FR-04 | words | Calling the doctor
+> Book a French doctor by phone in 4 sentences.
+- Bonjour, je voudrais prendre rendez-vous. | Hello, I'd like to make an appointment.
+- C'est pour une consultation. | It's for a consultation.
+- Vous avez quelque chose demain matin ? | Do you have anything tomorrow morning?
+- C'est assez urgent. | It's quite urgent.

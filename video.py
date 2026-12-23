@@ -36,6 +36,9 @@ def timeline(lesson, nxt, cfg, voice):
             if n in lesson["examples"]:
                 s["ex"] = lesson["examples"][n]
                 c["ex"] = say(fr(s["ex"][0]), .5 * P); c["exen"] = say(calm(s["ex"][1]), .75 * P)
+        elif kind == "facts":
+            s = stop("words", fr=it[0].replace("{", "").replace("}", ""), en=it[1], hint=""); c = s["cue"]
+            t += TRAVEL; c["again"] = say(calm(it[0]), .4 * P); c["en"] = say(calm(it[1]), .9 * P)
         elif kind == "listen":
             s = stop("listen", fr=it[0], en=it[1]); c = s["cue"]
             t += TRAVEL; c["fr"] = say(fr(it[0]), 1.0 * P); c["slow"] = say(fr(it[0], True), 1.3 * P)

@@ -17,7 +17,7 @@
 | What | Where |
 |---|---|
 | Channel name, handle, website, ending words, posting times, 2 or 3 a day, platforms | `config.yml` |
-| Lessons, and adding new ones | `lessons.txt` (the format is explained at the top) |
+| Lessons, and adding new ones | `lessons.txt`, and `goals.txt` for Canada, France and exams (the format is explained at the top) |
 | Look of the videos | `stage.html` |
 
 The 100 lessons last 33 days on Instagram and 100 days on YouTube. You get a GitHub issue when they run low.

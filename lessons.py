@@ -1,7 +1,8 @@
 """Reads and checks lessons.txt."""
 import re, sys
-TYPES = {"words": (2, 3), "grammar": (2, 3), "listen": (2, 2), "mistake": (3, 3), "quiz": (4, 4)}
-COLOURS = {"A0": "#00764A", "A1": "#0B4FA8", "A2": "#AE1F6E", "B1": "#BF4208", "B2": "#50309A"}
+TYPES = {"words": (2, 3), "grammar": (2, 3), "listen": (2, 2), "mistake": (3, 3), "quiz": (4, 4), "facts": (2, 2)}
+GOALS = {"CA": "French for Canada", "FR": "Life in France", "EX": "French exams"}
+COLOURS = {"A0": "#00764A", "A1": "#0B4FA8", "A2": "#AE1F6E", "B1": "#BF4208", "B2": "#50309A", "CA": "#B3241C", "FR": "#1D3A8F", "EX": "#0A646E"}
 
 def plain(s):
     return re.sub(r"[{}*]", "", s)
@@ -10,7 +11,27 @@ def fill(question, answer):
     s = question.replace("___", answer)
     return re.sub(r"(['’]) (?=\w)", r"\1", s)
 
-def load(path="lessons.txt"):
+def load(*paths):
+    out = [l for p in paths or ("lessons.txt", "goals.txt") for l in read(p)]
+    check(out)
+    return out
+
+def is_goal(l): return l["level"] in GOALS
+
+def posting_order(ls):
+    """The series, with one goal lesson after every two series lessons (the first comes after three)."""
+    series, goals, out = [l for l in ls if not is_goal(l)], [l for l in ls if is_goal(l)], []
+    for n, l in enumerate(series, 1):
+        out.append(l)
+        if n >= 3 and n % 2 and goals: out.append(goals.pop(0))
+    return out + goals
+
+def following(ls, l):
+    """What the ending announces: the next one of the same kind. Goal lessons go round in a circle."""
+    same = [x for x in ls if is_goal(x) == is_goal(l)]; i = same.index(l) + 1
+    return same[i] if i < len(same) else same[0] if is_goal(l) else None
+
+def read(path):
     out, cur = [], None
     for n, line in enumerate(open(path, encoding="utf8"), 1):
         line = line.strip()
@@ -29,7 +50,6 @@ def load(path="lessons.txt"):
             if len(parts) != 2 or not cur["items"] or cur["type"] not in ("words", "grammar"): raise ValueError(f"line {n}: an example is + French | English, under a word")
             cur["examples"][len(cur["items"]) - 1] = parts
         else: raise ValueError(f"line {n}: must start with @ > = - + or #")
-    check(out)
     return out
 
 def check(lessons):
@@ -39,7 +59,7 @@ def check(lessons):
         def e(m): bad.append(f"{i}: {m}")
         if i in seen: e("this id is used twice")
         seen.add(i)
-        if l["level"] not in COLOURS: e("id must start with A0, A1, A2, B1 or B2")
+        if l["level"] not in COLOURS: e("id must start with A0, A1, A2, B1, B2, CA, FR or EX")
         if l["type"] not in TYPES: e(f"unknown type {l['type']}"); continue
         if not l["hook"]: e("no hook line")
         if not 2 <= len(l["items"]) <= 6: e("needs 2 to 6 items")
