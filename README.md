@@ -1,13 +1,13 @@
 # One Stop French: videos on autopilot
 
-100 lessons from A0 to B2. Every night it makes the next 3 videos and schedules them on YouTube Shorts, Instagram Reels and TikTok.
+100 lessons from A0 to B2. Every night it makes the next 3 videos and schedules them on YouTube Shorts and Instagram Reels.
 
 ## Set up once (about 30 minutes)
 
 1. **GitHub.** Make a free account at github.com and a new **Public** repository, for example `one-stop-french`. It must be public: that keeps the machine time free and gives Buffer a link to each video.
 2. **Upload.** Unzip this folder. On the repository page choose *Add file > Upload files* and drag in everything inside the folder, including the `.github` folder, then *Commit changes*. On a Mac, press Cmd+Shift+. in Finder to see `.github`.
 3. **First test, with voice.** Open *Actions > French videos > Run workflow*, leave it on `preview` and run it. When it is green, open the run and download `videos` at the bottom. Nothing is posted. Listen to the French before you go on. To choose a different man, run it with `voices`, listen to the five files, and put your favourite in `config.yml` next to `person`.
-4. **Buffer.** Make a free account at buffer.com and connect your YouTube channel, Instagram (switch it to a Professional account first, free in Instagram settings) and TikTok.
+4. **Buffer.** Make a free account at buffer.com and connect your YouTube channel, Instagram (switch it to a Professional account first, free in Instagram settings).
 5. **Key.** In Buffer open *Settings > API* and create a key. In GitHub open *Settings > Secrets and variables > Actions > New repository secret*. Name it `BUFFER_API_KEY`, paste the key, save. Never put the key in a file.
 6. **Check.** Run the workflow with `check`. Its log lists your connected channels.
 7. **Go live.** Run it once with `post`, and look at the queue in Buffer. **From the moment the key is saved, the nightly run posts on its own.** To pause, open *Actions > French videos > ... > Disable workflow*.
