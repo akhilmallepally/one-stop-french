@@ -17,11 +17,13 @@ label_as_ai: true            # tells the platforms that the voice is computer-ma
 voice:
   engine: supertonic         # one man for French and English. Free, runs on GitHub's machine
   person: M1                 # M1, M2, M3, M4 or M5 are men, F1 to F5 women. Run "voices" to hear them
-  french_speed: 0.95
-  slow_speed: 0.75           # the "repeat after me" pass
-  english_speed: 1.05
+  french_speed: 0.9          # French words and sentences. Lower is slower
+  slow_times: 1.4            # the "repeat after me" pass takes this many times longer
+  english_speed: 1.05        # the fast opening and the ending
+  meaning_speed: 0.95        # English meanings and explanations
   # second choice, engine: kokoro. It has only a woman for French, so two people speak
   kokoro_french: ff_siwis
   kokoro_english: am_michael
+pauses: 1.0                  # length of the pauses in the lesson. 1.2 is calmer, 0.8 is quicker
 music_volume: 0              # voice only. Use 0.05 to 0.10 if you ever want soft music behind it
 hashtags: "#learnfrench #french #frenchlesson #languagelearning"

@@ -6,29 +6,43 @@
 #     words / grammar : French | English | say-it-like hint (optional)   *stars* = coloured part
 #     listen          : French | English
 #     mistake         : wrong French | right French | reason
+#     + under a word : an example with it, French | English (words and grammar only)
 #     quiz            : sentence with ___ | option / option / option | right option | English
 
 @ A0-01 | words | Saying hello
-> Learn 4 French greetings in 30 seconds.
+> Learn 4 French greetings you can use today.
 - Bonjour | Hello | bohn-zhoor
++ Bonjour, Franck ! | Hello, Franck!
 - Salut | Hi, to a friend | sah-lew
++ Salut, Léa ! | Hi, Léa!
 - Bonsoir | Good evening | bohn-swahr
++ Bonsoir, madame. | Good evening, madam.
 - Au revoir | Goodbye | oh ruh-vwahr
++ Au revoir, à demain ! | Goodbye, see you tomorrow!
 
 @ A0-02 | words | Polite words
 > These 4 polite words open every door in France.
 - Merci | Thank you | mehr-see
++ Merci beaucoup, Franck ! | Thank you very much, Franck!
 - S'il vous plaît | Please | seel voo pleh
++ Un café, s'il vous plaît. | A coffee, please.
 - Pardon | Sorry, or excuse me | pahr-dohn
++ Pardon, monsieur. | Excuse me, sir.
 - De rien | You're welcome | duh ryehn
++ De rien, Franck ! | You're welcome, Franck!
 
 @ A0-03 | words | Numbers one to five
 > Count to five in French before this video ends.
 - Un | One | uhn
++ J'ai un frère. | I have one brother.
 - Deux | Two | duh
++ Deux cafés, merci. | Two coffees, thanks.
 - Trois | Three | trwah
++ J'ai trois chats. | I have three cats.
 - Quatre | Four | kahtr
++ Il est quatre heures. | It's four o'clock.
 - Cinq | Five | sank
++ Dans cinq minutes. | In five minutes.
 
 @ A0-04 | listen | Did you hear that greeting
 > Can you understand these 3 French greetings by ear?
@@ -39,9 +53,13 @@
 @ A0-05 | words | How are you
 > How to ask how are you in French, and answer.
 - Ça va ? | How's it going? | sah vah
++ Salut Léa, ça va ? | Hi Léa, how's it going?
 - Oui, ça va. | Yes, I'm fine. | wee, sah vah
++ Oui, ça va, merci. | Yes, I'm fine, thanks.
 - Très bien, merci. | Very well, thanks. | treh byehn
++ Très bien, merci, et vous ? | Very well, thanks, and you?
 - Et toi ? | And you? | ay twah
++ Ça va bien, et toi ? | I'm good, and you?
 
 @ A0-06 | quiz | Greetings quiz
 > Quiz: can you greet people in French?
@@ -52,16 +70,22 @@
 @ A0-07 | words | Numbers six to ten
 > From six to ten: finish counting in French.
 - Six | Six | sees
++ Il est six heures. | It's six o'clock.
 - Sept | Seven | set
++ Une semaine, c'est sept jours. | A week is seven days.
 - Huit | Eight | weet
++ Il a huit ans. | He's eight years old.
 - Neuf | Nine | nuhf
++ Le train est à neuf heures. | The train is at nine.
 - Dix | Ten | dees
++ Ça fait dix euros. | That's ten euros.
 
 @ A0-08 | words | Introducing yourself
 > Introduce yourself in French with just 3 sentences.
 - Je m'appelle Maya. | My name is Maya. | zhuh mah-pell
 - J'ai vingt ans. | I'm twenty years old. | zhay vahn tahn
 - Enchanté ! | Nice to meet you! | ahn-shahn-tay
++ Enchanté, Franck ! | Nice to meet you, Franck!
 
 @ A0-09 | mistake | Your first big mistake
 > Stop saying {je suis vingt ans}.
@@ -71,32 +95,49 @@
 @ A0-10 | words | Colours
 > 5 French colours you will see everywhere.
 - Rouge | Red | roozh
++ La voiture est rouge. | The car is red.
 - Bleu | Blue | bluh
++ Le ciel est bleu. | The sky is blue.
 - Vert | Green | vehr
++ Le thé est vert. | The tea is green.
 - Jaune | Yellow | zhohn
++ Le citron est jaune. | The lemon is yellow.
 - Noir | Black | nwahr
++ Le chat est noir. | The cat is black.
 
 @ A0-11 | words | Days of the week
 > All 7 days in French. Say them out loud with me.
 - lundi, mardi | Monday, Tuesday | luhn-dee, mahr-dee
++ À lundi, Franck ! | See you on Monday, Franck!
 - mercredi, jeudi | Wednesday, Thursday | mehr-kruh-dee, zhuh-dee
++ Je travaille mercredi. | I work on Wednesday.
 - vendredi | Friday | vahn-druh-dee
++ À vendredi ! | See you on Friday!
 - samedi, dimanche | Saturday, Sunday | sahm-dee, dee-mahnsh
++ Dimanche, je dors. | On Sunday, I sleep.
 
 @ A0-12 | grammar | {Le} or {la}
 > Why does French have two words for “the”?
 = Every French noun is masculine or feminine. Learn the little word together with the noun.
 - *le* livre | the book, masculine
++ Le livre est bleu. | The book is blue.
 - *la* table | the table, feminine
++ La table est petite. | The table is small.
 - *l'*école | the school, before a vowel
++ L'école est fermée. | The school is closed.
 - *les* livres | the books, plural
++ Les livres sont chers. | The books are expensive.
 
 @ A0-13 | words | Family
 > Talk about your family in French.
 - ma mère | my mother | mah mehr
++ Ma mère s'appelle Anne. | My mother's name is Anne.
 - mon père | my father | mohn pehr
++ Mon père est grand. | My father is tall.
 - ma sœur | my sister | mah suhr
++ Ma sœur a dix ans. | My sister is ten.
 - mon frère | my brother | mohn frehr
++ Mon frère parle français. | My brother speaks French.
 
 @ A0-14 | quiz | {Le} or {la} quiz
 > {Le}, {la} or {les}? Watch out for number 3.
@@ -107,9 +148,13 @@
 @ A0-15 | words | Yes, no, maybe
 > Tiny French words you'll use every single day.
 - Oui | Yes | wee
++ Oui, merci ! | Yes, thank you!
 - Non | No | nohn
++ Non merci, ça va. | No thanks, I'm fine.
 - Peut-être | Maybe | puh-tetr
++ Peut-être demain. | Maybe tomorrow.
 - D'accord | Okay | dah-kor
++ D'accord, à demain ! | Okay, see you tomorrow!
 
 @ A0-16 | listen | Numbers by ear
 > Can you catch these French numbers?
@@ -120,10 +165,15 @@
 @ A0-17 | words | Food basics
 > 5 food words to know before your first bakery visit.
 - le pain | the bread | luh pan
++ Le pain est chaud. | The bread is warm.
 - l'eau | the water | loh
++ L'eau est froide. | The water is cold.
 - le café | the coffee | luh kah-fay
++ J'aime le café. | I like coffee.
 - le fromage | the cheese | luh froh-mahzh
++ J'adore le fromage ! | I love cheese!
 - la pomme | the apple | lah pohm
++ La pomme est rouge. | The apple is red.
 
 @ A0-18 | words | When you're lost
 > Lost in a French conversation? Say one of these.
@@ -146,11 +196,17 @@
 > Learn the most important French verb: {être}.
 = {Être} means to be. It changes with every person.
 - je *suis* | I am
++ Je suis content. | I'm happy.
 - tu *es* | you are
++ Tu es prêt ? | Are you ready?
 - il *est*, elle *est* | he is, she is
++ Elle est médecin. | She's a doctor.
 - nous *sommes* | we are
++ Nous sommes en retard. | We're late.
 - vous *êtes* | you are, formal or plural
++ Vous êtes très gentil. | You're very kind.
 - ils *sont* | they are
++ Ils sont à Paris. | They're in Paris.
 
 @ A1-02 | words | Ordering in a café
 > Order in a French café like a regular.
@@ -176,8 +232,11 @@
 > Never get lost in Paris again.
 - Où est le métro ? | Where is the metro?
 - à droite | on the right
++ Tournez à droite. | Turn right.
 - à gauche | on the left
++ C'est à gauche. | It's on the left.
 - tout droit | straight ahead
++ Allez tout droit. | Go straight ahead.
 
 @ A1-06 | mistake | Very good or very well
 > {Je suis bon} does not mean I'm fine.
@@ -185,7 +244,7 @@
 - Je parle français bon | Je parle bien français | Use {bien} with verbs. {Bon} goes with nouns.
 
 @ A1-07 | words | Telling the time
-> Tell the time in French in 30 seconds.
+> Tell the time in French, the easy way.
 - Quelle heure est-il ? | What time is it?
 - Il est trois heures. | It's three o'clock.
 - Il est midi et demi. | It's half past twelve.
@@ -201,10 +260,15 @@
 > One pattern unlocks thousands of French verbs.
 = Take off the E R and add these endings.
 - je parl*e* | I speak
++ Je parle anglais. | I speak English.
 - tu parl*es* | you speak
++ Tu parles trop vite. | You speak too fast.
 - nous parl*ons* | we speak
++ Nous parlons français. | We speak French.
 - vous parl*ez* | you speak, formal or plural
++ Vous parlez bien ! | You speak well!
 - ils parl*ent* | they speak, with a silent ending
++ Ils parlent de toi. | They're talking about you.
 
 @ A1-10 | words | Daily routine
 > Describe your morning in French.
@@ -332,8 +396,11 @@
 @ A2-09 | words | Comparing things
 > Compare anything in French with 4 patterns.
 - plus grand que | taller than
++ Franck est plus grand que moi. | Franck is taller than me.
 - moins cher que | cheaper than
++ Le bus est moins cher que le train. | The bus is cheaper than the train.
 - aussi rapide que | as fast as
++ Le vélo est aussi rapide que le bus. | The bike is as fast as the bus.
 - C'est le meilleur ! | It's the best!
 
 @ A2-10 | mistake | Better or better
@@ -371,9 +438,13 @@
 @ A2-15 | words | How the French really talk
 > Your textbook won't teach you these.
 - Chais pas. | I don't know, from {je ne sais pas}
++ Chais pas, demande à Franck. | I don't know, ask Franck.
 - T'inquiète. | Don't worry
++ T'inquiète, j'arrive. | Don't worry, I'm coming.
 - Ça marche. | That works for me
++ Ça marche, à demain ! | Works for me, see you tomorrow!
 - C'est pas grave. | It's no big deal
++ C'est pas grave, Léa. | It's no big deal, Léa.
 
 @ A2-16 | listen | Fast everyday French
 > Real French is fast. Can you keep up?
@@ -396,10 +467,15 @@
 @ A2-19 | words | Linking your ideas
 > Stop speaking in tiny sentences. Use these.
 - d'abord | first
++ D'abord, je mange. | First, I eat.
 - ensuite | then
++ Ensuite, je pars. | Then I leave.
 - parce que | because
++ Je reste parce qu'il pleut. | I'm staying because it's raining.
 - pourtant | and yet
++ Il est tard, et pourtant il travaille. | It's late, and yet he's working.
 - enfin | finally
++ Enfin, je me couche. | Finally, I go to bed.
 
 @ A2-20 | quiz | Level A2 final test
 > Final test: can you pass level A2?
@@ -438,6 +514,7 @@
 - Je suis tout à fait d'accord. | I completely agree.
 - Je ne suis pas de cet avis. | I don't share that opinion.
 - Tu as raison, mais… | You're right, but…
++ Tu as raison, mais c'est cher. | You're right, but it's expensive.
 - Ça dépend. | It depends.
 
 @ B1-06 | quiz | Subjunctive quiz
@@ -475,8 +552,11 @@
 > French people can't stop talking about food.
 - C'est pas mes oignons. | It's none of my business.
 - raconter des salades | to tell lies
++ Arrête de raconter des salades ! | Stop telling lies!
 - tomber dans les pommes | to faint
++ Elle est tombée dans les pommes. | She fainted.
 - avoir la pêche | to feel full of energy
++ Ce matin, j'ai la pêche ! | This morning, I'm full of energy!
 
 @ B1-12 | grammar | Joining sentences
 > Join two French sentences like a pro.
@@ -520,16 +600,23 @@
 @ B1-18 | words | Slang you'll actually hear
 > Everyday French slang, explained.
 - un truc | a thing
++ J'ai oublié un truc. | I forgot something.
 - le boulot | work, or a job
++ Je vais au boulot. | I'm going to work.
 - bouquin | book
++ Ce bouquin est super. | This book is great.
 - Ça craint. | That sucks
 - être crevé | to be exhausted
++ Je suis crevé ! | I'm exhausted!
 
 @ B1-19 | words | Telling a story
 > Tell a story in French that people will follow.
 - Figure-toi que… | You won't believe it, but…
++ Figure-toi que j'ai gagné ! | You won't believe it, but I won!
 - tout à coup | suddenly
++ Tout à coup, il a crié. | Suddenly, he shouted.
 - au bout d'une heure | after an hour
++ Au bout d'une heure, je suis parti. | After an hour, I left.
 - Finalement, tout s'est bien passé. | In the end, everything went well.
 
 @ B1-20 | quiz | Level B1 final test
@@ -542,8 +629,11 @@
 > Structure your ideas like a French essay.
 - Tout d'abord, il convient de noter que… | First of all, it should be noted that…
 - En outre | Furthermore
++ En outre, le prix a baissé. | Furthermore, the price has dropped.
 - En revanche | On the other hand
++ En revanche, c'est plus long. | On the other hand, it takes longer.
 - En somme | All in all
++ En somme, c'est un succès. | All in all, it's a success.
 
 @ B2-02 | grammar | Although and unless
 > These two expressions force the subjunctive.
@@ -558,6 +648,7 @@
 - C'est loin d'être évident. | It's far from obvious.
 - Cela reste à prouver. | That remains to be proven.
 - dans une certaine mesure | to a certain extent
++ Il a raison, dans une certaine mesure. | He's right, to a certain extent.
 
 @ B2-04 | mistake | Two classic slips
 > Even French people argue about these two.
@@ -580,9 +671,13 @@
 @ B2-07 | words | Idioms with body parts
 > French idioms that make no sense in English.
 - coûter les yeux de la tête | to cost a fortune
++ Ça m'a coûté les yeux de la tête. | It cost me a fortune.
 - avoir un poil dans la main | to be very lazy
++ Il a un poil dans la main. | He's very lazy.
 - mettre les pieds dans le plat | to put your foot in it
++ J'ai encore mis les pieds dans le plat. | I put my foot in it again.
 - casser les pieds à quelqu'un | to get on someone's nerves
++ Tu me casses les pieds ! | You're getting on my nerves!
 
 @ B2-08 | listen | On the news
 > Can you follow the French evening news?
@@ -607,7 +702,9 @@
 - Je me permets de vous contacter. | I am taking the liberty of contacting you.
 - Veuillez trouver ci-joint mon CV. | Please find my CV attached.
 - Dans l'attente de votre réponse | Looking forward to your reply
++ Dans l'attente de votre réponse, cordialement. | Looking forward to your reply, kind regards.
 - Cordialement | Kind regards
++ Cordialement, Franck Martin. | Kind regards, Franck Martin.
 
 @ B2-12 | grammar | Reporting what people said
 > He said that… how French shifts the tense.
@@ -630,9 +727,13 @@
 @ B2-15 | words | Backwards slang
 > French people flip words around. It's called {verlan}.
 - meuf | woman, from {femme}
++ C'est qui, cette meuf ? | Who's that woman?
 - ouf | crazy, from {fou}
++ C'est un truc de ouf ! | That's crazy!
 - relou | annoying, from {lourd}
++ Il est trop relou. | He's so annoying.
 - chelou | weird, from {louche}
++ C'est chelou, non ? | That's weird, isn't it?
 
 @ B2-16 | listen | A debate
 > Three lines from a French debate. Do you follow?
@@ -650,16 +751,24 @@
 @ B2-18 | words | Talking about society
 > Discuss serious topics in French.
 - le pouvoir d'achat | purchasing power
++ Le pouvoir d'achat baisse. | Purchasing power is falling.
 - le réchauffement climatique | global warming
++ Le réchauffement climatique s'accélère. | Global warming is speeding up.
 - le télétravail | working from home
++ Je suis en télétravail le lundi. | I work from home on Mondays.
 - lutter contre les inégalités | to fight against inequality
++ Il faut lutter contre les inégalités. | We must fight against inequality.
 
 @ B2-19 | words | Sounding like a local
 > Little expressions that make you sound local.
 - du coup | so, as a result
++ Il pleut, du coup je reste. | It's raining, so I'm staying.
 - en fait | actually
++ En fait, j'ai changé d'avis. | Actually, I changed my mind.
 - quand même | still, or all the same
++ Il pleut, mais j'y vais quand même. | It's raining, but I'm going all the same.
 - bref | anyway, long story short
++ Bref, on est rentrés. | Anyway, we went home.
 
 @ B2-20 | quiz | Level B2 final test
 > The last stop. Are you really B2?

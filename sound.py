@@ -1,5 +1,5 @@
 """Voices, music and sound effects. Everything is made here, so there is nothing to license per video."""
-import os, re, urllib.request, wave, zlib
+import os, re, subprocess, urllib.request, wave, zlib
 import numpy as np
 SR = 44100
 MODEL_URL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
@@ -9,6 +9,13 @@ def trim(a, pad=0.04):
     if not len(loud): return a
     p = int(pad * SR)
     return a[max(0, loud[0] - p): loud[-1] + p]
+
+def stretch(a, times):
+    """Slower without changing the voice's pitch."""
+    if abs(times - 1) < .03: return a
+    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"atempo={max(.5, 1 / times):.4f}",
+                        "-f", "f32le", "-"], input=a.astype("<f4").tobytes(), capture_output=True, check=True)
+    return np.frombuffer(r.stdout, "<f4").copy()
 
 class Voice:
     def __init__(self, cfg, silent=False):
@@ -27,10 +34,12 @@ class Voice:
         from kokoro_onnx import Kokoro
         self.k = Kokoro("models/kokoro-v1.0.onnx", "models/voices-v1.0.bin")
 
-    def one(self, text, lang, slow=False):
+    def one(self, text, lang, slow=False, calm=False):
         text = re.sub(r"[*{}“”]", "", text).replace("…", "...").strip()
         c = self.cfg
-        speed = c["slow_speed"] if slow else c["french_speed"] if lang == "fr" else c["english_speed"]
+        speed = c["french_speed"] if lang == "fr" else c["meaning_speed"] if calm else c["english_speed"]
+        if slow:                              # the engine barely slows short words down, so stretch its normal reading
+            return stretch(self.one(text, lang), c["slow_times"])
         if self.silent:                       # timing preview without a voice
             return np.zeros(int(SR * (0.35 + len(text) * 0.062 / speed)), np.float32)
         key = (text, lang, speed)
@@ -46,15 +55,16 @@ class Voice:
                 a = np.interp(np.arange(int(len(a) * SR / sr)) * sr / SR, np.arange(len(a)), a)
             a = trim(np.asarray(a, np.float32).ravel())
             if len(a) < SR * 0.12: raise RuntimeError(f"the voice produced nothing for: {text}")
+            if lang == "fr" and len(a) < SR * .9: a = stretch(a, 1.15)      # single words go by too fast
             self.cache[key] = a * (0.12 / max(1e-4, float(np.sqrt(np.mean(a ** 2)))))
         return self.cache[key]
 
-    def mixed(self, text):
+    def mixed(self, text, calm=False):
         """English text; anything in {braces} is read by the French voice."""
         parts = []
         for i, p in enumerate(re.split(r"[{}]", text)):
             if not re.search(r"\w", p): continue
-            parts += [self.one(p.strip(" ,.;:") if i % 2 == 0 and i else p, "fr" if i % 2 else "en"), np.zeros(int(.05 * SR), np.float32)]
+            parts += [self.one(p.strip(" ,.;:") if i % 2 == 0 and i else p, "fr" if i % 2 else "en", calm=calm), np.zeros(int(.05 * SR), np.float32)]
         return np.concatenate(parts)
 
 def note(f, dur, vol, decay=5.0):

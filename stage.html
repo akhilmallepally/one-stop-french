@@ -25,6 +25,9 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--c);font-family:
 .en{font-size:62px;font-weight:500;line-height:1.18;margin-top:38px}
 .hint{font-size:44px;font-weight:500;margin-top:30px;opacity:.9}
 .lab{font-size:38px;font-weight:700;margin-bottom:22px}
+.ex{margin-top:40px;padding:26px 36px 28px;border-radius:18px;background:rgba(0,0,0,.28);font-size:58px;font-weight:700;line-height:1.16}
+.ex p{font-size:44px;font-weight:500;line-height:1.2;margin-top:10px}
+.ex .w.on{color:var(--hi)}
 .hook{font-size:116px;font-weight:700;line-height:1.04;letter-spacing:-.025em}
 em{font-style:normal;color:var(--hi)}
 .rule{font-size:56px;font-weight:500;line-height:1.24;margin-top:52px}
@@ -71,7 +74,7 @@ function html(s,i,n){
      +`<div class="asks">${Object.entries(ic).map(([k,p])=>`<span class="ask"><svg viewBox="0 0 64 64" width="62" height="62"><path d="${p}" fill="currentColor"/></svg>${k}</span>`).join('')}</div>`
      +`<div class="handle" data-c="follow">${esc(s.handle)}</div>`+(s.site?`<div class="site" data-c="site">Go deeper: <b>${esc(s.site)}</b></div>`:'')}
   const L=lab(`${i} of ${n}`);
-  if(s.kind==='words')return L+plate(s.fr)+(s.hint?`<div class="hint">Say: ${esc(s.hint)}</div>`:'')+`<div class="en" data-c="en">${mix(s.en)}</div>`;
+  if(s.kind==='words')return L+plate(s.fr)+(s.hint?`<div class="hint">Say: ${esc(s.hint)}</div>`:'')+`<div class="en" data-c="en">${mix(s.en)}</div>`+(s.ex?`<div class="ex" data-c="ex">${words(s.ex[0])}<p data-c="exen">${mix(s.ex[1])}</p></div>`:'');
   if(s.kind==='listen')return L+`<div style="position:relative"><div class="plate abs" id="b${i}" style="left:0;right:0"><div class="bars">${'<i></i>'.repeat(15)}</div></div><div data-c="show">${plate(s.fr)}</div></div><div class="en" data-c="en">${mix(s.en)}</div>`;
   if(s.kind==='mistake')return lab('Not this')+`<div class="plate bad" data-fit="84"><s>${esc(s.wrong)}</s></div><div data-c="again" style="margin-top:44px">${lab('Say this')}${plate(s.fr)}</div><div class="en" data-c="why" style="font-size:52px">${mix(s.why)}</div>`;
   return L+`<div class="plate" data-fit="92" id="q${i}"></div><div class="en" style="margin:30px 0 40px;font-size:54px">${mix(s.en)}</div>`+s.opts.map(o=>`<span class="opt">${esc(o)}</span>`).join('');
@@ -102,7 +105,7 @@ function fit(e){e.querySelectorAll('.en[data-c=en]').forEach(x=>{if(x.textConten
   const h=e.querySelector('.hook');if(h){let f=116;while(f>64&&(h.offsetHeight>(e.querySelector('.rule')?470:640)||h.scrollWidth>h.clientWidth))h.style.fontSize=(f-=3)+'px'}}
 const lift=s=>s.kind==='hook'?Math.min(330,s.h/2):Math.max(150,Math.min(360,s.h-760+30));
 const vis=(el,k)=>{el.style.opacity=k;el.style.transform=`translateY(${(1-k)*36}px)`};
-function lit(s,cue,t){const w=s.karaoke();const on=cue&&t>=cue[0]&&t<cue[1];
+function lit(s,cue,t,w=s.karaoke()){const on=cue&&t>=cue[0]&&t<cue[1];
   const len=w.map(x=>x.textContent.length+1.5),tot=len.reduce((a,b)=>a+b,0);let a=0,p=on?(t-cue[0])/(cue[1]-cue[0]):-1;
   w.forEach((x,i)=>{const b=a+len[i]/tot;x.classList.toggle('on',on&&p>=a&&p<b);a=b})}
 window.seek=t=>{let i=D.stops.findIndex(s=>t<s.end);if(i<0)i=D.stops.length-1;const S=D.stops[i];
@@ -118,6 +121,7 @@ window.seek=t=>{let i=D.stops.findIndex(s=>t<s.end);if(i<0)i=D.stops.length-1;co
     const tm=s.r.querySelector('.tm'),th=c.think;tm.setAttribute('stroke-dasharray',th&&t>=th[0]&&t<th[1]?`${1-(t-th[0])/3} 1`:'0 1');
     let cue=null;for(const k of ['fr','slow','again','last'])if(c[k]&&t>=c[k][0]&&t<c[k][1])cue=c[k];
     if(s.kind!=='listen'||t>=c.show[0])lit(s,cue,t);
+    if(s.ex)lit(s,c.ex,t,[...s.e.querySelectorAll('.ex .w')]);
     if(s.kind==='listen'){const b=s.e.querySelector('.bars').parentNode;b.style.opacity=1-out((t-c.show[0]+.12)/.3);
       b.querySelectorAll('i').forEach((x,k)=>x.style.height=(cue&&t<c.show[0]?40+130*Math.abs(Math.sin(k*1.7+t*9)*Math.sin(k*.6+t*4.3)):26)+'px')}
     if(s.kind==='mistake')s.e.querySelector('.bad s').style.setProperty('--k',100*out((t-c.cross[0])/.4)+'%');
@@ -136,7 +140,7 @@ const K='#1B1530',dot=(x,y,r=19)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${
 function mascot(t,i,u){const S=D.stops[i],c=S.cue,P=i?D.stops[i-1].mo:S.mo,v=S.big?io(clamp((t-c.again[0]+.42)/.42)):1,w=(k)=>S.big?S.big[k]+(S.mo[k]-S.big[k])*v:S.mo[k],Q={x:w('x'),y:w('y'),z:w('z')},l=(a,b)=>a+(b-a)*u;
   const at=(q,d)=>q&&t>=q[0]&&t<q[0]+d, on=q=>q&&t>=q[0]&&t<q[1], since=q=>t-q[0];
   // one: he says everything himself. Otherwise the French is a second speaker, so he listens
-  const F=['fr','slow','again','last'].some(k=>on(c[k])),talk=['hook','rule','en','why','next','follow','site'].some(k=>on(c[k]))||(D.one&&F), hear=F&&!D.one;
+  const F=['fr','slow','again','last','ex'].some(k=>on(c[k])),talk=['hook','rule','en','exen','why','next','follow','site'].some(k=>on(c[k]))||(D.one&&F), hear=F&&!D.one;
   let mood='calm',hop=0,hat=0,tilt=0;
   if(at(c.cross,.95)){mood='shock';const q=since(c.cross);hat=-62*Math.sin(Math.PI*Math.min(1,q/.9));hop=-26*Math.exp(-4*q)*Math.abs(Math.sin(q*9))}
   else if(on(c.think)){mood='think';tilt=-7*out(since(c.think)/.4)}

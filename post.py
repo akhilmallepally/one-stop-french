@@ -31,9 +31,10 @@ def channels():
 
 def words_list(l):
     k = l["type"]
-    return [f"• {plain(i[0])} = {plain(i[1])}" if k in ("words", "grammar", "listen") else
+    ex = l["examples"]
+    return [f"• {plain(i[0])} = {plain(i[1])}" + (f"\n   {ex[n][0]}" if n in ex else "") if k in ("words", "grammar", "listen") else
             f"✗ {plain(i[0])}\n✓ {plain(i[1])}" if k == "mistake" else
-            f"• {fill(i[0], i[2])} = {i[3]}" for i in l["items"]]
+            f"• {fill(i[0], i[2])} = {i[3]}" for n, i in enumerate(l["items"])]
 
 def text(l, cfg, platform):
     hook, lv = plain(l["hook"]), l["level"]

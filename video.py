@@ -16,6 +16,8 @@ def timeline(lesson, nxt, cfg, voice):
         s = dict(kind=kind, start=round(t, 3), cue={}, **d); stops.append(s)
         return s
     fr = lambda x, slow=False: voice.one(x, "fr", slow)
+    calm = lambda x: voice.mixed(x, calm=True)      # the lesson itself is unhurried; the opening stays quick
+    P = cfg.get("pauses", 1.0)
 
     s = stop("hook", text=lesson["hook"], rule=lesson["rule"])
     fx.append((0, "open")); t = .25
@@ -23,30 +25,34 @@ def timeline(lesson, nxt, cfg, voice):
     if lesson["rule"]: s["cue"]["rule"] = say(voice.mixed(lesson["rule"]), .45)
 
     kind, items = lesson["type"], lesson["items"]
-    for it in items:
+    for n, it in enumerate(items):
         begin = t
         if kind in ("words", "grammar"):
             s = stop("words", fr=it[0], en=it[1], hint=it[2] if len(it) > 2 else ""); c = s["cue"]
-            t += TRAVEL; c["fr"] = say(fr(it[0]), .3)
-            c["en"] = say(voice.mixed(it[1]), .35)
-            if len(items) < 6: c["again"] = say(fr(it[0], True), .45)
+            t += TRAVEL; c["fr"] = say(fr(it[0]), .55 * P)
+            c["en"] = say(calm(it[1]), .6 * P)
+            if n not in lesson["examples"] or (len(items) < 6 and len(it[0]) < 23):     # long lessons skip this, the example repeats the words
+                slow = fr(it[0], True); c["again"] = say(slow, (.35 + min(1.4, len(slow) / sound.SR * .7)) * P)   # room to repeat it
+            if n in lesson["examples"]:
+                s["ex"] = lesson["examples"][n]
+                c["ex"] = say(fr(s["ex"][0]), .5 * P); c["exen"] = say(calm(s["ex"][1]), .75 * P)
         elif kind == "listen":
             s = stop("listen", fr=it[0], en=it[1]); c = s["cue"]
-            t += TRAVEL; c["fr"] = say(fr(it[0]), .8); c["slow"] = say(fr(it[0], True), 1.0)
-            c["show"] = [round(t, 3)] * 2; fx.append((t, "right")); t += .35
-            c["en"] = say(voice.mixed(it[1]), .3); c["again"] = say(fr(it[0]), .5)
+            t += TRAVEL; c["fr"] = say(fr(it[0]), 1.0 * P); c["slow"] = say(fr(it[0], True), 1.3 * P)
+            c["show"] = [round(t, 3)] * 2; fx.append((t, "right")); t += .4
+            c["en"] = say(calm(it[1]), .55 * P); c["again"] = say(fr(it[0]), .8 * P)
         elif kind == "mistake":
             s = stop("mistake", wrong=it[0], fr=it[1], why=it[2]); c = s["cue"]
-            t += TRAVEL + min(1.8, .7 + len(it[0]) * .03)
+            t += TRAVEL + min(2.4, .9 + len(it[0]) * .04)
             c["cross"] = [round(t, 3)] * 2; fx.append((t, "wrong")); t += 1.35
-            c["again"] = say(fr(it[1]), .35); fx.append((c["again"][0] - .15, "right"))
-            c["why"] = say(voice.mixed(it[2]), .4); c["last"] = say(fr(it[1], True), .5)
+            c["again"] = say(fr(it[1]), .6 * P); fx.append((c["again"][0] - .15, "right"))
+            c["why"] = say(calm(it[2]), .6 * P); c["last"] = say(fr(it[1], True), .9 * P)
         else:
             opts = [o.strip() for o in it[1].split(" / ")]
             s = stop("quiz", q=it[0], opts=opts, right=opts.index(it[2]), fr=fill(it[0], it[2]), en=it[3]); c = s["cue"]
-            t += TRAVEL; c["en"] = say(voice.mixed(it[3]), .15)
+            t += TRAVEL; c["en"] = say(calm(it[3]), .3 * P)
             c["think"] = [round(t, 3), round(t + 3, 3)]; fx += [(t + k, "tick") for k in range(3)]; t += 3
-            fx.append((t, "right")); t += .45; c["again"] = say(fr(s["fr"]), .7)
+            fx.append((t, "right")); t += .6; c["again"] = say(fr(s["fr"]), .5 * P); c["last"] = say(fr(s["fr"], True), .8 * P)
         fx.append((begin + TRAVEL - .15, "arrive"))
     s = stop("end", next=nxt["title"] if nxt else "", nlevel=nxt["level"] if nxt else "", follow=cfg["follow_line"], handle=cfg["handle"], site=cfg["website"])
     fx.append((t + TRAVEL - .15, "arrive")); t += TRAVEL

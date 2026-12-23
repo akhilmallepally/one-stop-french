@@ -19,12 +19,16 @@ def load(path="lessons.txt"):
         mark, body = line[0], line[1:].strip()
         if mark == "@":
             i, kind, title = [x.strip() for x in body.split("|")]
-            cur = dict(id=i, level=i[:2], type=kind, title=title, hook="", rule="", items=[])
+            cur = dict(id=i, level=i[:2], type=kind, title=title, hook="", rule="", items=[], examples={})
             out.append(cur)
         elif mark == ">": cur["hook"] = body
         elif mark == "=": cur["rule"] = body
         elif mark == "-": cur["items"].append([x.strip() for x in body.split("|")])
-        else: raise ValueError(f"line {n}: must start with @ > = - or #")
+        elif mark == "+":
+            parts = [x.strip() for x in body.split("|")]
+            if len(parts) != 2 or not cur["items"] or cur["type"] not in ("words", "grammar"): raise ValueError(f"line {n}: an example is + French | English, under a word")
+            cur["examples"][len(cur["items"]) - 1] = parts
+        else: raise ValueError(f"line {n}: must start with @ > = - + or #")
     check(out)
     return out
 
