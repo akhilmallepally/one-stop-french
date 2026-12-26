@@ -72,7 +72,7 @@ def main():
         if l["id"] not in plan: continue
         nxt = lessons.following(all_, l); out = f"out/{l['id']}.mp4"; mark = fingerprint(l, nxt, cfg)
         try:
-            url = post.existing(out) if mode == "post" and state["made"].get(l["id"]) == mark else None
+            url = post.existing(out) if mode == "post" and (state["made"].get(l["id"]) == mark or (l["id"] in state["made"] and not l["ask"])) else None      # videos made before the questions stay as they are
             if url: print(f"using the finished video of {l['id']}")
             else:
                 voice = voice or sound.Voice(cfg["voice"], silent=os.environ.get("SILENT") == "1")

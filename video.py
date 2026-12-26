@@ -57,6 +57,9 @@ def timeline(lesson, nxt, cfg, voice):
             c["think"] = [round(t, 3), round(t + 3, 3)]; fx += [(t + k, "tick") for k in range(3)]; t += 3
             fx.append((t, "right")); t += .6; c["again"] = say(fr(s["fr"]), .5 * P); c["last"] = say(fr(s["fr"], True), .8 * P)
         fx.append((begin + TRAVEL - .15, "arrive"))
+    if lesson["ask"]:
+        s = stop("ask", text=lesson["ask"]); fx.append((t + TRAVEL - .15, "arrive")); t += TRAVEL
+        s["cue"]["ask"] = say(calm(lesson["ask"]), .35); s["cue"]["below"] = say(voice.one("Tell us in the comments.", "en"), .9 * P)
     s = stop("end", next=nxt["title"] if nxt else "", nlevel=nxt["level"] if nxt else "", follow=cfg["follow_line"], handle=cfg["handle"], site=cfg["website"])
     fx.append((t + TRAVEL - .15, "arrive")); t += TRAVEL
     s["cue"]["next"] = say(voice.mixed("Next stop: " + nxt["title"] + "." if nxt else "You've reached the end of the line."), .2)

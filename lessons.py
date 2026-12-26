@@ -40,16 +40,18 @@ def read(path):
         mark, body = line[0], line[1:].strip()
         if mark == "@":
             i, kind, title = [x.strip() for x in body.split("|")]
-            cur = dict(id=i, level=i[:2], type=kind, title=title, hook="", rule="", items=[], examples={})
+            cur = dict(id=i, level=i[:2], type=kind, title=title, hook="", rule="", ask="", answer="", items=[], examples={})
             out.append(cur)
         elif mark == ">": cur["hook"] = body
         elif mark == "=": cur["rule"] = body
+        elif mark == "?": cur["ask"] = body
+        elif mark == "!": cur["answer"] = body
         elif mark == "-": cur["items"].append([x.strip() for x in body.split("|")])
         elif mark == "+":
             parts = [x.strip() for x in body.split("|")]
             if len(parts) != 2 or not cur["items"] or cur["type"] not in ("words", "grammar"): raise ValueError(f"line {n}: an example is + French | English, under a word")
             cur["examples"][len(cur["items"]) - 1] = parts
-        else: raise ValueError(f"line {n}: must start with @ > = - + or #")
+        else: raise ValueError(f"line {n}: must start with @ > ? ! = - + or #")
     return out
 
 def check(lessons):
@@ -70,7 +72,7 @@ def check(lessons):
                 opts = [o.strip() for o in it[1].split(" / ")]
                 if it[2] not in opts: e(f"right answer is not one of the options: {it}")
                 if "___" not in it[0]: e(f"no ___ in {it[0]}")
-        text = " ".join([l["title"], l["hook"], l["rule"]] + [p for it in l["items"] for p in it])
+        text = " ".join([l["title"], l["hook"], l["rule"], l["ask"]] + [p for it in l["items"] for p in it])
         if text.count("{") != text.count("}") or text.count("*") % 2: e("unbalanced {braces} or *stars*")
     if bad: raise ValueError("lessons.txt has problems:\n  " + "\n  ".join(bad))
 

@@ -43,6 +43,7 @@ def text(l, cfg, platform):
     hook, lv = plain(l["hook"]), l["level"]
     spoil = l["type"] in ("quiz", "listen")
     body = ("Tell me your score in the comments!" if l["type"] == "quiz" else "How many did you catch? Tell me in the comments!") if spoil else "\n".join(words_list(l))
+    if l["ask"]: body = f"💬 {plain(l['ask'])}" + ("" if spoil else "\n\n" + body)
     end = (GOALS[lv] if lv in GOALS else f"Level {lv}, lesson {int(l['id'].split('-')[1])}") + f". Follow {cfg['handle']} for the whole series, from A0 to B2."
     if l["type"] == "facts": end += "\nGeneral information, not legal advice. Check the official website for today's rules."
     if cfg["website"]: end += f"\nGo deeper: {cfg['website']}" + ("" if platform == "youtube" else " (link in bio)")
