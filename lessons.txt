@@ -897,3 +897,334 @@
 - Bien que ce ___ difficile, j'y arrive. | soit / est / sera | soit | Although it's difficult, I manage.
 - J'aurais ___ te le dire plus tôt. | dû / devais / dois | dû | I should have told you sooner.
 - Il a dit qu'il ___ demain. | viendrait / viendra / vienne | viendrait | He said he would come tomorrow.
+
+# ---- Second round: everyday situations, from A0 to B2 again ----
+
+@ A0-21 | words | Tiny question words
+> 4 tiny French questions that get you answers.
+? Your turn: ask us one question in French.
+- Où ? | Where? | oo
++ Où est Léa ? | Where is Léa?
+- Quand ? | When? | kahn
++ C'est quand ? | When is it?
+- Qui ? | Who? | kee
++ C'est qui ? | Who is it?
+- Pourquoi ? | Why? | poor-kwah
++ Pourquoi pas ? | Why not?
+
+@ A0-22 | listen | Prices by ear
+> Can you catch these 3 French prices?
+? What does a coffee cost where you live? Answer in French.
+- Deux euros. | Two euros.
+- Ça fait cinq euros. | That's five euros.
+- C'est dix euros, madame. | It's ten euros, madam.
+
+@ A0-23 | words | Things at home
+> 4 French words you can see from your sofa.
+? Look around you. Name one thing in French.
+- la porte | the door | lah port
++ La porte est fermée. | The door is closed.
+- la fenêtre | the window | lah fuh-netr
++ La fenêtre est ouverte. | The window is open.
+- le lit | the bed | luh lee
++ Le lit est grand. | The bed is big.
+- la chaise | the chair | lah shez
++ La chaise est rouge. | The chair is red.
+
+@ A0-24 | quiz | Question words quiz
+> {Où}, {qui} or {quand}? Choose fast.
+? Which question word do you always forget?
+- ___ est le café ? | Où / Quand / Pourquoi | Où | Where is the café?
+- C'est ___ ? C'est Franck. | qui / où / quand | qui | Who is it? It's Franck.
+- ___ pas ? | Pourquoi / Quand / Qui | Pourquoi | Why not?
+
+@ A0-25 | words | Saying how you feel
+> How do you feel today? Say it in French.
+? {Ça va ?} Tell us how you feel today, in French.
+- Je suis content. | I'm happy. | zhuh swee kohn-tahn
+- Je suis fatigué. | I'm tired. | zhuh swee fah-tee-gay
+- J'ai froid. | I'm cold. | zhay frwah
+- J'ai faim. | I'm hungry. | zhay fan
+
+@ A0-26 | mistake | Two beginner slips
+> Stop saying {une café}.
+? {Un pizza}, or {une pizza}? Which one is right?
+! une pizza
+- Une café, s'il vous plaît | Un café, s'il vous plaît | {Café} is masculine, so it takes {un}.
+- Je suis froid | J'ai froid | In French, you have cold, just like you have hunger.
+
+@ A0-27 | words | Talking to friends
+> Talk to French friends with these 4 little words.
+? Which one will you use today?
+- Coucou ! | Hey! | koo-koo
++ Coucou, c'est Léa ! | Hey, it's Léa!
+- Super ! | Great! | soo-pehr
++ Super, merci ! | Great, thanks!
+- Bien sûr ! | Of course! | byehn soor
++ Oui, bien sûr ! | Yes, of course!
+- À plus tard ! | See you later! | ah plew tar
++ À plus tard, Franck ! | See you later, Franck!
+
+@ A0-28 | listen | Meet Franck
+> Franck is talking about himself. Can you follow?
+? What do you and Franck have in common?
+- Salut, je m'appelle Franck. | Hi, my name is Franck.
+- J'ai trente ans et j'habite à Lyon. | I'm thirty and I live in Lyon.
+- J'aime le café et le chocolat. | I like coffee and chocolate.
+
+@ A1-21 | grammar | Asking questions
+> 3 ways to ask the same question in French.
+= All three are correct. They go from casual to formal.
+? Ask us something with {est-ce que}.
+- Tu parles français ? | Do you speak French? This one is casual.
+- *Est-ce que* tu parles français ? | Do you speak French? This one works everywhere.
+- *Parlez-vous* français ? | Do you speak French? This one is formal.
+
+@ A1-22 | words | Taking the metro
+> Take the French metro without stress.
+? What's public transport like in your city?
+- Un ticket, s'il vous plaît. | One ticket, please.
+- Quelle ligne va à la gare ? | Which line goes to the station?
+- C'est le prochain arrêt. | It's the next stop.
+- Je descends ici. | I'm getting off here.
+
+@ A1-23 | listen | At the market
+> The market seller speaks fast. Can you keep up?
+? What would you buy at this market? Answer in French.
+- Et avec ceci ? | Anything else?
+- Un kilo de tomates, c'est bien ça ? | A kilo of tomatoes, is that right?
+- Ça fait six euros cinquante. | That's six euros fifty.
+
+@ A1-24 | grammar | My, your, his, her
+> {Mon}, {ma} or {mes}? It depends on the thing, not on you.
+= The little word agrees with what you own, not with the owner.
+? {Son mère}, or {sa mère}? Which one is right?
+! sa mère
+- *mon* téléphone | my phone
+- *ma* voiture | my car
+- *mes* clés | my keys
+- *sa* sœur | his sister, or her sister
+
+@ A1-25 | mistake | Small words, big mistakes
+> {Je vais à France} is wrong. Here's why.
+? How do you say, I'm going to Canada?
+! Je vais au Canada.
+- Je vais à France | Je vais en France | Use {en} for feminine countries, like {la France}.
+- J'habite en Paris | J'habite à Paris | For cities, use {à}.
+
+@ A1-26 | words | Answering the phone
+> Answer a French phone call in 4 sentences.
+? How do you answer the phone in your language?
+- Allô, c'est Franck ? | Hello, is that Franck?
+- C'est de la part de qui ? | Who's calling?
+- Un instant, s'il vous plaît. | One moment, please.
+- Je vous rappelle. | I'll call you back.
+
+@ A1-27 | quiz | {Mon}, {ma}, {mes} quiz
+> {Mon}, {ma} or {mes}? Don't think too long.
+? What's your favourite city? Start with {ma ville préférée}.
+- ___ clés sont ici. | Mes / Ma / Mon | Mes | My keys are here.
+- J'aime ___ ville. | ma / mon / mes | ma | I love my city.
+- ___ téléphone ne marche pas. | Mon / Ma / Mes | Mon | My phone isn't working.
+
+@ A1-28 | words | Free time
+> Say what you do for fun, in French.
+? What do you do at the weekend? Answer in French.
+- Je fais du sport. | I do sport.
+- Je joue au foot. | I play football.
+- Je regarde des séries. | I watch series.
+- Je vois mes amis. | I see my friends.
+
+@ A1-29 | listen | Plans with Léa
+> Léa wants to meet you. When and where?
+? Do you say yes? Answer Léa in French.
+- On se voit samedi ? | Shall we meet on Saturday?
+- À huit heures, devant le cinéma. | At eight o'clock, in front of the cinema.
+- Appelle-moi si tu es en retard. | Call me if you're late.
+
+@ A2-21 | grammar | It and them
+> Stop repeating the same word in French.
+= {Le}, {la} and {les} go before the verb.
+? Answer without repeating the train: {Tu vois le train ?}
+! Oui, je le vois. (or: Non, je ne le vois pas.)
+- Le film ? Je *le* connais. | The film? I know it.
+- La clé ? Je *la* cherche. | The key? I'm looking for it.
+- Les billets ? Je *les* ai. | The tickets? I have them.
+
+@ A2-22 | words | At the pharmacy
+> Feeling ill in France? Walk into a pharmacy and say this.
+? What do you always pack when you travel?
+- J'ai mal à la gorge. | I have a sore throat.
+- Vous avez quelque chose pour la toux ? | Do you have something for a cough?
+- Il faut une ordonnance ? | Do I need a prescription?
+- Combien de fois par jour ? | How many times a day?
+
+@ A2-23 | listen | The waiter's questions
+> The French waiter asks 3 questions. Do you understand?
+? What would you have for dessert? Answer in French.
+- Vous avez réservé ? | Do you have a booking?
+- Quelle cuisson pour la viande ? | How would you like your meat cooked?
+- Vous prendrez un dessert ? | Will you have a dessert?
+
+@ A2-24 | mistake | Two ways to know
+> {Savoir} or {connaître}? Both mean to know.
+? How do you say, I know Paris?
+! Je connais Paris.
+- Je sais Léa | Je connais Léa | {Connaître} is for people and places.
+- Je connais nager | Je sais nager | {Savoir} is for facts and skills.
+
+@ A2-25 | words | Describing people
+> Describe anyone in French with these sentences.
+? Describe your favourite actor in French. Others can guess who!
+- Elle est drôle et gentille. | She's funny and kind.
+- Il a l'air sympa. | He seems nice.
+- Elle a les cheveux courts. | She has short hair.
+- Il porte des lunettes. | He wears glasses.
+
+@ A2-26 | quiz | Pronoun quiz
+> Which little word is missing?
+? Which of the three would you like us to explain again?
+- Ce film ? Je ___ adore. | l' / les / lui | l' | This film? I love it.
+- Les clés ? Je ___ ai perdues. | les / la / leur | les | The keys? I lost them.
+- Léa ? Je ___ connais bien. | la / lui / les | la | Léa? I know her well.
+
+@ A2-27 | words | Complaining politely
+> Something wrong with your order? Say this.
+? What was your worst restaurant experience?
+- Excusez-moi, il y a une erreur. | Excuse me, there's a mistake.
+- Je n'ai pas commandé ça. | I didn't order that.
+- Mon plat est froid. | My dish is cold.
+- Je voudrais être remboursé. | I'd like a refund.
+
+@ A2-28 | listen | At the airport
+> Airport announcements in French. What did they say?
+? What's the longest delay you've ever had?
+- Le vol est retardé d'une heure. | The flight is delayed by an hour.
+- Embarquement immédiat, porte douze. | Now boarding, gate twelve.
+- Merci de préparer votre passeport. | Please have your passport ready.
+
+@ B1-21 | words | Giving bad news
+> Give bad news in French without sounding cold.
+? How do people say no politely in your language?
+- Malheureusement, ce n'est pas possible. | Unfortunately, it isn't possible.
+- Je suis désolé, il n'y a plus de place. | I'm sorry, there's no space left.
+- J'ai une mauvaise nouvelle. | I have some bad news.
+- Ce n'est que partie remise. | We'll do it another time.
+
+@ B1-22 | grammar | The more, the better
+> The more you practise, the better you speak. But in French?
+= Start both halves with {plus} or {moins}.
+? Finish this in French: {plus je parle français}…
+- *Plus* je lis, *plus* j'apprends. | The more I read, the more I learn.
+- *Moins* je dors, *plus* je suis stressé. | The less I sleep, the more stressed I am.
+- *Plus* on attend, *moins* c'est facile. | The longer we wait, the less easy it gets.
+
+@ B1-23 | listen | A message from the agency
+> The flat agency left you a message. What do they want?
+? Which sentence was the hardest to catch?
+- Il manque un document dans votre dossier. | A document is missing from your file.
+- Pourriez-vous nous l'envoyer avant vendredi ? | Could you send it to us before Friday?
+- Sans réponse, la visite sera annulée. | Without a reply, the viewing will be cancelled.
+
+@ B1-24 | mistake | Verbs that look alike
+> You can't {apporter} a person.
+? How do you say, I'll take you to the airport?
+! Je t'emmène à l'aéroport. (or: Je vous emmène à l'aéroport.)
+- Je t'apporte à la gare | Je t'emmène à la gare | {Emmener} is for people. {Apporter} is for things.
+- J'écoute un bruit | J'entends un bruit | You {entendre} a noise by accident. You {écouter} music on purpose.
+
+@ B1-25 | words | Giving advice
+> Give advice in French without being bossy.
+? Give one tip to someone who starts French today.
+- À ta place, j'attendrais. | If I were you, I'd wait.
+- Tu ferais mieux de partir tôt. | You'd better leave early.
+- Et si tu lui parlais ? | What if you talked to him?
+- Ça vaut la peine d'essayer. | It's worth trying.
+
+@ B1-26 | quiz | Linking words quiz
+> Can you link these French sentences?
+? Write one sentence with {même si}.
+- Je viens ___ je suis fatigué. | même si / malgré / donc | même si | I'm coming even though I'm tired.
+- Il pleut, ___ je prends un parapluie. | donc / car / même si | donc | It's raining, so I'm taking an umbrella.
+- Je reste ici ___ tu reviennes. | jusqu'à ce que / pendant que / depuis que | jusqu'à ce que | I'll stay here until you come back.
+
+@ B1-27 | words | Money talk
+> Talk about money in French like a local.
+? What's the slang word for money in your language?
+- faire des économies | to save money
++ Je fais des économies pour voyager. | I'm saving money to travel.
+- être fauché | to be broke
++ Je suis fauché ce mois-ci. | I'm broke this month.
+- Ça coûte un bras ! | It costs an arm and a leg!
+- C'est donné ! | It's really cheap!
+
+@ B1-28 | listen | The coffee break
+> Coffee break at a French office. Do you follow?
+? What do people talk about on your coffee break?
+- Tu as passé un bon week-end ? | Did you have a good weekend?
+- Rien de spécial, et toi ? | Nothing special, and you?
+- On déjeune ensemble ? | Shall we have lunch together?
+
+@ B2-21 | words | Disagreeing with style
+> Disagree in French like a diplomat.
+? What popular opinion do you disagree with? Try it in French.
+- Permettez-moi d'en douter. | Allow me to doubt it.
+- Je vois les choses autrement. | I see things differently.
+- C'est un peu plus compliqué que ça. | It's a bit more complicated than that.
+- Votre argument ne tient pas. | Your argument doesn't hold up.
+
+@ B2-22 | grammar | Doubt, fear and regret
+> Doubt, fear, regret: they all need this verb form.
+= After these feelings, the next verb goes into the subjunctive.
+? What are you happy about today? Start with {je suis content que}.
+- Je doute qu'il *vienne*. | I doubt he'll come.
+- J'ai peur que ce *soit* trop tard. | I'm afraid it's too late.
+- Je regrette que tu *partes*. | I'm sorry you're leaving.
+
+@ B2-23 | listen | A radio interview
+> A French radio guest gets angry. Can you follow?
+? How would you say {on marche sur la tête} in your language?
+- Il ne faut pas se voiler la face. | We mustn't hide from the truth.
+- Les chiffres parlent d'eux-mêmes. | The figures speak for themselves.
+- On marche sur la tête ! | The world has gone mad!
+
+@ B2-24 | mistake | English in disguise
+> These French sentences are English in disguise.
+? Can you correct this? {J'ai appliqué pour un visa.}
+! J'ai fait une demande de visa. (or: J'ai demandé un visa.)
+- Ça fait du sens | C'est logique | In France, {faire du sens} sounds copied from English.
+- Je vais appliquer pour ce poste | Je vais postuler à ce poste | For a job, use {postuler}. You {appliquer} a rule, or a cream.
+
+@ B2-25 | words | Elegant expressions
+> 4 French expressions that make you sound well-read.
+? Which one would you dare to use?
+- à vrai dire | to tell the truth
++ À vrai dire, je m'y attendais. | To tell the truth, I was expecting it.
+- en l'occurrence | in this case
++ En l'occurrence, vous avez raison. | In this case, you're right.
+- quoi qu'il en soit | be that as it may
++ Quoi qu'il en soit, il faut décider. | Be that as it may, we have to decide.
+- tant s'en faut | far from it
++ Il n'est pas bête, tant s'en faut. | He isn't stupid, far from it.
+
+@ B2-26 | quiz | Fine details quiz
+> Three small words that separate B1 from B2.
+? Which of the three surprised you?
+- Je n'ai ___ dix euros sur moi. | que / pas / jamais | que | I only have ten euros on me.
+- Il est parti sans ___ dire au revoir. | nous / on / eux | nous | He left without saying goodbye to us.
+- Plus j'y pense, ___ j'hésite. | plus / très / beaucoup | plus | The more I think about it, the more I hesitate.
+
+@ B2-27 | words | Describing a trend
+> Describe any trend in French, like on the news.
+? What's getting more expensive where you live?
+- Les loyers ne cessent d'augmenter. | Rents keep rising.
+- Le chômage a reculé. | Unemployment has fallen.
+- La tendance s'inverse. | The trend is reversing.
+- C'est de plus en plus courant. | It's more and more common.
+
+@ B2-28 | listen | The last challenge
+> Final listening challenge. Are you really B2?
+? You made it to the end! What should we teach you next?
+- Quoi qu'il arrive, il faut agir. | Whatever happens, we must act.
+- Reste à savoir qui va payer. | The question is who's going to pay.
+- C'est bien beau, mais concrètement ? | That's all very well, but in practice?

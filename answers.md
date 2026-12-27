@@ -13,6 +13,7 @@ The videos ask these questions without giving the answer. In the order they go o
 | A1-09 | Put the verb regarder with nous. What do you get? | nous regardons |
 | A1-12 | Make this negative: J'ai un chien. | Je n'ai pas de chien. |
 | A1-14 | Put the verb habiter with ils. How do you write it? | ils habitent |
+| EX-05 | Can you correct this? Beaucoup des étudiants sont fatigué. | Beaucoup d'étudiants sont fatigués. |
 | A2-02 | How do you write, she went? Careful with the ending. | Elle est allée. (with a final e) |
 | A2-03 | J'ai venu, or je suis venu? Which one is right? | Je suis venu. (a woman writes: venue) |
 | A2-05 | How do you say, I miss my sister? Think backwards. | Ma sœur me manque. |
@@ -33,3 +34,12 @@ The videos ask these questions without giving the answer. In the order they go o
 | B2-14 | I missed my train because of the rain. How do you say it? | J'ai raté mon train à cause de la pluie. |
 | B2-15 | Backwards slang challenge: which word hides in teuf? | fête (a party) |
 | B2-17 | Say it with on: my phone was stolen. | On m'a volé mon téléphone. |
+| EX-16 | How do you say, I'm good at singing? | Je chante bien. |
+| A0-26 | Un pizza, or une pizza? Which one is right? | une pizza |
+| A1-24 | Son mère, or sa mère? Which one is right? | sa mère |
+| A1-25 | How do you say, I'm going to Canada? | Je vais au Canada. |
+| A2-21 | Answer without repeating the train: Tu vois le train ? | Oui, je le vois. (or: Non, je ne le vois pas.) |
+| A2-24 | How do you say, I know Paris? | Je connais Paris. |
+| B1-24 | How do you say, I'll take you to the airport? | Je t'emmène à l'aéroport. (or: Je vous emmène à l'aéroport.) |
+| CA-24 | How do you say, I'm interested in this flat? | Je suis intéressé par cet appartement. (a woman says: intéressée) |
+| B2-24 | Can you correct this? J'ai appliqué pour un visa. | J'ai fait une demande de visa. (or: J'ai demandé un visa.) |

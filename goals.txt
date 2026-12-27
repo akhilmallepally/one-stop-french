@@ -108,3 +108,477 @@
 - C'est pour une consultation. | It's for a consultation.
 - Vous avez quelque chose demain matin ? | Do you have anything tomorrow morning?
 - C'est assez urgent. | It's quite urgent.
+
+# ---- Added 27 December 2026. Facts checked that day: france-education-international.fr, lefrancaisdesaffaires.fr, canada.ca, service-public.gouv.fr ----
+
+@ CA-06 | facts | The French bonus points
+> French can add 50 points to your Canada profile.
+? What are you aiming for: TCF, TEF, or not sure yet?
+- Up to 50 points | That's the extra Express Entry bonus for strong French.
+- NCLC 7 | You need this level or higher in all four French skills.
+- English counts too | You get 50 points with CLB 5 or higher in all four English skills, or 25 with less.
+- Check first | Rules change, so read the official Canada website.
+
+@ FR-05 | facts | The French civic exam
+> The French civic exam: here's what to expect.
+? What would you like to know about this exam?
+- 40 questions | All in French, with four possible answers each.
+- 45 minutes | That's the maximum time, on a screen.
+- 32 correct answers | You need at least this many to pass.
+- First card only | For residence cards, renewals don't need it.
+- Check first | Some people are exempt. Read the official Service Public website.
+
+@ EX-04 | words | Starting your speaking test
+> Start your French speaking test with confidence.
+? How do you calm your nerves before an exam?
+- Bonjour, je suis prêt. | Hello, I'm ready.
+- Je vais vous parler de mon travail. | I'm going to talk to you about my job.
+- Pour commencer, je dirais que oui. | To begin with, I'd say yes.
+- Voilà ce que j'en pense. | That's what I think about it.
+
+@ CA-07 | facts | TCF Canada, part by part
+> What happens on TCF Canada day?
+? Which of the four parts is the hardest for you?
+- Listening | Thirty-nine questions in thirty-five minutes.
+- Reading | Thirty-nine questions in sixty minutes.
+- Writing | Three tasks in sixty minutes.
+- Speaking | Three tasks in about twelve minutes.
+
+@ FR-06 | words | At the bakery
+> Order at a French bakery like you live there.
+? {Croissant}, or {pain au chocolat}? Answer in French.
+- Une baguette bien cuite, s'il vous plaît. | A well-baked baguette, please.
+- Je vais prendre deux croissants. | I'll have two croissants.
+- C'est à vous ? | Is it your turn?
+- Ce sera tout, merci. | That's all, thanks.
+
+@ EX-05 | mistake | Writing test slips
+> Two small mistakes to avoid in the writing test.
+? Can you correct this? {Beaucoup des étudiants sont fatigué.}
+! Beaucoup d'étudiants sont fatigués.
+- Beaucoup des gens voyagent | Beaucoup de gens voyagent | After {beaucoup}, use {de}.
+- Ce livre est plus bon | Ce livre est meilleur | {Plus bon} becomes {meilleur}.
+
+@ CA-08 | facts | The TEF Canada writing test
+> The TEF Canada writing test has two parts. Know them both.
+? Which is harder for you, writing or speaking?
+- Part A | Finish a news article, in at least eighty words. You get twenty-five minutes.
+- Part B | Write to a newspaper with your opinion, in at least two hundred words. You get thirty-five minutes.
+- Our tip | Learn a few opening and closing sentences by heart.
+
+@ FR-07 | words | Renting in France
+> Renting a flat in France? These words come first.
+? What are rents like in your city?
+- la caution | the deposit
++ La caution, c'est un mois de loyer. | The deposit is one month's rent.
+- un garant | a guarantor
++ Vous avez un garant ? | Do you have a guarantor?
+- charges comprises | bills included
++ Huit cents euros, charges comprises. | Eight hundred euros, bills included.
+- l'état des lieux | the check of the flat
++ On fait l'état des lieux à dix heures. | We're checking the flat at ten.
+
+@ EX-06 | words | Giving examples
+> Good examples make your exam answer stronger.
+? Give one example of a good habit, in French.
+- Par exemple, je vais au travail à vélo. | For example, I cycle to work.
+- C'est le cas de ma sœur. | That's the case for my sister.
+- Prenons l'exemple des transports. | Let's take transport as an example.
+- J'ai vécu la même chose. | I've had the same experience.
+
+@ CA-09 | words | First day at work
+> Your first day at work in Montréal. What do you say?
+? What was your first day at work like?
+- Bonjour, je commence aujourd'hui. | Hello, I'm starting today.
+- Où se trouve la salle de pause ? | Where is the break room?
+- À qui dois-je m'adresser ? | Who should I talk to?
+- Vous pouvez me montrer ? | Can you show me?
+
+@ FR-08 | listen | At the {préfecture} counter
+> At the {préfecture} counter. What are they asking?
+? What's your longest wait in an office?
+- Vous avez votre convocation ? | Do you have your appointment letter?
+- Il manque une photo d'identité. | An ID photo is missing.
+- Vous recevrez un message. | You'll receive a message.
+
+@ EX-07 | listen | Key information
+> Exam-style listening. Catch the key information.
+? Which detail did you miss the first time?
+- Le magasin ferme à dix-neuf heures. | The shop closes at seven p.m.
+- La réunion a lieu au deuxième étage. | The meeting is on the second floor.
+- L'entrée est gratuite le dimanche. | Entry is free on Sundays.
+
+@ CA-10 | words | Winter in Canada
+> Survive a Canadian winter in French.
+? What's the coldest place you've ever been to?
+- Il fait moins vingt. | It's minus twenty.
+- une tempête de neige | a snowstorm
++ Il y a une tempête de neige demain. | There's a snowstorm tomorrow.
+- une tuque | a winter hat, in Québec
++ Mets ta tuque ! | Put on your winter hat!
+- les pneus d'hiver | winter tyres
++ J'ai besoin de pneus d'hiver. | I need winter tyres.
+
+@ FR-09 | words | Meeting the neighbours
+> Meet your French neighbours without awkward silence.
+? What are your neighbours like?
+- Bonjour, je viens d'emménager. | Hello, I've just moved in.
+- J'habite au troisième étage. | I live on the third floor.
+- Désolé pour le bruit ! | Sorry about the noise!
+- Passez prendre un café ! | Come round for a coffee!
+
+@ EX-08 | quiz | Exam grammar quiz
+> 3 grammar points to know before your exam.
+? Which of the three do you need to review?
+- Je me suis ___ tôt. | levé / lever / lève | levé | I got up early.
+- Elle m'a demandé ___ je venais. | si / que / quoi | si | She asked me if I was coming.
+- Il y a ___ monde. | beaucoup de / beaucoup / très | beaucoup de | There are a lot of people.
+
+@ CA-11 | listen | A café in Québec
+> You're in a café in Québec. Can you follow?
+? Have you heard a Québec accent before? What did you think?
+- Bon matin ! | Good morning!
+- Pour ici ou pour emporter ? | For here or to go?
+- Est-ce que ça va être tout ? | Will that be all?
+
+@ FR-10 | quiz | French paperwork quiz
+> French paperwork quiz. Would you survive?
+? What's the strangest document you've ever been asked for?
+- J'ai ___ à dix heures. | rendez-vous / réponse / adresse | rendez-vous | I have an appointment at ten.
+- Voici mon justificatif de ___. | domicile / famille / vacances | domicile | Here is my proof of address.
+- Il ___ un document. | manque / perd / oublie | manque | A document is missing.
+
+@ EX-09 | words | Comparing two opinions
+> Compare two opinions in French, step by step.
+? City life or country life? Give both sides in French.
+- Certains pensent que c'est dangereux. | Some people think it's dangerous.
+- D'autres estiment que c'est nécessaire. | Others believe it's necessary.
+- Pour ma part, je suis partagé. | For my part, I'm torn.
+- Les deux points de vue se défendent. | Both points of view make sense.
+
+@ CA-12 | words | Calling about a job
+> Call an employer in French. Start like this.
+? What job would you love to do? Answer in French.
+- J'appelle au sujet de l'offre d'emploi. | I'm calling about the job offer.
+- Le poste est-il encore disponible ? | Is the position still available?
+- Je suis disponible dès lundi. | I'm available from Monday.
+- Je vous envoie mon CV. | I'll send you my CV.
+
+@ FR-11 | words | At the post office
+> Send a parcel from France in 4 sentences.
+? When did you last send a postcard?
+- Je voudrais envoyer un colis. | I'd like to send a parcel.
+- En recommandé, s'il vous plaît. | By registered post, please.
+- Ça met combien de temps ? | How long does it take?
+- Je viens chercher un colis. | I'm here to pick up a parcel.
+
+@ EX-10 | facts | Listening test habits
+> 4 habits that help in the listening test.
+? What's your best trick for understanding fast French?
+- Read ahead | Look at the possible answers before the audio starts, if you have time.
+- Catch the idea | Don't translate word by word.
+- Let it go | If you miss one, move on. The next one is coming.
+- Answer everything | In the TEF Canada, a wrong answer doesn't cost you points.
+
+@ CA-13 | quiz | Québec French quiz
+> Québec French quiz: do you remember these words?
+? Which Québec word would confuse your French teacher?
+- On va ___ samedi. | magasiner / déménager / cuisiner | magasiner | We're going shopping on Saturday.
+- Mon ___ est en panne. | char / chat / chou | char | My car has broken down.
+- Bonne ___ de semaine ! | fin / journée / nuit | fin | Have a good weekend!
+
+@ FR-12 | words | Dinner at a French home
+> Invited to dinner in France? Say these.
+? What do you bring when someone invites you to dinner?
+- J'ai apporté un dessert. | I've brought a dessert.
+- C'est délicieux ! | It's delicious!
+- Je peux vous aider ? | Can I help you?
+- Merci pour cette belle soirée. | Thank you for this lovely evening.
+
+@ EX-11 | words | Formal requests
+> Sound polite and formal in the exam.
+? Write one formal request in French.
+- Auriez-vous un moment ? | Would you have a moment?
+- Serait-il possible de changer la date ? | Would it be possible to change the date?
+- J'aimerais savoir si c'est ouvert. | I'd like to know if it's open.
+- Je vous remercie d'avance. | Thank you in advance.
+
+@ CA-14 | words | Finding a doctor in Canada
+> New in Canada and feeling ill? Learn these.
+? What's the hardest thing to organise in a new country?
+- Je cherche un médecin de famille. | I'm looking for a family doctor.
+- Voici ma carte d'assurance maladie. | Here is my health insurance card.
+- une clinique sans rendez-vous | a walk-in clinic
++ Il y a une clinique sans rendez-vous ici ? | Is there a walk-in clinic here?
+- J'ai mal depuis hier. | It's been hurting since yesterday.
+
+@ FR-13 | mistake | Politeness in French shops
+> Don't start with your question in a French shop.
+? What sounds rude in your country, but normal elsewhere?
+- Où est le lait ? | Bonjour, où est le lait, s'il vous plaît ? | Always say {bonjour} first. Without it, you can sound rude.
+- Je veux une baguette | Je voudrais une baguette | {Je veux} sounds like an order. {Je voudrais} is polite.
+
+@ EX-12 | words | Ending your answer
+> Don't end your exam answer with {euh, voilà}.
+? How do you usually end a conversation in French?
+- En résumé, il y a deux solutions. | In short, there are two solutions.
+- C'est pourquoi je suis pour. | That's why I'm in favour.
+- Pour conclure, tout dépend du prix. | To conclude, it all depends on the price.
+- Qu'en pensez-vous ? | What do you think?
+
+@ CA-15 | words | Asking questions in the TCF
+> In one TCF speaking task, you ask the questions. Use these.
+? Practise now: ask one polite question in French.
+- Pourriez-vous me donner plus d'informations ? | Could you give me more information?
+- Quels sont les horaires ? | What are the opening hours?
+- Est-ce que le repas est compris ? | Is the meal included?
+- Est-il possible de réserver ? | Is it possible to book?
+
+@ FR-14 | words | Phone and internet
+> Get a French phone plan without getting lost.
+? What do you use your phone for most? Answer in French.
+- Je voudrais un forfait sans engagement. | I'd like a plan with no contract.
+- Il y a combien de gigas ? | How many gigabytes are there?
+- Je n'ai pas de réseau. | I have no signal.
+- Quel est le code du wifi ? | What's the wifi password?
+
+@ EX-13 | quiz | Formal or informal quiz
+> Formal or informal? Pick the right one.
+? When do you find it hard to choose between {tu} and {vous}?
+- Madame, ___-vous m'aider ? | pourriez / pourrais / peux | pourriez | Madam, could you help me?
+- Salut Léa, comment ___-tu ? | vas / allez / va | vas | Hi Léa, how are you?
+- Cher ami, je ___ écris de Paris. | t' / tu / toi | t' | Dear friend, I'm writing to you from Paris.
+
+@ CA-16 | words | Convincing a friend in the TEF
+> In the TEF, you have to convince a friend. Start here.
+? Convince us to visit your city. In French!
+- Crois-moi, tu ne vas pas le regretter. | Trust me, you won't regret it.
+- Imagine un peu… | Just imagine…
++ Imagine un peu, une semaine au soleil ! | Just imagine, a week in the sun!
+- Je te comprends, mais essaie une fois. | I understand you, but try it once.
+- Qu'est-ce que tu as à perdre ? | What do you have to lose?
+
+@ FR-15 | listen | The landlord calls
+> Your French landlord calls. What does he want?
+? What would you answer him? Try it in French.
+- Le plombier passe demain matin. | The plumber is coming tomorrow morning.
+- Vous serez chez vous vers neuf heures ? | Will you be home around nine?
+- N'oubliez pas de payer le loyer. | Don't forget to pay the rent.
+
+@ EX-14 | words | Telling a story in the exam
+> Tell a story in the exam with these 4 lines.
+? Tell us about your last trip, in one French sentence.
+- L'année dernière, j'ai visité l'Italie. | Last year, I visited Italy.
+- Il faisait très beau. | The weather was lovely.
+- Soudain, j'ai entendu un bruit. | Suddenly, I heard a noise.
+- Je n'oublierai jamais ce voyage. | I'll never forget that trip.
+
+@ CA-17 | listen | Viewing a flat in Montréal
+> You're viewing a flat in Montréal. What does the owner say?
+? What matters most to you in a flat?
+- Le chauffage n'est pas inclus. | The heating isn't included.
+- Le bail commence le premier juillet. | The lease starts on the first of July.
+- Les animaux ne sont pas acceptés. | Pets aren't allowed.
+
+@ FR-16 | words | Strikes and delays
+> A strike in France? Learn these words first.
+? What do you do when your train is cancelled?
+- la grève | the strike
++ Il y a une grève demain. | There's a strike tomorrow.
+- Le trafic est perturbé. | Services are disrupted.
+- Mon train est supprimé. | My train is cancelled.
+- Je vais travailler de chez moi. | I'm going to work from home.
+
+@ EX-15 | listen | For or against
+> For or against? Listen and decide.
+? Are you for or against working from home? Say it in French.
+- Je suis plutôt contre. | I'm rather against it.
+- C'est une excellente idée. | It's an excellent idea.
+- Je n'y vois aucun inconvénient. | I have no objection to it.
+
+@ CA-18 | words | School in Canada
+> Moving to Canada with your family? Learn these.
+? What was your favourite subject at school? Answer in French.
+- Je voudrais inscrire ma fille à l'école. | I'd like to enrol my daughter at school.
+- la garderie | daycare, in Québec
++ La garderie ferme à six heures. | The daycare closes at six.
+- À quelle heure finit l'école ? | What time does school finish?
+- les devoirs | homework
++ Elle a beaucoup de devoirs. | She has a lot of homework.
+
+@ FR-17 | facts | French habits
+> 4 French habits that can surprise newcomers.
+? Which habit surprised you most in another country?
+- Saying {bonjour} | People often greet everyone, even in a waiting room.
+- {La bise} | Some people greet with a kiss on each cheek. Let them start.
+- Lunch time | Some small shops and offices close, so look at the hours.
+- Sundays | Many shops are closed, so plan your shopping.
+
+@ EX-16 | mistake | Stop translating
+> Stop translating from English in the exam.
+? How do you say, I'm good at singing?
+! Je chante bien.
+- Je suis d'accord avec ça que tu dis | Je suis d'accord avec ce que tu dis | For the thing that someone says, use {ce que}.
+- Je suis bon à cuisiner | Je cuisine bien | In French, just say what you do well.
+
+@ CA-19 | words | Same word, other meaning
+> Careful: these words change meaning in Québec.
+? What time do you have lunch? Answer in French.
+- déjeuner | breakfast in Québec, lunch in France
++ On déjeune à huit heures. | We have breakfast at eight.
+- dîner | lunch in Québec, dinner in France
++ On dîne à midi. | We have lunch at noon.
+- une liqueur | a soft drink in Québec
++ Tu veux une liqueur ? | Do you want a soft drink?
+- barrer la porte | to lock the door, in Québec
++ N'oublie pas de barrer la porte. | Don't forget to lock the door.
+
+@ FR-18 | words | At the town hall
+> What do you say at a French town hall?
+? Which of these words was new for you?
+- Où est l'accueil ? | Where is the reception?
+- Il faut prendre un ticket ? | Do I need to take a number?
+- C'est à quel guichet ? | Which counter is it?
+- Je voudrais un acte de naissance. | I'd like a birth certificate.
+
+@ EX-17 | facts | The day before the exam
+> The day before your French exam, do this.
+? What do you do the night before an exam?
+- No new grammar | Review what you already know.
+- Warm up | Listen to French and speak out loud for ten minutes.
+- Papers ready | Put your ID and your confirmation in your bag.
+- Sleep | You'll understand more French when you're rested.
+
+@ CA-20 | quiz | Life in Canada quiz
+> Ready for daily life in Canada? Quick French quiz.
+? What would be the hardest part of your day in French?
+- Je dois signer le ___. | bail / loyer / chauffage | bail | I have to sign the lease.
+- Il y a une ___ de neige. | tempête / température / tente | tempête | There's a snowstorm.
+- Le poste est encore ___ ? | disponible / possible / inclus | disponible | Is the position still available?
+
+@ FR-19 | words | Working in France
+> French office life in 4 expressions.
+? What does your work day look like? Answer in French.
+- un CDI | a permanent contract
++ J'ai signé un CDI. | I've signed a permanent contract.
+- un arrêt maladie | sick leave
++ Elle est en arrêt maladie. | She's on sick leave.
+- les congés | holiday leave
++ Je prends mes congés en août. | I'm taking my leave in August.
+- la pause déjeuner | the lunch break
++ La pause déjeuner dure une heure. | The lunch break lasts an hour.
+
+@ EX-18 | words | When you forget a word
+> Forgot a French word? Say this instead.
+? Describe an object in French without naming it. Others can guess!
+- Je ne connais pas le mot exact. | I don't know the exact word.
+- C'est un objet pour ouvrir les bouteilles. | It's an object for opening bottles.
+- C'est le contraire de facile. | It's the opposite of easy.
+- C'est une sorte de sac. | It's a kind of bag.
+
+@ CA-21 | words | Talking about your career
+> Talk about your career in French, step by step.
+? What are you good at? Answer in French.
+- J'ai travaillé cinq ans dans la vente. | I worked in sales for five years.
+- J'étais responsable d'une équipe. | I was in charge of a team.
+- J'ai appris à gérer le stress. | I learned to manage stress.
+- Je cherche un nouveau défi. | I'm looking for a new challenge.
+
+@ FR-20 | quiz | Flat hunting quiz
+> Could you rent a flat in France? Test yourself.
+? City centre or countryside? Answer in French.
+- Vous avez un ___ ? | garant / géant / gâteau | garant | Do you have a guarantor?
+- Huit cents euros, charges ___. | comprises / chères / fermées | comprises | Eight hundred euros, bills included.
+- La ___, c'est un mois de loyer. | caution / cuisine / question | caution | The deposit is one month's rent.
+
+@ EX-19 | words | Exam topic: the environment
+> An exam topic to prepare: the environment.
+? What do you do for the planet? Answer in French.
+- Il faut réduire nos déchets. | We need to reduce our waste.
+- Je trie mes déchets. | I sort my rubbish.
+- Les transports en commun polluent moins. | Public transport pollutes less.
+- Chacun peut faire un geste. | Everyone can do their bit.
+
+@ CA-22 | words | Small talk in Canada
+> Weather and hockey: Canadian small talk in French.
+? Which sport do you follow? Answer in French.
+- Il fait froid, hein ? | It's cold, isn't it?
+- Tu as regardé le match hier ? | Did you watch the game yesterday?
+- On a gagné trois à deux. | We won three to two.
+- Vivement l'été ! | I can't wait for summer!
+
+@ FR-21 | words | Making French friends
+> Make friends in France with these 4 sentences.
+? What's the best way to make friends in a new city?
+- On se tutoie ? | Shall we use {tu}?
+- Tu fais quoi ce soir ? | What are you doing tonight?
+- On prend un café ? | Shall we grab a coffee?
+- Ça m'a fait plaisir de te voir. | It was good to see you.
+
+@ EX-20 | words | Exam topic: technology
+> An exam topic to prepare: phones and screens.
+? Could you live a week without your phone? Answer in French.
+- On passe trop de temps devant les écrans. | We spend too much time in front of screens.
+- Ça nous fait gagner du temps. | It saves us time.
+- Je ne peux pas m'en passer. | I can't do without it.
+- Il faut savoir se déconnecter. | You have to know when to disconnect.
+
+@ CA-23 | listen | The examiner's questions
+> The examiner asks you 3 questions. Do you understand?
+? Pick one of the three and answer it in French.
+- Pouvez-vous vous présenter ? | Can you introduce yourself?
+- Qu'est-ce que vous faites dans la vie ? | What do you do for a living?
+- Pourquoi apprenez-vous le français ? | Why are you learning French?
+
+@ FR-22 | listen | On a French train
+> A train announcement in France. Did you catch it?
+? Where would you like to go by train? Answer in French.
+- Prochain arrêt, Lyon. | Next stop, Lyon.
+- Notre train a vingt minutes de retard. | Our train is twenty minutes late.
+- N'oubliez rien à bord. | Don't leave anything on board.
+
+@ EX-21 | quiz | Final exam check
+> Are you ready for the exam? 3 quick checks.
+? What's your biggest question about the exam?
+- Je suis intéressé ___ ce poste. | par / dans / à | par | I'm interested in this position.
+- ___ conclure, je suis d'accord. | Pour / Par / En | Pour | To conclude, I agree.
+- Beaucoup ___ gens voyagent. | de / des / les | de | Many people travel.
+
+@ CA-24 | mistake | Speaking test slips
+> Avoid these two mistakes in your speaking test.
+? How do you say, I'm interested in this flat?
+! Je suis intéressé par cet appartement. (a woman says: intéressée)
+- Je suis intéressé dans ce travail | Je suis intéressé par ce travail | In French, it's {intéressé par}.
+- Je travaille comme un comptable | Je travaille comme comptable | Leave out {un} when you say what your job is.
+
+@ FR-23 | facts | Emergency numbers in France
+> Living in France? Save these 4 emergency numbers.
+? What's the emergency number in your country?
+- 15 | For medical emergencies.
+- 17 | For the police.
+- 18 | For the fire brigade.
+- 112 | Works for every emergency, across the European Union.
+
+@ CA-25 | words | Asking for help
+> Need help fast? Learn these before you move.
+? Have you ever lost something important on a trip?
+- Pouvez-vous m'aider ? | Can you help me?
+- J'ai perdu mon passeport. | I've lost my passport.
+- On m'a volé mon sac. | My bag was stolen.
+- Appelez une ambulance ! | Call an ambulance!
+
+@ CA-26 | words | Writing a short message
+> Start and finish a French message the right way.
+? Write us a two-line message in French.
+- Salut Franck, j'espère que tu vas bien. | Hi Franck, I hope you're well.
+- Je t'écris pour t'inviter à une fête. | I'm writing to invite you to a party.
+- Dis-moi si tu peux venir. | Tell me if you can come.
+- À bientôt ! | See you soon!
+
+@ CA-27 | facts | A weekly plan for NCLC 7
+> Aiming for NCLC 7 in French? Try this weekly routine.
+? How do you fit French into your day?
+- Every day | Listen to real French for fifteen minutes, even on the bus.
+- 3 times a week | Speak out loud, alone or with a partner.
+- Once a week | Write one full exam task with a timer.
+- Once a month | Take a complete practice test, and note your mistakes.
