@@ -18,13 +18,19 @@ def load(*paths):
 
 def is_goal(l): return l["level"] in GOALS
 
+# These change places with the lesson just before them, so quizzes and listening lessons go out at two different times on Instagram.
+EARLIER = ("A0-14", "A0-20", "A1-08")
+
 def posting_order(ls):
     """The series, with one goal lesson after every two series lessons (the first comes after three)."""
     series, goals, out = [l for l in ls if not is_goal(l)], [l for l in ls if is_goal(l)], []
     for n, l in enumerate(series, 1):
         out.append(l)
         if n >= 3 and n % 2 and goals: out.append(goals.pop(0))
-    return out + goals
+    out += goals
+    for n in range(1, len(out)):
+        if out[n]["id"] in EARLIER: out[n - 1], out[n] = out[n], out[n - 1]
+    return out
 
 def following(ls, l):
     """What the ending announces: the next one of the same kind. Goal lessons go round in a circle."""
