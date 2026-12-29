@@ -63,10 +63,13 @@ def main():
         for p in wanted:
             if p not in live: print(f"::warning::{p} is not connected in Buffer, skipping it")
     plan = {}                                       # lesson id -> [(platform, time)]
+    soon = datetime.now(timezone.utc) + timedelta(hours=30)     # only fill empty times in the next 30 hours, so a second run on the same day never posts double
     for p in live:
         todo = chosen if picked else left[p][:len(cfg["post_times"][p])]
-        for l, due in zip(todo, next_times(cfg, p, state["used_times"].get(p, []), len(todo))): plan.setdefault(l["id"], []).append((p, due))
-    if not plan: print("::warning::No lessons left. Add more to lessons.txt."); return 0
+        for l, due in zip(todo, next_times(cfg, p, state["used_times"].get(p, []), len(todo))):
+            if mode != "post" or picked or due <= soon: plan.setdefault(l["id"], []).append((p, due))
+    if not plan:
+        print("Every posting time in the next 30 hours is already filled." if any(left[p] for p in live) else "::warning::No lessons left. Add more to lessons.txt."); return 0
     voice, failed = None, 0
     for i, l in enumerate(all_):
         if l["id"] not in plan: continue
@@ -92,6 +95,9 @@ def main():
             done = state["done"].setdefault(l["id"], {})
             try: done[p] = post.schedule(l, cfg, p, live[p], url, due); print(f"  {p}: scheduled for {due.astimezone(ZoneInfo(cfg['timezone'])):%d %b %H:%M}")
             except post.Unsure as e: done[p] = "check by hand"; failed += 1; print(f"::error::{l['id']} {p}: connection lost, check Buffer before posting again ({e})")
+            except post.Limit as e:                      # Buffer's daily limit or a pause: not the lesson's fault, so the next run tries it again
+                last = max(state["used_times"].get(p, []), default=""); late = last < (datetime.now(timezone.utc) - timedelta(days=2)).isoformat()
+                failed += late; print(f"::{'error' if late else 'warning'}::{l['id']} {p}: Buffer is not taking more posts right now, trying again at the next run ({e})")
             except Exception as e:
                 failed += 1; k = f"{l['id']} {p}"; state["tries"][k] = state["tries"].get(k, 0) + 1; print(f"::error::{l['id']} {p}: {e}")
             if p in done: state["used_times"][p] = (state["used_times"].get(p, []) + [due.isoformat()])[-60:]

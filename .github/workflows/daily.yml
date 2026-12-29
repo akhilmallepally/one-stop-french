@@ -2,6 +2,7 @@ name: French videos
 on:
   schedule:
     - cron: "17 0 * * *"       # planned for 00:17 UTC. GitHub has started it up to 8 hours late, so this leaves room
+    - cron: "23 8 * * *"       # second chance: Buffer's free YouTube limit resets at 08:00 UTC. Does nothing if every time is already filled
   workflow_dispatch:
     inputs:
       mode:
