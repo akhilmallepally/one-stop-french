@@ -87,5 +87,5 @@ def schedule(l, cfg, platform, channel, url, due):
     q = """mutation P($i: CreatePostInput!) { createPost(input: $i) { __typename
            ... on PostActionSuccess { post { id } } ... on MutationError { message } } }"""
     r = call(q, {"i": inp}, sending=True)["createPost"]
-    if not r.get("post"): raise (Limit if re.search(r"maximum number of posts|posting limit|paused", str(r.get("message")), re.I) else RuntimeError)(f"Buffer said no: {r.get('message', r)}")
+    if not r.get("post"): raise (Limit if re.search(r"maximum number of posts|posting limit|paused|not available on the free plan", str(r.get("message")), re.I) else RuntimeError)(f"Buffer said no: {r.get('message', r)}")
     return r["post"]["id"]

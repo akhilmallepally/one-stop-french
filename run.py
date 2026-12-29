@@ -96,10 +96,14 @@ def main():
             try: done[p] = post.schedule(l, cfg, p, live[p], url, due); print(f"  {p}: scheduled for {due.astimezone(ZoneInfo(cfg['timezone'])):%d %b %H:%M}")
             except post.Unsure as e: done[p] = "check by hand"; failed += 1; print(f"::error::{l['id']} {p}: connection lost, check Buffer before posting again ({e})")
             except post.Limit as e:                      # Buffer's daily limit or a pause: not the lesson's fault, so the next run tries it again
-                last = max(state["used_times"].get(p, []), default=""); late = last < (datetime.now(timezone.utc) - timedelta(days=2)).isoformat()
-                failed += late; print(f"::{'error' if late else 'warning'}::{l['id']} {p}: Buffer is not taking more posts right now, trying again at the next run ({e})")
+                print(f"::warning::{l['id']} {p}: Buffer is not taking more posts right now, trying again at the next run ({e})")
+                last = max(state["used_times"].get(p, []), default="")
+                if last < (datetime.now(timezone.utc) - timedelta(days=2)).isoformat() and p not in state.setdefault("paused", []) and os.environ.get("GITHUB_REPOSITORY"):
+                    subprocess.run(["gh", "issue", "create", "-R", os.environ["GITHUB_REPOSITORY"], "--title", f"No new {p} video for 2 days", "--body", f"Buffer keeps refusing: {e}"])
+                    state["paused"].append(p)            # one message, not one a day
             except Exception as e:
                 failed += 1; k = f"{l['id']} {p}"; state["tries"][k] = state["tries"].get(k, 0) + 1; print(f"::error::{l['id']} {p}: {e}")
+            if p in done and p in state.get("paused", []): state["paused"].remove(p)
             if p in done: state["used_times"][p] = (state["used_times"].get(p, []) + [due.isoformat()])[-60:]
             save_state(state)
     if mode == "post":
