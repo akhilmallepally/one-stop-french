@@ -1,5 +1,152 @@
-# One-question videos, about 20 seconds. Same signs as in lessons.txt
-@ QK-01 | quiz | Quick question
-> Three seconds. How do you ask: are you hungry?
-? Did you get it?
+# One-question videos, about 17 seconds, one a day on Instagram at the time called quick_time in config.yml.
+# Same signs as in lessons.txt, but only one question each. The English line must not give the answer away.
+
+@ QK-01 | quiz | Are you hungry?
+> One tiny word, three seconds. Ready?
+? Be honest. Did you pick {es}?
 - Tu ___ faim ? | es / as / ai | as | Are you hungry?
+
+@ QK-02 | quiz | I miss you
+> This French sentence works backwards.
+? Who do you miss right now? Tell them in French.
+- Tu ___ manques. | te / je / me | me | I miss you.
+
+@ QK-03 | quiz | Living in Canada
+> Living in Canada? Then get this one right.
+? Where do you live? Write it in French.
+- J'habite ___ Canada. | en / au / à | au | I live in Canada.
+
+@ QK-04 | quiz | At the bakery
+> You're in a Paris bakery. What do you say?
+? Baguette or croissant? Pick one.
+- Je ___ une baguette, s'il vous plaît. | veut / voudrait / voudrais | voudrais | I'd like a baguette, please.
+
+@ QK-05 | quiz | It's cold
+> Talk about the weather like a French person.
+? What's the weather like where you are?
+- Il ___ froid aujourd'hui. | fait / est / a | fait | It's cold today.
+
+@ QK-06 | quiz | For two years
+> Your TCF examiner will notice this word.
+? How long have you been learning French?
+- J'apprends le français ___ deux ans. | pour / pendant / depuis | depuis | I've been learning French for two years.
+
+@ QK-07 | quiz | The school
+> Le, la, or something else?
+? Too easy, or did it make you stop?
+- ___ école est fermée. | Le / L' / La | L' | The school is closed.
+
+@ QK-08 | quiz | The best restaurant
+> Don't say {le plus bon}. Say this.
+? What's the best restaurant in your city?
+- C'est le ___ restaurant du quartier. | mieux / plus bon / meilleur | meilleur | It's the best restaurant in the area.
+
+@ QK-09 | quiz | An appointment
+> You're at a French office. What time is your appointment?
+? What is the hardest place to speak French: the bank, the doctor, or the phone?
+- J'ai rendez-vous ___ dix heures. | en / à / au | à | I have an appointment at ten.
+
+@ QK-10 | quiz | He's twenty
+> In French, you don't say how old you are. You say what you have.
+? How old do you feel today? Answer in French.
+- Il ___ vingt ans. | a / est / fait | a | He's twenty.
+
+@ QK-11 | quiz | I went to the market
+> {Être} or {avoir}? Three seconds.
+? {Être} or {avoir}: which one tricks you more?
+- Hier, je ___ allé au marché. | ai / vais / suis | suis | Yesterday, I went to the market.
+
+@ QK-12 | quiz | Dinner in Montréal
+> This word changes when you cross the ocean.
+? Québec French or France French? Pick your side.
+- À Montréal, on dîne souvent à ___. | minuit / midi / dix heures | midi | In Montréal, when do people often have {le dîner}?
+
+@ QK-13 | quiz | What time is it?
+> You need this every single day.
+? What time is it where you are?
+- ___ heure est-il ? | Quel / Quoi / Quelle | Quelle | What time is it?
+
+@ QK-14 | quiz | Do you know Marie?
+> French has two verbs for to know. Pick the right one.
+? {Savoir} or {connaître}: which one is harder for you?
+- Tu ___ Marie ? | connais / sais / sait | connais | Do you know Marie?
+
+@ QK-15 | quiz | A formal letter
+> Can you finish a letter like a B2 student?
+? French emails: do you love them or hate them?
+- Je vous ___ d'agréer mes salutations distinguées. | demande / prie / veux | prie | Yours sincerely, in a formal letter.
+
+@ QK-16 | quiz | I don't have a car
+> One small word changes after {pas}.
+? Car, bus or bike: how do you get around?
+- Je n'ai pas ___ voiture. | une / la / de | de | I don't have a car.
+
+@ QK-17 | quiz | To the doctor
+> You feel sick in France. Where do you go?
+? Who should learn this one before their next trip? Tag them.
+- Je vais ___ médecin. | chez le / à le / en | chez le | I'm going to the doctor.
+
+@ QK-18 | quiz | In France
+> En, au, or la? Be quick.
+? Which French city would you live in?
+- Elle habite ___ France. | au / en / la | en | She lives in France.
+
+@ QK-19 | quiz | Taller than me
+> Compare two people in one word.
+? Who is the tallest in your family?
+- Elle est ___ grande que moi. | très / beaucoup / plus | plus | She's taller than me.
+
+@ QK-20 | quiz | If I had time
+> Get this right, and you're thinking in B2 French.
+? With one free month, where would you go?
+- Si j'avais le temps, je ___ plus. | voyagerais / voyagerai / voyageais | voyagerais | If I had time, I'd travel more.
+
+@ QK-21 | quiz | Ten plus five
+> Quick maths, but in French.
+? What's your lucky number? Write it in French.
+- Dix plus cinq, ça fait ___. | treize / quinze / cinquante | quinze | Ten plus five. How much is that?
+
+@ QK-22 | quiz | A flat to rent
+> Looking for a flat in France? Spot the French word.
+? City centre or quiet village: where would you rent?
+- Je cherche un ___ à louer. | apartment / département / appartement | appartement | I'm looking for a flat to rent.
+
+@ QK-23 | quiz | She gets up at six
+> Morning person? Then this one's for you.
+? Are you a morning person or a night person?
+- Elle ___ lève à six heures. | se / me / la | se | She gets up at six.
+
+@ QK-24 | quiz | A new car
+> New has three forms in French. Which one fits?
+? What was the last new thing you bought?
+- J'ai une ___ voiture. | nouveau / nouvelle / nouvel | nouvelle | I have a new car.
+
+@ QK-25 | quiz | You need to be there
+> This little verb scares B1 students.
+? Is the subjunctive scary? Yes or no.
+- Il faut que tu ___ là. | es / seras / sois | sois | You need to be there.
+
+@ QK-26 | quiz | It's very good
+> Très or beaucoup? Pick fast.
+? What's the best thing you've eaten this week?
+- C'est ___ bon ! | très / beaucoup / beaucoup de | très | It's very good!
+
+@ QK-27 | quiz | Working in Québec
+> Job interview in Québec. First question.
+? What's your job? Try to say it in French.
+- Vous ___ dans quel domaine ? | travailles / travaillez / travailler | travaillez | What field do you work in?
+
+@ QK-28 | quiz | Some bread
+> Four French words mean some. Which one goes with bread?
+? What do you always buy at the supermarket?
+- Elle achète ___ pain. | de la / des / du | du | She's buying some bread.
+
+@ QK-29 | quiz | It depends
+> The most useful answer in any speaking test.
+? What's your favourite thing to say when you need time to think?
+- Ça dépend ___ prix. | du / de le / sur le | du | It depends on the price.
+
+@ QK-30 | quiz | Speaking French
+> One verb, three endings, one winner.
+? Who made you want to learn French?
+- Vous ___ français ? | parles / parlent / parlez | parlez | Do you speak French?

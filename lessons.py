@@ -37,17 +37,19 @@ def following(ls, l):
     same = [x for x in ls if is_goal(x) == is_goal(l)]; i = same.index(l) + 1
     return same[i] if i < len(same) else same[0] if is_goal(l) else None
 
-# The looks each kind of lesson can have ("" is the metro line). They take turns, and two videos in a row never look the same.
-LOOKS = {"words": ("poster", "", "note", "chat"), "grammar": ("note", "", "poster"), "listen": ("chat", "game", ""), "quiz": ("game", ""), "mistake": ("note", "chat", ""), "facts": ("poster", "")}
+# The looks each kind of video can have ("" is the metro line). They take turns, and two videos in a row never look the same.
+LOOKS = {"words": ("poster", "", "note", "chat"), "grammar": ("note", "", "poster"), "listen": ("chat", "game", ""), "quiz": ("game", ""), "mistake": ("note", "chat", ""), "facts": ("poster", ""), "quick": ("game", "chat")}
 
-def looks(order):
-    out, turn, before = {}, {}, None
-    for l in order:
-        choice = LOOKS[l["type"]]; k = turn.get(l["type"], 0)
-        if l["level"] == "QK": out[l["id"]] = "game"; before = "game"; continue
-        while choice[k % len(choice)] == before: k += 1
-        out[l["id"]] = before = choice[k % len(choice)]; turn[l["type"]] = k + 1
-    return out
+def is_quick(l): return l["level"] == "QK"
+
+def pick_look(l, memory):
+    """memory remembers whose turn it is and the look of the video before."""
+    kind = "quick" if is_quick(l) else l["type"]; choice = LOOKS[kind]
+    k = 0 if is_quick(l) else memory.setdefault("turn", {}).get(kind, 0)      # quick questions are a quiz show whenever possible
+    while choice[k % len(choice)] == memory.get("last"): k += 1
+    if not is_quick(l): memory["turn"][kind] = (k + 1) % len(choice)
+    memory["last"] = choice[k % len(choice)]
+    return memory["last"]
 
 def read(path):
     out, cur = [], None

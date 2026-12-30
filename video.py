@@ -70,7 +70,8 @@ def timeline(lesson, nxt, cfg, voice, look=""):
     if cfg["website"] and not quick: s["cue"]["site"] = say(voice.one(cfg["website_line"], "en"), 1.0)
     else: t += .7
     for a, b in zip(stops, stops[1:] + [None]): a["end"] = b["start"] if b else round(t, 3)
-    data = dict(look=look, quick=quick, level=lesson["level"], title=lesson["title"], colour=COLOURS[lesson["level"]], channel=cfg["brand"], brand=cfg["website"], one=cfg["voice"]["engine"] == "supertonic",
+    colour = list(COLOURS.values())[(int(lesson["id"].split("-")[1]) * 3 + 5) % len(COLOURS)] if lesson["level"] == "QK" else COLOURS[lesson["level"]]
+    data = dict(look=look, quick=quick, level=lesson["level"], title=lesson["title"], colour=colour, channel=cfg["brand"], brand=cfg["website"], one=cfg["voice"]["engine"] == "supertonic",
                 nextColour=COLOURS[nxt["level"]] if nxt else "", stops=stops, duration=round(t, 3), travel=TRAVEL)
     return data, speech, fx
 

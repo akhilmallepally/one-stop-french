@@ -36,8 +36,7 @@ def next_times(cfg, p, used, n, now=None):
 def main():
     mode, picked = (sys.argv[1:2] or ["preview"])[0], sys.argv[2:]
     cfg = yaml.safe_load(open("config.yml", encoding="utf8")); all_ = lessons.posting_order(lessons.load()); state = load_state()
-    look = lessons.looks(all_)
-    if mode == "preview" and any(x.startswith("QK") for x in picked): quick = lessons.load("quick.txt"); all_ += quick; look.update(lessons.looks(quick))
+    quick = lessons.load("quick.txt"); all_ += quick; look = {}
     for x in [x for x in picked if ":" in x]: look[x.split(":")[0]] = x.split(":")[1].replace("metro", "")     # preview A0-23:poster shows one look
     picked = [x.split(":")[0] for x in picked]
     if mode == "check":
@@ -57,6 +56,8 @@ def main():
     if mode not in ("preview", "post"): sys.exit(__doc__)
     wanted = cfg["platforms"]
     left = {p: [l for l in all_ if p not in state["done"].get(l["id"], {}) and state["tries"].get(f"{l['id']} {p}", 0) < 3] for p in wanted}
+    short = {p: [l for l in left[p] if lessons.is_quick(l)] if p in cfg.get("quick_questions", {}) else [] for p in wanted}
+    left = {p: [l for l in left[p] if not lessons.is_quick(l)] for p in wanted}
     if picked:
         chosen = [l for l in all_ if l["id"] in picked]
         if len(chosen) != len(set(picked)): sys.exit("unknown lesson id in: " + " ".join(picked))
@@ -69,21 +70,28 @@ def main():
     plan = {}                                       # lesson id -> [(platform, time)]
     soon = datetime.now(timezone.utc) + timedelta(hours=30)     # only fill empty times in the next 30 hours, so a second run on the same day never posts double
     for p in live:
-        todo = chosen if picked else left[p][:len(cfg["post_times"][p])]
-        for l, due in zip(todo, next_times(cfg, p, state["used_times"].get(p, []), len(todo))):
-            if mode != "post" or picked or due <= soon: plan.setdefault(l["id"], []).append((p, due))
+        n = len(chosen) if picked else len(cfg["post_times"][p]); full, qs = iter(left[p]), iter(short[p])
+        for k, due in enumerate(next_times(cfg, p, state["used_times"].get(p, []), n)):
+            if mode == "post" and not picked and due > soon: break
+            at = due.astimezone(ZoneInfo(cfg["timezone"])).strftime("%H:%M") == cfg.get("quick_questions", {}).get(p)
+            l = chosen[k] if picked else (next(qs, None) if at else None) or next(full, None)
+            if l: plan.setdefault(l["id"], []).append((p, due))
     if not plan:
         print("Every posting time in the next 30 hours is already filled." if any(left[p] for p in live) else "::warning::No lessons left. Add more to lessons.txt."); return 0
+    memory = state.setdefault("looks", {})             # looks are handed out in the order people see the videos
+    for l in sorted([l for l in all_ if l["id"] in plan and l["id"] not in state["made"]], key=lambda l: min(d for _, d in plan[l["id"]])):
+        if l["id"] in look: memory["last"] = look[l["id"]]
+        else: look[l["id"]] = lessons.pick_look(l, memory)
     voice, failed = None, 0
     for i, l in enumerate(all_):
         if l["id"] not in plan: continue
-        nxt = lessons.following(all_, l); out = f"out/{l['id']}.mp4"; mark = fingerprint(l, nxt, cfg, look[l["id"]])
+        nxt = None if lessons.is_quick(l) else lessons.following(all_[:-len(quick)], l); out = f"out/{l['id']}.mp4"; mark = fingerprint(l, nxt, cfg, look.get(l["id"], ""))
         try:
             url = post.existing(out) if mode == "post" and l["id"] in state["made"] else None      # a finished video is never made again, whatever changes later
             if url: print(f"using the finished video of {l['id']}")
             else:
                 voice = voice or sound.Voice(cfg["voice"], silent=os.environ.get("SILENT") == "1")
-                secs = video.render(l, nxt, cfg, voice, out, seed=i, look=look[l["id"]]); print(f"made {l['id']} {l['title']} ({secs:.0f}s)", flush=True)
+                secs = video.render(l, nxt, cfg, voice, out, seed=i, look=look.get(l["id"], "")); print(f"made {l['id']} {l['title']} ({secs:.0f}s)", flush=True)
                 if mode == "post": url = post.upload(out); state["made"][l["id"]] = mark; save_state(state)
         except Exception as e:
             print(f"::error::{l['id']}: {e}"); failed += 1
@@ -111,7 +119,11 @@ def main():
             if p in done: state["used_times"][p] = (state["used_times"].get(p, []) + [due.isoformat()])[-60:]
             save_state(state)
     if mode == "post":
-        days = {p: (len(left[p]) - len(cfg["post_times"][p])) // len(cfg["post_times"][p]) for p in live}; p = min(days, key=days.get)
+        for p in live:
+            if 0 < len(short[p]) <= 6 and not state.get("warned quick") and os.environ.get("GITHUB_REPOSITORY"):
+                subprocess.run(["gh", "issue", "create", "-R", os.environ["GITHUB_REPOSITORY"], "--title", "Quick questions run out in 5 days",
+                                "--body", "Add more to quick.txt. Without them, a normal lesson goes out at that time."]); state["warned quick"] = True; save_state(state)
+        days = {p: (len(left[p]) - len(cfg["post_times"][p])) // (len(cfg["post_times"][p]) - bool(short[p])) for p in live}; p = min(days, key=days.get)
         if days[p] <= 5:
             print(f"::warning::Lessons for {p} run out in {max(0, days[p])} days")
             if not state.get("warned") and os.environ.get("GITHUB_REPOSITORY"):

@@ -47,15 +47,16 @@ def text(l, cfg, platform):
     spoil = l["type"] in ("quiz", "listen")
     body = ("Tell me your score in the comments!" if l["type"] == "quiz" else "How many did you catch? Tell me in the comments!") if spoil else "\n".join(words_list(l))
     if l["ask"]: body = f"💬 {plain(l['ask'])}" + ("" if spoil else "\n\n" + body)
-    end = (GOALS[lv] if lv in GOALS else f"Level {lv}, lesson {int(l['id'].split('-')[1])}") + f". Follow {cfg['handle']} for the whole series, from A0 to B2."
+    if lv == "QK": body = f"💬 {plain(l['ask'])}"
+    end = ("One quick question a day" if lv == "QK" else GOALS[lv] if lv in GOALS else f"Level {lv}, lesson {int(l['id'].split('-')[1])}") + f". Follow {cfg['handle']} for the whole series, from A0 to B2."
     if l["type"] == "facts" and re.search(r"NCLC|T[CE]F|card|citizenship|exam|emergency", str(l["items"]) + l["hook"], re.I): end += "\nGeneral information, not legal advice. Check the official website for today's rules."
     if cfg["website"]: end += f"\nGo deeper: {cfg['website']}" + ("" if platform == "youtube" else " (link in bio)")
     if cfg["voice"]["engine"] == "supertonic": end += "\nVoice: computer-made with Supertonic." if platform == "youtube" else ""
     if cfg["voice"]["engine"] == "kokoro": end += "\nVoice: Kokoro TTS (French voice trained on the SIWIS dataset, CC BY)." if platform == "youtube" else ""
-    return f"{hook}\n\n{body}\n\n{end}\n\n{cfg['hashtags']} {TAGS.get(lv, '#' + lv.lower() + 'french')}" + (" #shorts" if platform == "youtube" else "")
+    return f"{hook}\n\n{body}\n\n{end}\n\n{cfg['hashtags']} {TAGS.get(lv, '#frenchquiz' if lv == 'QK' else '#' + lv.lower() + 'french')}" + (" #shorts" if platform == "youtube" else "")
 
 def title(l):
-    tail = " | " + GOALS.get(l["level"], "French " + l["level"])
+    tail = " | " + ("Quick French quiz" if l["level"] == "QK" else GOALS.get(l["level"], "French " + l["level"]))
     h = plain(l["hook"])
     if len(h) + len(tail) > 95: h = plain(l["title"])
     return h + tail
