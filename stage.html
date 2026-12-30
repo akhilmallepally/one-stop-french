@@ -71,7 +71,7 @@ const plate=(s,c='')=>`<div class="plate ${c}" data-fit="120">${words(fixStars(s
 function html(s,i,n){
   const lab=t=>`<div class="lab">${t}</div>`;
   if(s.kind==='hook')return `<div class="hook">${mix(s.text)}</div>`+(s.rule?`<div class="rule" data-c="rule">${mix(s.rule)}</div>`:'');
-  if(s.kind==='end'){const ic={Like:'M20 52V26h9l9-20c6 0 9 4 8 9l-2 9h13c4 0 6 4 5 7l-5 17c-1 3-3 4-6 4zM6 26h9v26H6z',Follow:'M32 54C10 40 6 28 8 19c3-11 17-13 24-3 7-10 21-8 24 3 2 9-2 21-24 35z',Subscribe:'M32 6c3 0 5 2 5 5 9 2 14 9 14 19v10l5 7H8l5-7V30c0-10 5-17 14-19 0-3 2-5 5-5zM25 51h14c0 4-3 7-7 7s-7-3-7-7z'};
+  if(s.kind==='end'){const ic={Like:'M20 52V26h9l9-20c6 0 9 4 8 9l-2 9h13c4 0 6 4 5 7l-5 17c-1 3-3 4-6 4zM6 26h9v26H6z',Save:'M16 6h32a4 4 0 0 1 4 4v48L32 44 12 58V10a4 4 0 0 1 4-4z',Follow:'M24 8a12 12 0 1 0 0 24 12 12 0 0 0 0-24zM2 56c0-12 9-19 22-19s22 7 22 19zM48 14h6v9h9v6h-9v9h-6v-9h-9v-6h9z'};
     return (s.next?lab('Next stop')+`<div class="plate" data-fit="84" style="color:${D.nextColour}">${mix(s.next).replace(/<\/?em>/g,'')}</div>`:`<div class="hook">End of the line. Bravo !</div>`)
      +`<div class="asks">${Object.entries(ic).map(([k,p])=>`<span class="ask"><svg viewBox="0 0 64 64" width="62" height="62"><path d="${p}" fill="currentColor"/></svg>${k}</span>`).join('')}</div>`
      +`<div class="handle" data-c="follow">${esc(s.handle)}</div>`+(s.site?`<div class="site" data-c="site">Go deeper: <b>${esc(s.site)}</b></div>`:'')}
@@ -117,7 +117,7 @@ window.seek=t=>{let i=D.stops.findIndex(s=>t<s.end);if(i<0)i=D.stops.length-1;co
     // block sits so that long content stays between header and app buttons
     s.e.style.top=(y-lift(s))+'px';s.e.style.opacity=near;s.e.style.visibility=near?'visible':'hidden';if(!near)return;
     s.e.querySelectorAll('[data-c]').forEach(el=>vis(el,out((t-c[el.dataset.c][0]+.12)/.45)));
-    if(s.kind==='end')s.e.querySelectorAll('.ask').forEach((a,k)=>{const at=c.follow[0]+[.0,.17,.42][k]*(c.follow[1]-c.follow[0]),q=t-at;
+    if(s.kind==='end')s.e.querySelectorAll('.ask').forEach((a,k)=>{const at=c.follow[0]+[.0,.17,.38][k]*(c.follow[1]-c.follow[0]),q=t-at;
       a.classList.toggle('on',q>=0);a.style.transform=`scale(${q>=0?1+.16*Math.exp(-6*q)*Math.cos(q*12):1})`});
     const pulse=j===i?1+.18*Math.exp(-5*Math.max(0,t-s.start-D.travel*.8))*(t>s.start+D.travel*.8?1:0):1;
     s.r.querySelector('.core').setAttribute('r',20*pulse+(j<i?6:0));

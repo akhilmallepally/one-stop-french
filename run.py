@@ -92,7 +92,7 @@ def main():
             else:
                 voice = voice or sound.Voice(cfg["voice"], silent=os.environ.get("SILENT") == "1")
                 secs = video.render(l, nxt, cfg, voice, out, seed=i, look=look.get(l["id"], "")); print(f"made {l['id']} {l['title']} ({secs:.0f}s)", flush=True)
-                if mode == "post": url = post.upload(out); state["made"][l["id"]] = mark; save_state(state)
+                if mode == "post": url = post.upload(out); state["made"][l["id"]] = mark; state.setdefault("look_of", {})[l["id"]] = look.get(l["id"], "") or "metro"; save_state(state)
         except Exception as e:
             print(f"::error::{l['id']}: {e}"); failed += 1
             if mode == "post":

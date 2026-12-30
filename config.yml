@@ -2,7 +2,7 @@
 brand: "One Stop French"
 handle: "@onestopfrench"           # shown on the last screen
 website: "frenchproperly.com"       # shown small at the top, on the last screen and in captions. "" hides it
-follow_line: "Like, follow, and subscribe to One Stop French."     # spoken at the end
+follow_line: "Like, save, and follow One Stop French."     # spoken at the end
 website_line: "Go deeper at French Properly dot com."              # spoken at the very end
 
 # ---- Posting times ----

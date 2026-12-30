@@ -8,7 +8,7 @@
 .body{position:absolute;left:80px;width:880px;top:330px}
 .w{white-space:nowrap}b{font-weight:inherit}em{font-style:normal}
 .like{display:flex;gap:16px;margin-top:50px}.ask1{flex:1;text-align:center;padding:26px 8px;font-size:42px;font-weight:700;border:6px solid currentColor;border-radius:18px}
-.ask1.on{background:#D6234A;border-color:#D6234A;color:#fff}.handle{font-size:78px;font-weight:700;margin-top:44px;letter-spacing:-.02em}.site{font-size:46px;font-weight:500;margin-top:10px}
+.ask1.on{background:var(--ac);border-color:var(--ac);color:var(--bg)}.handle{font-size:78px;font-weight:700;margin-top:44px;letter-spacing:-.02em}.site{font-size:46px;font-weight:500;margin-top:10px}
 #mo{z-index:999;left:0;top:0;width:100px;height:100px;transform-origin:0 0}
 /* poster */
 .poster .fr{font:400 330px/.92 Big;letter-spacing:-.01em}.poster .fr b,.poster .hook em{color:var(--ac)}.poster .w.on{color:var(--ac)}
@@ -56,7 +56,7 @@ const words=s=>esc(s).replace(/\*([^*]+)\*/g,(m,x)=>x.split(' ').map(y=>`*${y}*`
 const items=()=>D.stops.filter(s=>!['hook','ask','end'].includes(s.kind));
 const top_=()=>`<div class="top"><span>${D.quick?'':D.level+'  '}${esc(plain(D.title))}<small>${esc(D.brand)}</small></span><span>${esc(D.channel)}</span></div>`;
 const cross=(q='#D6234A')=>`<svg viewBox="0 0 40 40" width="56" height="56"><path d="M8 8l24 24M32 8L8 32" stroke="${q}" stroke-width="8" stroke-linecap="round"/></svg>`;
-const endHtml=s=>`${D.quick?`<div class="q" data-fit="130">New French every day</div>`:s.next?`<div class="no">Next stop</div><div class="q" data-fit="130">${mix(s.next)}</div>`:''}<div class="like">${['Like','Follow','Subscribe'].map(x=>`<span class="ask1">${x}</span>`).join('')}</div><div class="handle">${esc(s.handle)}</div>${s.site?`<div class="site">Go deeper: <b style="font-weight:700">${esc(s.site)}</b></div>`:''}`;
+const endHtml=s=>`${D.quick?`<div class="q" data-fit="130">New French every day</div>`:s.next?`<div class="no">Next stop</div><div class="q" data-fit="130">${mix(s.next)}</div>`:''}<div class="like">${['Like','Save','Follow'].map(x=>`<span class="ask1">${x}</span>`).join('')}</div><div class="handle">${esc(s.handle)}</div>${s.site?`<div class="site">Go deeper: <b style="font-weight:700">${esc(s.site)}</b></div>`:''}`;
 function shrink(e,h,w=880,min=44){let f=+e.dataset.fit;e.style.fontSize=f+'px';while(f>min&&(e.offsetHeight>h||e.scrollWidth>w))e.style.fontSize=(f-=4)+'px'}
 const show=(e,k,dy=40)=>{if(e){e.style.opacity=k;e.style.transform=`translateY(${(1-k)*dy}px)`}};
 const cueNow=(c,t)=>{for(const k of ['fr','slow','again','last'])if(c[k]&&t>=c[k][0]&&t<c[k][1])return c[k];return null};
@@ -64,7 +64,7 @@ function share(w,q,t,f){const len=w.map(x=>x.textContent.length+1.5),tot=len.red
 const lit=(e,q,t)=>e&&share([...e.querySelectorAll('.w')],q,t,(x,p,a,b)=>x.classList.toggle('on',p>=a&&p<b&&p<1));
 const wave=(e,on,t)=>e.querySelectorAll('i').forEach((x,k)=>x.style.height=(on?18+80*Math.abs(Math.sin(k*1.7+t*9)*Math.sin(k*.6+t*4.3)):12)+'%');
 const spot=low=>{const z=Math.min(380,1545-low-30);return z>=200?{z,x:955-z,y:1545-z}:{z:160,x:800,y:210}};
-const likes=(e,c,t)=>e.querySelectorAll('.ask1').forEach((a,k)=>{const q=t-c.follow[0]-[0,.17,.42][k]*(c.follow[1]-c.follow[0]);a.classList.toggle('on',q>=0);a.style.transform=`scale(${q>=0?1+.14*Math.exp(-6*q)*Math.cos(q*12):1})`});
+const likes=(e,c,t)=>e.querySelectorAll('.ask1').forEach((a,k)=>{const q=t-c.follow[0]-[0,.17,.38][k]*(c.follow[1]-c.follow[0]);a.classList.toggle('on',q>=0);a.style.transform=`scale(${q>=0?1+.14*Math.exp(-6*q)*Math.cos(q*12):1})`});
 // scenes that fill the screen, one after the other
 function panels(kindHtml,tick,cls,colours){return{
  build(){const n=items().length;let k=0;$('#stage').innerHTML=D.stops.map((s,i)=>{const [bg,fg,ac]=colours(i);const it=items().includes(s);if(it)k++;
