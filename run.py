@@ -17,10 +17,10 @@ def load_state():
 def save_state(s):
     json.dump(s, open(STATE + ".new", "w"), indent=1, ensure_ascii=False); os.replace(STATE + ".new", STATE)
 
-def fingerprint(lesson, nxt, cfg):
+def fingerprint(lesson, nxt, cfg, look=""):
     """Changes when the lesson, the design or the voice changes, so an old video is never reused by mistake."""
-    h = hashlib.sha256(json.dumps([lesson, nxt and [nxt["title"], nxt["level"]], {k: v for k, v in cfg.items() if k not in ("post_times", "platforms", "hashtags", "timezone", "label_as_ai")}], sort_keys=True).encode())
-    for f in ("stage.html", "video.py", "sound.py"): h.update(open(f, "rb").read())
+    h = hashlib.sha256(json.dumps([look, lesson, nxt and [nxt["title"], nxt["level"]], {k: v for k, v in cfg.items() if k not in ("post_times", "platforms", "hashtags", "timezone", "label_as_ai")}], sort_keys=True).encode())
+    for f in ("looks.html" if look else "stage.html", "video.py", "sound.py"): h.update(open(f, "rb").read())
     return h.hexdigest()[:16]
 
 def next_times(cfg, p, used, n, now=None):
@@ -36,6 +36,10 @@ def next_times(cfg, p, used, n, now=None):
 def main():
     mode, picked = (sys.argv[1:2] or ["preview"])[0], sys.argv[2:]
     cfg = yaml.safe_load(open("config.yml", encoding="utf8")); all_ = lessons.posting_order(lessons.load()); state = load_state()
+    look = lessons.looks(all_)
+    if mode == "preview" and any(x.startswith("QK") for x in picked): quick = lessons.load("quick.txt"); all_ += quick; look.update(lessons.looks(quick))
+    for x in [x for x in picked if ":" in x]: look[x.split(":")[0]] = x.split(":")[1].replace("metro", "")     # preview A0-23:poster shows one look
+    picked = [x.split(":")[0] for x in picked]
     if mode == "check":
         for s, c in post.channels().items(): print(f"connected: {s:10} {c['name']}")
         return 0
@@ -73,13 +77,13 @@ def main():
     voice, failed = None, 0
     for i, l in enumerate(all_):
         if l["id"] not in plan: continue
-        nxt = lessons.following(all_, l); out = f"out/{l['id']}.mp4"; mark = fingerprint(l, nxt, cfg)
+        nxt = lessons.following(all_, l); out = f"out/{l['id']}.mp4"; mark = fingerprint(l, nxt, cfg, look[l["id"]])
         try:
-            url = post.existing(out) if mode == "post" and (state["made"].get(l["id"]) == mark or (l["id"] in state["made"] and not l["ask"])) else None      # videos made before the questions stay as they are
+            url = post.existing(out) if mode == "post" and l["id"] in state["made"] else None      # a finished video is never made again, whatever changes later
             if url: print(f"using the finished video of {l['id']}")
             else:
                 voice = voice or sound.Voice(cfg["voice"], silent=os.environ.get("SILENT") == "1")
-                secs = video.render(l, nxt, cfg, voice, out, seed=i); print(f"made {l['id']} {l['title']} ({secs:.0f}s)", flush=True)
+                secs = video.render(l, nxt, cfg, voice, out, seed=i, look=look[l["id"]]); print(f"made {l['id']} {l['title']} ({secs:.0f}s)", flush=True)
                 if mode == "post": url = post.upload(out); state["made"][l["id"]] = mark; save_state(state)
         except Exception as e:
             print(f"::error::{l['id']}: {e}"); failed += 1

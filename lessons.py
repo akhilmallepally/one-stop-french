@@ -2,7 +2,7 @@
 import re, sys
 TYPES = {"words": (2, 3), "grammar": (2, 3), "listen": (2, 2), "mistake": (3, 3), "quiz": (4, 4), "facts": (2, 2)}
 GOALS = {"CA": "French for Canada", "FR": "Life in France", "EX": "French exams"}
-COLOURS = {"A0": "#00764A", "A1": "#0B4FA8", "A2": "#AE1F6E", "B1": "#BF4208", "B2": "#50309A", "CA": "#B3241C", "FR": "#1D3A8F", "EX": "#0A646E"}
+COLOURS = {"A0": "#00764A", "A1": "#0B4FA8", "A2": "#AE1F6E", "B1": "#BF4208", "B2": "#50309A", "CA": "#B3241C", "FR": "#1D3A8F", "EX": "#0A646E", "QK": "#7A1F9C"}
 
 def plain(s):
     return re.sub(r"[{}*]", "", s)
@@ -37,6 +37,18 @@ def following(ls, l):
     same = [x for x in ls if is_goal(x) == is_goal(l)]; i = same.index(l) + 1
     return same[i] if i < len(same) else same[0] if is_goal(l) else None
 
+# The looks each kind of lesson can have ("" is the metro line). They take turns, and two videos in a row never look the same.
+LOOKS = {"words": ("poster", "", "note", "chat"), "grammar": ("note", "", "poster"), "listen": ("chat", "game", ""), "quiz": ("game", ""), "mistake": ("note", "chat", ""), "facts": ("poster", "")}
+
+def looks(order):
+    out, turn, before = {}, {}, None
+    for l in order:
+        choice = LOOKS[l["type"]]; k = turn.get(l["type"], 0)
+        if l["level"] == "QK": out[l["id"]] = "game"; before = "game"; continue
+        while choice[k % len(choice)] == before: k += 1
+        out[l["id"]] = before = choice[k % len(choice)]; turn[l["type"]] = k + 1
+    return out
+
 def read(path):
     out, cur = [], None
     for n, line in enumerate(open(path, encoding="utf8"), 1):
@@ -70,7 +82,7 @@ def check(lessons):
         if l["level"] not in COLOURS: e("id must start with A0, A1, A2, B1, B2, CA, FR or EX")
         if l["type"] not in TYPES: e(f"unknown type {l['type']}"); continue
         if not l["hook"]: e("no hook line")
-        if not 2 <= len(l["items"]) <= 6: e("needs 2 to 6 items")
+        if not (1 if l["level"] == "QK" else 2) <= len(l["items"]) <= 6: e("needs 2 to 6 items")
         lo, hi = TYPES[l["type"]]
         for it in l["items"]:
             if not lo <= len(it) <= hi or not all(it): e(f"wrong number of parts: {it}"); continue

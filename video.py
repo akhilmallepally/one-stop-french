@@ -5,7 +5,7 @@ import sound
 from lessons import COLOURS, fill
 FPS, TRAVEL = 30, 0.7
 
-def timeline(lesson, nxt, cfg, voice):
+def timeline(lesson, nxt, cfg, voice, look=""):
     """Every stop on the line, and the second at which each thing is said and shown."""
     speech, fx, stops, t = [], [], [], 0.0
     def say(a, gap=.3):
@@ -55,26 +55,29 @@ def timeline(lesson, nxt, cfg, voice):
             s = stop("quiz", q=it[0], opts=opts, right=opts.index(it[2]), fr=fill(it[0], it[2]), en=it[3]); c = s["cue"]
             t += TRAVEL; c["en"] = say(calm(it[3]), .3 * P)
             c["think"] = [round(t, 3), round(t + 3, 3)]; fx += [(t + k, "tick") for k in range(3)]; t += 3
-            fx.append((t, "right")); t += .6; c["again"] = say(fr(s["fr"]), .5 * P); c["last"] = say(fr(s["fr"], True), .8 * P)
+            fx.append((t, "right")); t += .6; c["again"] = say(fr(s["fr"]), .5 * P)
+            if len(items) > 1: c["last"] = say(fr(s["fr"], True), .8 * P)
         fx.append((begin + TRAVEL - .15, "arrive"))
+    quick = len(items) == 1        # the 15-second videos: no repeats, short goodbye
+    if quick: nxt = None
     if lesson["ask"]:
         s = stop("ask", text=lesson["ask"]); fx.append((t + TRAVEL - .15, "arrive")); t += TRAVEL
         s["cue"]["ask"] = say(calm(lesson["ask"]), .35); s["cue"]["below"] = say(voice.one("Tell us in the comments.", "en"), .9 * P)
     s = stop("end", next=nxt["title"] if nxt else "", nlevel=nxt["level"] if nxt else "", follow=cfg["follow_line"], handle=cfg["handle"], site=cfg["website"])
     fx.append((t + TRAVEL - .15, "arrive")); t += TRAVEL
-    s["cue"]["next"] = say(voice.mixed("Next stop: " + nxt["title"] + "." if nxt else "You've reached the end of the line."), .2)
+    if not quick: s["cue"]["next"] = say(voice.mixed("Next stop: " + nxt["title"] + "." if nxt else "You've reached the end of the line."), .2)
     s["cue"]["follow"] = say(voice.one(cfg["follow_line"], "en"), .25)
-    if cfg["website"]: s["cue"]["site"] = say(voice.one(cfg["website_line"], "en"), 1.0)
+    if cfg["website"] and not quick: s["cue"]["site"] = say(voice.one(cfg["website_line"], "en"), 1.0)
     else: t += .7
     for a, b in zip(stops, stops[1:] + [None]): a["end"] = b["start"] if b else round(t, 3)
-    data = dict(level=lesson["level"], title=lesson["title"], colour=COLOURS[lesson["level"]], channel=cfg["brand"], brand=cfg["website"], one=cfg["voice"]["engine"] == "supertonic",
+    data = dict(look=look, quick=quick, level=lesson["level"], title=lesson["title"], colour=COLOURS[lesson["level"]], channel=cfg["brand"], brand=cfg["website"], one=cfg["voice"]["engine"] == "supertonic",
                 nextColour=COLOURS[nxt["level"]] if nxt else "", stops=stops, duration=round(t, 3), travel=TRAVEL)
     return data, speech, fx
 
 def open_stage(p, data):
     b = p.chromium.launch(executable_path=os.environ.get("CHROME_PATH") or None, args=["--no-sandbox", "--force-color-profile=srgb"])
     page = b.new_page(viewport={"width": 1080, "height": 1920})
-    page.goto(pathlib.Path("stage.html").resolve().as_uri())
+    page.goto(pathlib.Path("looks.html" if data.get("look") else "stage.html").resolve().as_uri())
     page.evaluate("d => window.build(d)", data)
     return b, page
 
@@ -86,8 +89,8 @@ def stills(data, times, prefix):
             page.screenshot(path=f"{prefix}{i}.jpg", type="jpeg", quality=90)
         b.close()
 
-def render(lesson, nxt, cfg, voice, out, seed=0):
-    data, speech, fx = timeline(lesson, nxt, cfg, voice)
+def render(lesson, nxt, cfg, voice, out, seed=0, look=""):
+    data, speech, fx = timeline(lesson, nxt, cfg, voice, look)
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
     wav, tmp = out[:-4] + ".wav", out[:-4] + ".part.mp4"
     sound.mix(wav, data["duration"], speech, fx, cfg["music_volume"], seed)

@@ -1,0 +1,5 @@
+# One-question videos, about 20 seconds. Same signs as in lessons.txt
+@ QK-01 | quiz | Quick question
+> Three seconds. How do you ask: are you hungry?
+? Did you get it?
+- Tu ___ faim ? | es / as / ai | as | Are you hungry?
